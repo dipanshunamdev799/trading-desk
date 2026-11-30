@@ -1,0 +1,83 @@
+{
+  "captured_at_utc": "2026-11-30T08:28:31.254676+00:00",
+  "last_completed_captured": "2026-11-27",
+  "cash_sessions": 7,
+  "authenticated_receipt": {
+    "url": "https://api.upstox.com/v3/historical-candle/NSE_INDEX%7CNifty%2050/days/1/2026-11-27/2026-11-18",
+    "sent_at_utc": "2026-11-30T08:28:15.424210+00:00",
+    "status": 200,
+    "received_at_utc": "2026-11-30T08:28:17.356939+00:00",
+    "server_date": "Mon, 30 Nov 2026 08:28:17 GMT",
+    "file": "artifacts/nifty_forecast_v28/2026-11-30/run-001/post_freeze/authenticated-cash-through-Nov27.json",
+    "sha256": "08c111feab7b111f80127836af28b399d55cbafe051ea449a3faf1f94b4a1739"
+  },
+  "official_receipts": [
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18112026.csv",
+      "sent_at_utc": "2026-11-30T08:28:17.391157+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T08:28:19.383657+00:00",
+      "server_date": "Mon, 30 Nov 2026 08:28:19 GMT",
+      "file": "artifacts/nifty_forecast_v28/2026-11-30/run-001/post_freeze/official/2026-11-18.csv",
+      "sha256": "b23709e77ecfdff44bc2410304424efbb3a954c9c2578fb52ab36169c0a51232"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_19112026.csv",
+      "sent_at_utc": "2026-11-30T08:28:19.455379+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T08:28:21.346387+00:00",
+      "server_date": "Mon, 30 Nov 2026 08:28:21 GMT",
+      "file": "artifacts/nifty_forecast_v28/2026-11-30/run-001/post_freeze/official/2026-11-19.csv",
+      "sha256": "1bf9578c4d0ebf5672db14980a83f7b661ea0c4548bb29f5cd8a466019dfdd62"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_20112026.csv",
+      "sent_at_utc": "2026-11-30T08:28:21.385854+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T08:28:23.268841+00:00",
+      "server_date": "Mon, 30 Nov 2026 08:28:23 GMT",
+      "file": "artifacts/nifty_forecast_v28/2026-11-30/run-001/post_freeze/official/2026-11-20.csv",
+      "sha256": "2fc89d675e654691a26f32c15a6cded2a3cd630ae400a9178b7501aeadd2bdfc"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv",
+      "sent_at_utc": "2026-11-30T08:28:23.323097+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T08:28:25.274603+00:00",
+      "server_date": "Mon, 30 Nov 2026 08:28:25 GMT",
+      "file": "artifacts/nifty_forecast_v28/2026-11-30/run-001/post_freeze/official/2026-11-23.csv",
+      "sha256": "2f82c385d63aed66e5dd8c20417f474485a2acea2b6f35bc62bdd07560d8df88"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv",
+      "sent_at_utc": "2026-11-30T08:28:25.314655+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T08:28:27.346182+00:00",
+      "server_date": "Mon, 30 Nov 2026 08:28:27 GMT",
+      "file": "artifacts/nifty_forecast_v28/2026-11-30/run-001/post_freeze/official/2026-11-25.csv",
+      "sha256": "482bffb71948058af6c2cf1f8208b2099ff0b89d99026873a3d101c01ce9e1af"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_26112026.csv",
+      "sent_at_utc": "2026-11-30T08:28:27.385578+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T08:28:29.225229+00:00",
+      "server_date": "Mon, 30 Nov 2026 08:28:29 GMT",
+      "file": "artifacts/nifty_forecast_v28/2026-11-30/run-001/post_freeze/official/2026-11-26.csv",
+      "sha256": "3c169b0cf2efe5f5a8fe1198405ebaaf4507b9c673de1761d605b61a8e5ed4a3"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+      "sent_at_utc": "2026-11-30T08:28:29.276589+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T08:28:31.201496+00:00",
+      "server_date": "Mon, 30 Nov 2026 08:28:31 GMT",
+      "file": "artifacts/nifty_forecast_v28/2026-11-30/run-001/post_freeze/official/2026-11-27.csv",
+      "sha256": "aad854b283950a876f6efa9ef779fb8d4a66b3d345ce190d19bbd871c2f81428"
+    }
+  ],
+  "all_ohlc_dual_verified_within_points": 0.05,
+  "historical_frozen_features_or_labels_changed": false,
+  "new_forecasts": 0,
+  "orders": 0
+}

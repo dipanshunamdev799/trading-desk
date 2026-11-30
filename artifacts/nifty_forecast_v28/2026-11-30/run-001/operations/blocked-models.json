@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-11-30T08:06:32.906458+00:00",
+  "progress_from_sealed_v27": {
+    "checked_at_utc": "2026-11-30T07:53:00.328615+00:00",
+    "frozen_panel_unchanged": true,
+    "new_panel_additions": 0,
+    "models": [
+      {
+        "model": "V23/residual_worst_environment",
+        "state": "BLOCKED BY REPLAY",
+        "exact_required_fields": [
+          "prior_ret5",
+          "prior_ret21",
+          "trailing_vol",
+          "iv_prev",
+          "iv_skew",
+          "iv_term",
+          "domestic_rotation_finance",
+          "eq500_spread5",
+          "allEQ_advance",
+          "reaction_mean",
+          "count9",
+          "FII_index_futures_d21",
+          "index_futures_detail_hhi_z",
+          "gift_proxy",
+          "expected_gap",
+          "foreign_sd",
+          "vix_level"
+        ],
+        "progress": "Recovered2113 original-instrument dated5m GIFT candles,7newly matured gap-minus-GIFT residuals and rolling160 expectations including Nov18/26. Exact Nov26 original raw quote matches.",
+        "remaining": [
+          "All17exact current and matching newly matured origin-state rows",
+          "Original six-market foreign_sd using DAX total return, not German DAXprice or V22dispersion",
+          "Original iv_skew/iv_term inherited expiry-selection/handoff",
+          "Combined prior_ret5/prior_ret21/vix_level and exact parent/error maturity source bindings"
+        ]
+      },
+      {
+        "model": "V24/shape_rolling_median_idr",
+        "state": "HISTORICAL STATELESS ADAPTER VERIFIED; CURRENT PRODUCTION EXCLUDED",
+        "progress": "217archived monthly laws and217future-donor-poison checks exact;0maxatom/weight error. Original last126fullymatured India h21 arithmetic returns median/IDR-mapped onto exact V21 parent.",
+        "brier": 0.21233685486483378,
+        "crps": 0.022704701828717394,
+        "remaining": [
+          "Fresh source-bound India donor continuation",
+          "Exact current V22/anchor_aggregate_position parent and dated donor maturity proof",
+          "Separate integration qualification; no automatic frozen-panel expansion"
+        ]
+      },
+      {
+        "model": "GIFT opening continuation",
+        "state": "LATE RESIDUAL LIBRARY RECOVERED; PRODUCTION STILL EXCLUDED",
+        "progress": "All7matured original-instrument anchor/gap residual rows recovered,all8cash dates official/authenticated verified. Nov26 rawproxy.003215096382622975; updated rolling160 expected_loggap.003416233398840137 versus frozen.003419186428681641.",
+        "remaining": [
+          "Actual new-day pre08:55 capture with original20/25-minute ages and5-minute availability buffer",
+          "Versioned source-bound live adapter/mature rolling160 history",
+          "Original resolved Nov26 opening law remains exact; late recovery cannot create a genuine issue"
+        ]
+      },
+      {
+        "model": "V25 fitted-state VAR",
+        "state": "HISTORICAL TRANSITION REPLAY VERIFIED; CURRENT PRODUCTION BLOCKED BY REPLAY",
+        "progress": "Latest3archived transition states independently refit: center/scale/A/training exact; joint standardized residual maxerror2.2371e-14;251paired rows and5residual columns each.",
+        "remaining": [
+          "Six exact dated features and original release-lag/transform rules",
+          "Every new prequential daily ridge mu_log and joint return/next-state residual continuation",
+          "Current monthly variance fit/filter, fullOHLC replay and complete prospective source binding",
+          "native_v25 implements fixed-November zero-GJR control only, not VAR"
+        ]
+      }
+    ],
+    "old_v23_blocker_source": {
+      "file": "artifacts/nifty_forecast_v25/2026-11-26/run-001/pipeline/weekly/v23-worst-environment-current-blocker.json",
+      "sha256": "dbb65d271fc30d3c77e56c5ec2cbd81a699308fc2bc5b411c4bae4086d2e6e6e"
+    },
+    "gaussian": "Staged only; no task panel promotion"
+  },
+  "read_only_v28_verification": true,
+  "source_rows_newly_acquired": 0,
+  "production_gates_changed": 0,
+  "reason_no_redundant_source_work": "V27 source/state proofs just completed and are unchanged; no new mature date or valid morning cutoff has appeared. Reacquisition or duplicate state generation would not fix exact production provenance gates.",
+  "gaussian": "Staged only, no automatic promotion",
+  "v24_replay_metrics": {
+    "cases": 217,
+    "brier": 0.21233685486483378,
+    "crps": 0.022704701828717394
+  },
+  "new_issues": 0,
+  "orders": 0
+}

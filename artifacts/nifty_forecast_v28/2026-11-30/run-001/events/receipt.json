@@ -1,0 +1,79 @@
+{
+  "recorded_at_utc": "2026-11-30T08:11:55.185934+00:00",
+  "announcements": 72,
+  "distinct_announcements": 70,
+  "distinct_reaction_dates": 64,
+  "counts": {
+    "fomc_decision": 15,
+    "india_cpi": 18,
+    "india_gdp": 4,
+    "india_union_budget": 2,
+    "rbi_policy": 11,
+    "us_cpi_first": 20
+  },
+  "outcome_counts": [
+    {
+      "family": "fomc_decision",
+      "horizon": 5,
+      "n": 15
+    },
+    {
+      "family": "fomc_decision",
+      "horizon": 21,
+      "n": 14
+    },
+    {
+      "family": "india_cpi",
+      "horizon": 5,
+      "n": 18
+    },
+    {
+      "family": "india_cpi",
+      "horizon": 21,
+      "n": 18
+    },
+    {
+      "family": "india_gdp",
+      "horizon": 5,
+      "n": 4
+    },
+    {
+      "family": "india_gdp",
+      "horizon": 21,
+      "n": 4
+    },
+    {
+      "family": "india_union_budget",
+      "horizon": 5,
+      "n": 2
+    },
+    {
+      "family": "india_union_budget",
+      "horizon": 21,
+      "n": 2
+    },
+    {
+      "family": "rbi_policy",
+      "horizon": 5,
+      "n": 11
+    },
+    {
+      "family": "rbi_policy",
+      "horizon": 21,
+      "n": 11
+    },
+    {
+      "family": "us_cpi_first",
+      "horizon": 5,
+      "n": 20
+    },
+    {
+      "family": "us_cpi_first",
+      "horizon": 21,
+      "n": 20
+    }
+  ],
+  "consensus_available": false,
+  "interpretation": "Policy changes/first-release values are not consensus surprises. Pooled post-response forecasts are auxiliary event populations. Small, overlapping macro episodes; no event-specific elaborate models. Budget:2, GDP:4 at most, cannot support distinct fitted families.",
+  "time_gate": "Announcement+15min precedes reaction cash close; reaction complete before next-morning decision; future targets fully mature before subsequent training."
+}

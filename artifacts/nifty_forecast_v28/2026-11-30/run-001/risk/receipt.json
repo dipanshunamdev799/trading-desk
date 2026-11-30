@@ -1,0 +1,53 @@
+{
+  "recorded_at_utc": "2026-11-30T08:16:35.890296+00:00",
+  "origins": 265,
+  "arms": [
+    "Gaussian_EGARCH",
+    "TRANS_HF_rho05",
+    "TRANS_HF_rho08",
+    "TRANS_HF_past_AR",
+    "TRANS_GIFT_rho05",
+    "FIXED_first_session_HF",
+    "DELAYED_HF5_rho05",
+    "RANDOM_past_HF_rho05",
+    "CONSTANT_multiplier_HF",
+    "Student6_EGARCH",
+    "Student6_GJR",
+    "ordinary_GARCH",
+    "raw_IV",
+    "V27_persistent_HFHAR",
+    "V27_persistent_GIFT",
+    "constant_persistent_state",
+    "NO_LEVERAGE_exposed_ablation"
+  ],
+  "draws": 1024,
+  "laws": 8194,
+  "v26_v27_exact_path_hash_checks": 1325,
+  "zero_correction_sentinels": [
+    {
+      "day": "2025-10-15",
+      "zero_delta_max_error": 0.0
+    },
+    {
+      "day": "2026-01-12",
+      "zero_delta_max_error": 0.0
+    },
+    {
+      "day": "2026-04-13",
+      "zero_delta_max_error": 0.0
+    },
+    {
+      "day": "2026-07-10",
+      "zero_delta_max_error": 0.0
+    },
+    {
+      "day": "2026-10-06",
+      "zero_delta_max_error": 0.0
+    }
+  ],
+  "definition": "log variance = Gaussian persistent latent process + delta*rho^k; current known initial correction only, no future macro or HF observations. Apply same monotone factor to every daily OHLC increment.",
+  "centering": "Gaussian original fit/filter Eabs=sqrt(2/pi), compensated unchanged simulator centre.75; Student6 Eabs=.75.",
+  "transient_bounds": "delta log variance clipped[-1.5,1.5]; fixed rho.5/.8, past-only AR clipped[0,.85]; no evaluation-tuned decay",
+  "outcomes": "Endpoint/RV/range/drawdown/barriers from same1024support/equalweights; first-passage session-level only.",
+  "limitations": "A conditional multiplicative component experiment, not a newly estimated structural component-GARCH likelihood. No future economic prices observed or presumed known."
+}

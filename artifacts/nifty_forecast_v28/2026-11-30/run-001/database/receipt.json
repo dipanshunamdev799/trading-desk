@@ -1,0 +1,44 @@
+{
+  "built_at_utc": "2026-11-30T08:02:43.791776+00:00",
+  "raw_hashes": {
+    "artifacts\\nifty_forecast_v28\\2026-11-26\\run-001\\database\\cross-asset-daily.csv": "69ff98ff9ffffe26fd0fd119af713cc3b6aa52c1a43c1bcac0eae11ec6f8411e",
+    "artifacts\\nifty_forecast_v28\\2026-11-26\\run-001\\database\\source-inventory.csv": "10a0005c7405b63973b8eccc79c6d7706b947184006aec10c61101dacb972a65",
+    "artifacts\\nifty_forecast_v28\\2026-11-26\\run-001\\database\\event-calendar.csv": "2b8203f92da05d1e2968a2c36242ca5de78a9d96ac3b2dfbcb47581fb6dcc8b4"
+  },
+  "sessions": 466,
+  "series": 30,
+  "features": 62,
+  "rows": 42716,
+  "frozen_rows": 42200,
+  "separate_postfreeze_rows": 516,
+  "event_counts": {
+    "fomc_decision": 15,
+    "india_cpi": 19,
+    "india_gdp": 4,
+    "india_union_budget": 2,
+    "rbi_policy": 11,
+    "us_cpi_first": 21
+  },
+  "primary_exclusions": [
+    "fred_nfci",
+    "revised ICE credit OAS",
+    "revised EIA/H10 macro levels without vintages",
+    "unparsed or scheduled event outcomes",
+    "unavailable consensus",
+    "intraday current-day HF at native clock"
+  ],
+  "limitations": [
+    "Vendor unadjusted futures roll is undisclosed; observed changes are contract-chain price proxies.",
+    "Observed-market prices were retrieved retrospectively; exact old download times unavailable. Conservative publication buffers are assumptions.",
+    "Indian bond indices are prices/returns, not sovereign yields or curve levels."
+  ],
+  "source_metadata_corrections": {
+    "H15": "Official release is daily16:15ET; legacy one-US-business-day18:00ET availability is a conservative buffer, not its actual publication time."
+  },
+  "official_references": [
+    "https://www.federalreserve.gov/releases/h15/",
+    "https://www.federalreserve.gov/data/releaseschedule.htm",
+    "https://www.niftyindices.com/Methodology/Method_Nifty_10_yr_Benchmark_G-Sec%28Clean_Price%29.pdf",
+    "https://niftyindices.com/reports/historical-data"
+  ]
+}

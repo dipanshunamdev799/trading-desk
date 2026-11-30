@@ -1,0 +1,258 @@
+{
+  "version": "V28",
+  "stage": "authentic raw cross-asset data layer",
+  "run_started_utc": "2026-11-26T18:05:38.798522+00:00",
+  "run_finished_utc": "2026-11-26T18:06:06.101703+00:00",
+  "windows": {
+    "frozen": [
+      "2025-01-01",
+      "2026-11-17"
+    ],
+    "post_freeze": [
+      "2026-11-18",
+      "2026-11-26"
+    ]
+  },
+  "out": "artifacts/nifty_forecast_v28/2026-11-26/run-001",
+  "series_counts": [
+    {
+      "category": "commodity",
+      "status": "ok",
+      "n": 9
+    },
+    {
+      "category": "fx",
+      "status": "failed",
+      "n": 1
+    },
+    {
+      "category": "fx",
+      "status": "ok",
+      "n": 10
+    },
+    {
+      "category": "global_conditions",
+      "status": "ok",
+      "n": 27
+    },
+    {
+      "category": "global_conditions",
+      "status": "partial",
+      "n": 2
+    },
+    {
+      "category": "india_bonds",
+      "status": "ok",
+      "n": 10
+    },
+    {
+      "category": "india_equity",
+      "status": "ok",
+      "n": 18
+    },
+    {
+      "category": "policy",
+      "status": "failed",
+      "n": 1
+    },
+    {
+      "category": "policy",
+      "status": "ok",
+      "n": 8
+    },
+    {
+      "category": "rates",
+      "status": "ok",
+      "n": 12
+    }
+  ],
+  "provider_status": [
+    {
+      "provider": "NSE session list (V27) + indiabudget.gov.in",
+      "status": "ok",
+      "n": 1
+    },
+    {
+      "provider": "V20 (FRASER BLS PDFs)",
+      "status": "ok",
+      "n": 1
+    },
+    {
+      "provider": "bls.gov",
+      "status": "failed",
+      "n": 1
+    },
+    {
+      "provider": "federalreserve.gov",
+      "status": "ok",
+      "n": 1
+    },
+    {
+      "provider": "fred",
+      "status": "ok",
+      "n": 22
+    },
+    {
+      "provider": "mospi.gov.in",
+      "status": "ok",
+      "n": 2
+    },
+    {
+      "provider": "rbi.org.in",
+      "status": "ok",
+      "n": 1
+    },
+    {
+      "provider": "upstox",
+      "status": "ok",
+      "n": 28
+    },
+    {
+      "provider": "yahoo",
+      "status": "failed",
+      "n": 1
+    },
+    {
+      "provider": "yahoo",
+      "status": "ok",
+      "n": 38
+    },
+    {
+      "provider": "yahoo",
+      "status": "partial",
+      "n": 2
+    }
+  ],
+  "tidy_rows": {
+    "total": 42716,
+    "frozen": 42200,
+    "post_freeze": 516
+  },
+  "nifty_sessions": {
+    "n": 472,
+    "first": "2025-01-01",
+    "last": "2026-11-26",
+    "post_freeze": [
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-25",
+      "2026-11-26"
+    ],
+    "source": "V27 database/daily-realized-measures.csv (frozen) + Upstox Nifty 50 daily candles (post-freeze)",
+    "v27_sha256": "db14f8c43ea813492ed3b99d76e8986fcd23a19539a960a3ff96fd12ffd98c86"
+  },
+  "events": [
+    {
+      "family": "fomc_decision",
+      "value_status": "parsed_from_official_release",
+      "n": 15
+    },
+    {
+      "family": "fomc_decision",
+      "value_status": "scheduled_no_outcome",
+      "n": 1
+    },
+    {
+      "family": "india_cpi",
+      "value_status": "first_release_parsed_from_official_document",
+      "n": 19
+    },
+    {
+      "family": "india_cpi",
+      "value_status": "scheduled_no_outcome",
+      "n": 1
+    },
+    {
+      "family": "india_gdp",
+      "value_status": "first_release_parsed_from_official_document",
+      "n": 4
+    },
+    {
+      "family": "india_gdp",
+      "value_status": "scheduled_no_outcome",
+      "n": 1
+    },
+    {
+      "family": "india_union_budget",
+      "value_status": "date_verified_by_nse_special_session",
+      "n": 2
+    },
+    {
+      "family": "rbi_policy",
+      "value_status": "parsed_from_official_release",
+      "n": 11
+    },
+    {
+      "family": "rbi_policy",
+      "value_status": "scheduled_no_outcome",
+      "n": 1
+    },
+    {
+      "family": "us_cpi_first",
+      "value_status": "first_release_reused_from_V20",
+      "n": 21
+    }
+  ],
+  "n_receipts": 279,
+  "failures": [
+    {
+      "series": "india_cpi",
+      "provider": "mospi",
+      "url": "https://www.mospi.gov.in/",
+      "reason": "no GET-retrievable MOSPI document located for CPI reference months Jun, Jul, Sep and Oct 2025 (released mid-Jul to mid-Nov 2025); no event rows created for them (dates not authenticated). MOSPI listing/calendar endpoints accept POST only and were not used by this pipeline"
+    },
+    {
+      "series": "india_gdp",
+      "provider": "mospi",
+      "url": "https://www.mospi.gov.in/",
+      "reason": "no GET-retrievable MOSPI document located for quarterly GDP releases covering Q3 FY2024-25, Q4 FY2024-25 and Q1 FY2025-26 (released Feb/May/Aug 2025); annual-only notes (e.g. First Advance Estimates) excluded"
+    },
+    {
+      "series": "bls",
+      "provider": "bls",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "reason": "HTTP 403 "
+    }
+  ],
+  "outputs": {
+    "cross-asset-daily.csv": {
+      "path": "database/cross-asset-daily.csv",
+      "sha256": "69ff98ff9ffffe26fd0fd119af713cc3b6aa52c1a43c1bcac0eae11ec6f8411e"
+    },
+    "source-inventory.csv": {
+      "path": "database/source-inventory.csv",
+      "sha256": "10a0005c7405b63973b8eccc79c6d7706b947184006aec10c61101dacb972a65"
+    },
+    "event-calendar.csv": {
+      "path": "database/event-calendar.csv",
+      "sha256": "2b8203f92da05d1e2968a2c36242ca5de78a9d96ac3b2dfbcb47581fb6dcc8b4"
+    },
+    "nifty-session-list.csv": {
+      "path": "database/nifty-session-list.csv",
+      "sha256": "ba5452af80b9310b7a3d94ececa27fd5041c3774524d7bcbf46f462bc1ce13f2"
+    },
+    "download-receipts.csv": {
+      "path": "database/download-receipts.csv",
+      "sha256": "13a8cf24d17787d5b39d4bd73255a55035f6b83d8141032b13f7525ad4d4115c"
+    }
+  },
+  "rules": {
+    "no_pre_2025": true,
+    "frozen_post_freeze_separate_files": true,
+    "fabricated_values": false,
+    "eligibility": "first_eligible_session = first NIFTY session S with S 09:10 IST >= available_ist; blank if beyond known sessions or not eligible",
+    "fred_user_agent": "python-requests default UA (browser UA tarpitted by FRED); no personal data sent"
+  },
+  "code": {
+    "acquire": {
+      "path": "research/nifty_forecast_v28/acquire.py",
+      "sha256": "8d5bb868c95c5c26ef5b0be46dab50dedd26d1363997f1a3ed7e3a9fb1530f44"
+    },
+    "events": {
+      "path": "research/nifty_forecast_v28/events_acquire.py",
+      "sha256": "e5cd0a23f3c676324ddf4d668a2cde9f3111b8a8d46fb8b396468517da2b0297"
+    }
+  }
+}

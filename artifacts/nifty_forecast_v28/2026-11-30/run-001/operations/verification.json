@@ -1,0 +1,133 @@
+{
+  "checked_at_utc": "2026-11-30T08:06:32.921961+00:00",
+  "state": "VERIFIED",
+  "tests": [
+    {
+      "test": "Entire newly sealed V27 run remains byte-identical",
+      "passed": true,
+      "files": 178,
+      "manifest_sha256": "0518c89c16d246609387464309fd9e020ecadafa3f1a203a4dc1034b17c844d0"
+    },
+    {
+      "test": "Live task action and code binding match repaired V27",
+      "passed": true
+    },
+    {
+      "test": "Live task XML unchanged since verified action-only update",
+      "passed": true,
+      "sha256": "374c00f256dabcce093657de1f7dbb3fe3c6a164a9615b4aff8a12203cff6b4f"
+    },
+    {
+      "test": "Exactly one matching forecast task, no competing scheduler",
+      "passed": true
+    },
+    {
+      "test": "Explicit IST morning/evening triggers and bounded2026 end",
+      "passed": true
+    },
+    {
+      "test": "Interactive least privilege, IgnoreNew and no catchup retained",
+      "passed": true
+    },
+    {
+      "test": "Missed launches supported by actual scheduler event153",
+      "passed": true,
+      "last_task_result": 2147946720
+    },
+    {
+      "test": "All17 original issue rows and original opening settlement exact",
+      "passed": true
+    },
+    {
+      "test": "No new forecast issue files or backdated issues",
+      "passed": true,
+      "new_issues": 0
+    },
+    {
+      "test": "Two V5 records unchanged since V27, original issue hashes exact",
+      "passed": true
+    },
+    {
+      "test": "Both immutable outcome receipts and all nested sources hash-valid",
+      "passed": true,
+      "bindings": 14
+    },
+    {
+      "test": "Both V5 scores independently match CDF-integral arithmetic",
+      "passed": true,
+      "max_error": 7.112366251504909e-17
+    },
+    {
+      "test": "Latest wrapper receipt is the verified manual idempotent settlement",
+      "passed": true
+    },
+    {
+      "test": "Original calendar permits last valid21-session December targets",
+      "passed": true
+    },
+    {
+      "test": "Original calendar refuses 2026-12-03/21",
+      "passed": true
+    },
+    {
+      "test": "Original calendar refuses 2026-12-28/5",
+      "passed": true
+    },
+    {
+      "test": "Original calendar refuses 2027-01-04/5",
+      "passed": true
+    },
+    {
+      "test": "Existing late11-law snapshot all source/code/preparation hashes valid",
+      "passed": true,
+      "file_hash_checks": 228,
+      "classification": "current-data dry-run"
+    },
+    {
+      "test": "Actual late issue clock refuses MISSED CUTOFF",
+      "passed": true
+    },
+    {
+      "test": "Actual late scheduler before acquisition refuses MISSED CUTOFF",
+      "passed": true
+    },
+    {
+      "test": "Blocked settlement result returns blocked status while preserving partial result",
+      "passed": true
+    },
+    {
+      "test": "Current completed source cache passes date coverage and hashes",
+      "passed": true
+    },
+    {
+      "test": "No isolated guard created an issue or invoked predecessor writers",
+      "passed": true
+    },
+    {
+      "test": "Forecast execution source scan has no mutating HTTP/order calls",
+      "passed": true,
+      "source_modules": 6
+    },
+    {
+      "test": "V24 exact217-law replay recipe/source bindings unchanged",
+      "passed": true
+    },
+    {
+      "test": "VAR3 historical transition replays and exact source state retained",
+      "passed": true
+    },
+    {
+      "test": "GIFT7 recovered matured rows and original raw quote remain retained",
+      "passed": true
+    },
+    {
+      "test": "All watched original runtime/custody/cache files unchanged during V28 audit",
+      "passed": true,
+      "files": 51
+    }
+  ],
+  "passed": 28,
+  "failed": 0,
+  "old_runtime_writes": 0,
+  "orders": 0
+}

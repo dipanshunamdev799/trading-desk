@@ -1,0 +1,6 @@
+{
+  "sign_projection": "Exact sign KL projection on archived parent atoms; preserve within-sign shape and any zero mass. parameter=p_positive",
+  "log_location": "atoms=expm1(log1p(parent_atoms)+parameter); original weights; parent_law indexes supplied npz",
+  "source_parent": "V26 exact V23_direction h5 / V23_sign h21",
+  "all_metrics_same_complete_law": true
+}

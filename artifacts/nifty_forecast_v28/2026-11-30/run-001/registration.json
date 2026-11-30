@@ -1,0 +1,166 @@
+{
+  "registered_before_new_features_scores_and_fits_utc": "2026-11-30T08:01:08.760886+00:00",
+  "hypotheses": [
+    {
+      "id": "H01",
+      "name": "Energy/currency transmission",
+      "mechanism": "Oil and INR changes and their interaction add to common equity/domestic/volatility controls",
+      "candidates": "oil_fx_add, oil_fx_interaction",
+      "target": "h5/h21 positive arithmetic return",
+      "primary_metric": "Brier"
+    },
+    {
+      "id": "H02",
+      "name": "Rates transmission",
+      "mechanism": "US yields/curve and Indian bond-price proxy add beyond equity returns; no claim of direct Indian yield observation",
+      "candidates": "rates_add, rates_interaction",
+      "target": "h5/h21 positive arithmetic return",
+      "primary_metric": "Brier"
+    },
+    {
+      "id": "H03",
+      "name": "Global risk appetite",
+      "mechanism": "Dollar/EM-relative/VIX changes and disagreement add beyond common equity controls",
+      "candidates": "risk_add, risk_interaction",
+      "target": "h5/h21 positive arithmetic return",
+      "primary_metric": "Brier"
+    },
+    {
+      "id": "H04",
+      "name": "Industrial conditions",
+      "mechanism": "Copper/gold and metal-versus-defensive leadership add beyond common controls",
+      "candidates": "growth_add, growth_interaction",
+      "target": "h5/h21 positive arithmetic return",
+      "primary_metric": "Brier"
+    },
+    {
+      "id": "H05",
+      "name": "Low-dimensional repricing",
+      "mechanism": "Past-only principal components improve on additive economic inputs",
+      "candidates": "economic_factor2",
+      "target": "h5/h21 positive arithmetic return",
+      "primary_metric": "Brier"
+    },
+    {
+      "id": "H06",
+      "name": "Economic event diffusion",
+      "mechanism": "First eligible post-release reaction predicts subsequent return beyond initial equity movement",
+      "candidates": "pooled event response; >=12 distinct episodes for forecast fits",
+      "target": "h5/h21 from first eligible post-release decision",
+      "primary_metric": "Brier; event count gate"
+    },
+    {
+      "id": "H07",
+      "name": "Constituent economic exposure",
+      "mechanism": "Dated weights and past fitted economic exposure predict sector/index contributions beyond market",
+      "candidates": "fixed sector/constituent interaction designs",
+      "target": "next5 contribution/sector relative return",
+      "primary_metric": "MSE"
+    },
+    {
+      "id": "H08",
+      "name": "Transient versus persistent risk",
+      "mechanism": "A short-lived risk adjustment improves Gaussian EGARCH without propagating a one-day state for a month",
+      "candidates": "HF/GIFT log variance correction with rho=.5,.8 or past-only AR1; delayed/random/constant controls",
+      "target": "original h5/h21 close-to-close RV",
+      "primary_metric": "monthly RV CRPS"
+    },
+    {
+      "id": "H09",
+      "name": "Risk information lifetimes",
+      "mechanism": "Risk information is concentrated early; cumulative and later incremental risk differ",
+      "candidates": "1,2,3,5,10,15,21; fixed and past-only decay",
+      "target": "cumulative and incremental future mean variance",
+      "primary_metric": "QLIKE"
+    },
+    {
+      "id": "H10",
+      "name": "Original return laws",
+      "mechanism": "Economic sign or location corrections improve protected coherent endpoint laws",
+      "candidates": "sign KL projection; bounded log-location correction",
+      "target": "h5/h21 endpoint",
+      "primary_metric": "Brier/sign, CRPS/location"
+    },
+    {
+      "id": "H11",
+      "name": "Asymmetric magnitude",
+      "mechanism": "Economic disagreement improves conditional magnitude beyond bias/symmetric risk correction",
+      "candidates": "level-ratio, half-shrink, k in [.8,1.25]",
+      "target": "h5/h21 arithmetic return",
+      "primary_metric": "CRPS"
+    },
+    {
+      "id": "H12",
+      "name": "Coherent component paths",
+      "mechanism": "Transient risk paths improve joint endpoint/RV/range/drawdown without changing innovation/donor budget",
+      "candidates": "same 1024 Gaussian paths; monotone per-session scaling; full-persistence and no-leverage controls",
+      "target": "h5/h21 OHLC paths",
+      "primary_metric": "RV CRPS primary; endpoint/range/drawdown secondary"
+    }
+  ],
+  "count": 12,
+  "verdict_rule": {
+    "written_before_evaluation": true,
+    "meaning": "Supported exposed-history research candidate only; never independent validation or automatic promotion.",
+    "require_all": [
+      "Matched valid clocks and >=80% original origins, with fully matured training labels",
+      "Positive gain in later cohort and aggregate; monthly/weekly reported separately",
+      "Primary paired 95% circular-block intervals positive at both 21 and42 session blocks",
+      "Practical aggregate gain >=.002 Brier, .0001 endpoint CRPS, or .0005 annualized RV CRPS",
+      "Representative mechanism-specific39-world refit/reselection rank <=.05 when applicable",
+      "No superiority claim if stronger matched control wins or material data/admissibility gate fails"
+    ],
+    "otherwise": "PARTIAL for a positive but insufficient comparison; NOT SUPPORTED for unfavorable primary point loss; UNAVAILABLE when authentic evidence is missing; no forced winner"
+  },
+  "data_policy": {
+    "bounds": [
+      "2025-01-01",
+      "2026-11-17"
+    ],
+    "post_freeze": "Separate inventory/outcome/operations only; never added to historical evaluation",
+    "cutoff": "08:55 IST source cutoff,09:10 native issue; full session i risk data never a native predictor for i",
+    "labels": "Original265weekly(173/92),217monthly(141/76),53/11nonoverlap; retained unmodified",
+    "revisions": "Exclude revised macro levels, ICE OAS and NFCI from primary forecasts without vintages; disclose current-vintage sensitivity separately",
+    "instruments": "Indian bond indices/ETFs are bond-price/total-return proxies, not direct yields. Front futures use vendor roll; no claim of clean spot shocks.",
+    "consensus": "No authenticated consensus: all AR/ridge expectation residuals explicitly statistical innovations, not economic surprises"
+  },
+  "fitting": {
+    "train": "Expanding original matured parent cases, max252; >=40labels else exact parent fallback",
+    "regularization": "Logistic offset parent, ridge10 per coefficient; intercept/slope identity deviations; deduplicate exact columns; location ridge125 with half-shrink and bounded log shift",
+    "families": "Four economic mechanisms, additive and single predefined interaction each, plus2factor; no arbitrary combination search",
+    "simulation": "1024 common-random draws, same historical excursions; transient correction multiplies each daily OHLC increment, preserving common weights and coherence"
+  },
+  "falsification": {
+    "worlds": 39,
+    "blocks": [
+      21,
+      42
+    ],
+    "controls": [
+      "global equities only",
+      "domestic prices only",
+      "volatility only",
+      "bias/slope correction",
+      "delay5",
+      "5session block shuffled innovations preserving common-market projection",
+      "random interaction",
+      "random transient",
+      "constant persistent state",
+      "date-preserving constituent permutations",
+      "exact-copy invariance",
+      "future-information sentinels"
+    ],
+    "selection": "Repeat actual choose-best economic sign arm in each null world; risk worlds separately reselect fixed decay choices",
+    "caveat": "Does not account for cumulative V1\u2013V28 exposure; no pristine holdout"
+  },
+  "source_hashes": {
+    "artifacts\\nifty_forecast_v28\\2026-11-26\\run-001\\database\\acquisition-receipt.json": "d85a547f66f787e173d4feb719efc55e63e97346301d674fc4f8399e1f3594a5",
+    "artifacts\\nifty_forecast_v28\\2026-11-26\\run-001\\database\\cross-asset-daily.csv": "69ff98ff9ffffe26fd0fd119af713cc3b6aa52c1a43c1bcac0eae11ec6f8411e",
+    "artifacts\\nifty_forecast_v28\\2026-11-26\\run-001\\database\\source-inventory.csv": "10a0005c7405b63973b8eccc79c6d7706b947184006aec10c61101dacb972a65",
+    "artifacts\\nifty_forecast_v28\\2026-11-26\\run-001\\database\\event-calendar.csv": "2b8203f92da05d1e2968a2c36242ca5de78a9d96ac3b2dfbcb47581fb6dcc8b4",
+    "artifacts\\nifty_forecast_v27\\2026-11-26\\run-001\\manifest.json": "b5a45a7503da9d5ee5248a5dfba6e8a575ea0513f86d43a47844a833867aeb3c",
+    "artifacts\\nifty_forecast_v27\\2026-11-30\\run-001\\manifest.json": "0518c89c16d246609387464309fd9e020ecadafa3f1a203a4dc1034b17c844d0"
+  },
+  "orders": 0,
+  "max_target": "2026-12-31"
+}

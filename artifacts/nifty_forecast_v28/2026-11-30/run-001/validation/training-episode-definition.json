@@ -1,0 +1,9 @@
+{
+  "months": [
+    "2026-01",
+    "2026-04"
+  ],
+  "scope": "Drop any labeled parent training outcome whose day-to-target window overlaps the episode; refit correction head and its training-only scaler. Previously constructed market/statistical-innovation state history remains available. This is not deletion of the market from existence.",
+  "primary_model": "oil_fx_interaction",
+  "original_cases_unchanged": true
+}

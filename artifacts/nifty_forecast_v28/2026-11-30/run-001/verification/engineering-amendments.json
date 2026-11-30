@@ -1,0 +1,9 @@
+{
+  "scope": "Implementation corrections before corresponding result file was completed; no scored model discarded or selected by the corrections.",
+  "items": [
+    "Pandas3 Series datetime uses .dt.as_unit(ns); applied before feature table or forecasts existed.",
+    "Path scoring dictionaries explicitly merge overlapping RV metric keys; no risk experiment scores had been saved at failure.",
+    "CSV-serialized HF starting states did not guarantee bitwise original path reproduction. Recomputed the original full-precision HAR/GIFT states from unchanged source before running the path experiment; all1325reference path hashes then matched."
+  ],
+  "primary_verdict_rule_changed": false
+}
