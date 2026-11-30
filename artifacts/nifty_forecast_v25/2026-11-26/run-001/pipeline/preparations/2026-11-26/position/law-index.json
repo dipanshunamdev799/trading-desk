@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-11-26T05:47:00.955634+00:00",
+  "decision": {
+    "day": "2026-11-26",
+    "timestamp": "2026-11-26T09:10:00+05:30",
+    "information_cutoff": "2026-11-26T08:55:00+05:30",
+    "completed_session": "2026-11-25",
+    "horizon": 21
+  },
+  "classification": "late current-data dry-run; no genuine issue",
+  "laws": [
+    {
+      "model": "v19_position_native",
+      "law": 0,
+      "p": 0.3046875,
+      "mean": -0.012795661486191046,
+      "variance": 0.0010921358999900815
+    },
+    {
+      "model": "smooth5",
+      "law": 1,
+      "p": 0.3046875,
+      "mean": -0.012795661486191046,
+      "variance": 0.0010921358999900815
+    },
+    {
+      "model": "anchor_aggregate_position",
+      "law": 2,
+      "p": 0.19921875,
+      "mean": -0.02479566148619105,
+      "variance": 0.0010921358999900817
+    },
+    {
+      "model": "v23_domestic_shape",
+      "law": 3,
+      "p": 0.11363636363636365,
+      "mean": -0.026198413694718807,
+      "variance": 0.0007965170627057165
+    },
+    {
+      "model": "v23_sign_reweighted",
+      "law": 4,
+      "p": 0.11363636363636362,
+      "mean": -0.029665328340471517,
+      "variance": 0.00091839847691984
+    }
+  ],
+  "new_issues": 0
+}

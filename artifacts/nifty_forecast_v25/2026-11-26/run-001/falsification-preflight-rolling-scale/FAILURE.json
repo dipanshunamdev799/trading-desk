@@ -1,0 +1,9 @@
+{
+  "recorded_retrospectively_at_utc": "2026-11-26T06:21:47.385646+00:00",
+  "status": "failed_before_any_null_law_saved",
+  "observed_world_checkpoint": "worlds/summary-00.json",
+  "first_null_saved_fits": "worlds/fits-01.joblib",
+  "failure": "New simulate day1 mean-normalization assertion failed because null adapter still used original trailingSD/logfeature/state.sigma while history was a shuffled return tape.",
+  "repair": "Recompute each null tape causal rolling21 SD, its log-feature and prior-return lag; use own-world SD in regression target normalization, prequential means and state.sigma. Original GJR calibration/initial risk state remains held conditional nuisance. Return permutations, candidates, seeds, original217origins and512draws unchanged.",
+  "registered_corrected_rerun": "../falsification/registration.json"
+}

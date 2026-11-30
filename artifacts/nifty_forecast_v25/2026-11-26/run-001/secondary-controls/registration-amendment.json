@@ -1,0 +1,7 @@
+{
+  "recorded_before_control_utc": "2026-11-26T06:31:47.714980+00:00",
+  "parent_hypothesis": "H07",
+  "reason": "Complete the explicitly requested fixed decay toward historical expectation, alongside the primary decay toward zero. A secondary implementation-completeness control, no new fitted parameter or penalty sweep.",
+  "location": "mu(k)=historical_mu+(origin_mu-historical_mu)*0.5**(k/5),k=0..20; historical_mu=0.3*past126mean, identical historical target to primary historical_drift_gjr.",
+  "classification": "Late exposed required control; outside33primary family andfour-memberH11 selector. No new superiority claim."
+}

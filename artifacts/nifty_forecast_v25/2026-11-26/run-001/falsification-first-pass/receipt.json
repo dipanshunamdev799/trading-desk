@@ -1,0 +1,1357 @@
+{
+  "completed_at_utc": "2026-11-26T06:01:12.840749+00:00",
+  "registration_sha256": "460e4ecd7d5545801be7c43597fd6409275989d6842a1e98d9ee7da185722eae",
+  "source_hashes": {
+    "models.py": "d85ba69c58ed93d201e5077c51c4c811b17e21309c6426b436ff823a799565bc",
+    "generate.py": "0c8fec6adb73d4ec730267318926678fc4890ae534571bacffc144fa3bb6fd6e",
+    "laws.py": "e637f44a9b1ded769094b5f307b059d6316d5a30d36ac98bb024118a7b29e36b",
+    "database.py": "282a653aaf6e6c215e7f7047314c215670fae09a3c58543e8ea2483db5ba4357",
+    "common.py": "93d7386a1a6a2e7822218ea52cd6b1f8dd344b393dc9170e7dd3a120b20c5dfb",
+    "falsification.py": "ff1d0f96b204e38486f3a522bb17a4b02008ff1fab0aa86b7b869c793450bd65"
+  },
+  "null_tape": {
+    "first_prequential_index": 76,
+    "first_prequential_day": "2025-04-24",
+    "randomized_sessions": 390,
+    "preserved_warmup_sessions": 76,
+    "innovation_center": -0.03525134380095447,
+    "block_lengths": [
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      12
+    ]
+  },
+  "worlds": 40,
+  "original_monthly_origins": 217,
+  "models": [
+    "zero_gjr_student",
+    "ridge_gjr_student",
+    "ridge_decay5_gjr",
+    "state_fitted_var_gjr",
+    "state_reversed_gjr",
+    "state_shift5_gjr_diagnostic"
+  ],
+  "selection_candidates": [
+    "ridge_gjr_student",
+    "ridge_decay5_gjr",
+    "state_fitted_var_gjr",
+    "state_reversed_gjr"
+  ],
+  "endpoint_laws": 52080,
+  "draws_per_law": 512,
+  "simulated_daily_OHLC_paths": 26664960,
+  "daily_ridge_refits_per_world": 780,
+  "monthly_VAR_refits_per_world": 434,
+  "invariance_tests": 13,
+  "invariance_passed": true,
+  "exact_replays": 54,
+  "exact_replays_passed": true,
+  "observed_selection_counts": {
+    "state_fitted_var_gjr": 95,
+    "ridge_decay5_gjr": 72,
+    "ridge_gjr_student": 50
+  },
+  "ranks": [
+    {
+      "statistic": "selected_brier_gain",
+      "observed": -0.00429480416434147,
+      "null_count_at_least_observed": 5,
+      "replicates": 39,
+      "rank_fraction": 0.15,
+      "null_mean": -0.02550511820496897,
+      "null_min": -0.06635314308553247,
+      "null_max": 0.03629985053418419
+    },
+    {
+      "statistic": "selected_crps_gain",
+      "observed": -0.00018541914941925738,
+      "null_count_at_least_observed": 8,
+      "replicates": 39,
+      "rank_fraction": 0.225,
+      "null_mean": -0.001606818136104023,
+      "null_min": -0.0049159955067435215,
+      "null_max": 0.0021163751222558307
+    },
+    {
+      "statistic": "best_brier_gain",
+      "observed": 0.0021119183659004115,
+      "null_count_at_least_observed": 9,
+      "replicates": 39,
+      "rank_fraction": 0.25,
+      "null_mean": -0.009610862240616093,
+      "null_min": -0.047083542643604204,
+      "null_max": 0.03629985053418419
+    },
+    {
+      "statistic": "best_crps_gain",
+      "observed": 0.00022999041022825004,
+      "null_count_at_least_observed": 10,
+      "replicates": 39,
+      "rank_fraction": 0.275,
+      "null_mean": -0.00046038841531960043,
+      "null_min": -0.0028888220056690513,
+      "null_max": 0.0021163751222558307
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\counterfactual-worlds.npz",
+      "bytes": 107229,
+      "sha256": "c71b06f3275e55703e9a3100d85f16b15a6f8744adefe881422f85326444deeb"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\exact-replay-tests.json",
+      "bytes": 10929,
+      "sha256": "e8cc6b63782bd386f40508c68dd1c9d83fe64e44608ae11b227044789e1cbb75"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\input-postrun-verification.json",
+      "bytes": 1923,
+      "sha256": "ab366ed186c1050fa9218a16b677e529264780f7e40df89733c5517b2f2f5c4e"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\invariance-tests.json",
+      "bytes": 5815,
+      "sha256": "5840a3f7b5453b80c2c87b4d680c3ba9c42ea304d347a8960a2789e82fe30c90"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\observed-leaderboard.csv",
+      "bytes": 2365,
+      "sha256": "79159800fcd42fccc441deaef4615995773e9b6d0597713ecc88d509f1ada23a"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\ranks.csv",
+      "bytes": 571,
+      "sha256": "1442c8074547c06de2b471af4cbcce233c42ed5f586d1372bf9d378f3eb59deb"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\registration.json",
+      "bytes": 8935,
+      "sha256": "460e4ecd7d5545801be7c43597fd6409275989d6842a1e98d9ee7da185722eae"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\world-statistics.csv",
+      "bytes": 10401,
+      "sha256": "d6de6796333b306957f33c766284655523011b72f1454385357bd458525a7397"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-00.csv.gz",
+      "bytes": 134313,
+      "sha256": "dde31e514f4f6fa74a9a211f70b10f60e0bc61487f1bff92d53f3d44f0479bd6"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-01.csv.gz",
+      "bytes": 134399,
+      "sha256": "08213735cf8a894086f6769e8d2262c4af5bbc01f04788db7a63021a5b79414b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-02.csv.gz",
+      "bytes": 133514,
+      "sha256": "45e0fa37c9d6a7d3499122dba992d839e0109574f80555668ced212fa7f00d55"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-03.csv.gz",
+      "bytes": 135080,
+      "sha256": "5b827a16fb933f45adbc6c0e7d012428d0a6569b5bb32e1147f9678ef3549478"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-04.csv.gz",
+      "bytes": 134037,
+      "sha256": "4e3fa833a1bac3a1c3792bf38ddb5e40f69db5900eca1bf79dcb96bc113aca05"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-05.csv.gz",
+      "bytes": 134962,
+      "sha256": "84b330c55681e39b8d8d16f6a73016a864e2f59251537481e5ccb236ced1866b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-06.csv.gz",
+      "bytes": 134687,
+      "sha256": "1785b529f89b20a4d78fa3b2bcd0fb68f6b2f6b81aec88d283da39f02fd622bc"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-07.csv.gz",
+      "bytes": 134408,
+      "sha256": "faae4940a117e600897108e4ef43f2a8d3ecdf88a62467487222e2f2041eada0"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-08.csv.gz",
+      "bytes": 135230,
+      "sha256": "81d8369a9b32d0a9a1ffa32f664c5b4b12780df1b3fcd92832e16c6e4728cb1e"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-09.csv.gz",
+      "bytes": 134266,
+      "sha256": "b135e4ee3a8f4b124a9249ebef6f68f817eaa5eb236316c1fa63558c46253753"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-10.csv.gz",
+      "bytes": 134127,
+      "sha256": "cfa31c4f99e8e1bbe9f59c50ea0e18e1f2688604cf071d35a611099cbd6d898a"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-11.csv.gz",
+      "bytes": 134312,
+      "sha256": "ace5df27926177e1bf7d1a0886a65124cb5674c124f5167a968de85846fefcdd"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-12.csv.gz",
+      "bytes": 134611,
+      "sha256": "455a56831dbc74777aa9e357787433bfb0c5d38a93aa6b054abb71f03a2a2c1d"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-13.csv.gz",
+      "bytes": 133810,
+      "sha256": "6d9aac1e0c82153ec9b1320de636a3d8fd128a915e99aa2105a9f5ef37ed4213"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-14.csv.gz",
+      "bytes": 134549,
+      "sha256": "05ae72db4c52c7399666a697660a7534b8afd5c65f8caa6450e39ceae428d9e2"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-15.csv.gz",
+      "bytes": 134092,
+      "sha256": "da5644babf105f429035f077a77dff913eac125cef99fc731bdfdbf8e6fcfd88"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-16.csv.gz",
+      "bytes": 134712,
+      "sha256": "b6bcc2b7da9105c603bd4ac27754afd0d042587ab02080bbc532e279f8e52fdf"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-17.csv.gz",
+      "bytes": 134713,
+      "sha256": "0108503cb4003b3409b854c5b9b81db195469cf663788b74ff8de56f3174082a"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-18.csv.gz",
+      "bytes": 135254,
+      "sha256": "2dfa104c590b30ad920ee5f2c158ddc69717724a2efb409588d2f8a09686dbdb"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-19.csv.gz",
+      "bytes": 134250,
+      "sha256": "62bd5abe7654a6630d554825a23c63ef1fa11857af6d3d5395c094ab5dbf80b8"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-20.csv.gz",
+      "bytes": 134776,
+      "sha256": "23ec2481a289cd634cd5913639e708b7b0686ea55333b028913d3373d0b66cf4"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-21.csv.gz",
+      "bytes": 134503,
+      "sha256": "d07482fa5ed014ee7b25599951ac4017c1ed95c400413cd0dd7ae061dbfc6e25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-22.csv.gz",
+      "bytes": 134663,
+      "sha256": "4f8d0117e8eb7e15fd90a6938a58b1fdedb3bde91fe7c659e1d601d12226288b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-23.csv.gz",
+      "bytes": 134529,
+      "sha256": "b56d885668119c5ed3501b9989194eb709bd3fb537ece2ce8b4d013699f4e2dc"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-24.csv.gz",
+      "bytes": 134249,
+      "sha256": "795a8646d2d001ad2c7791abfaa62cef028d99a885acbc5835c1945fd35f5691"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-25.csv.gz",
+      "bytes": 134879,
+      "sha256": "bdbe3c09c8937c7e17a40940fad668280157fe772e61d4260bc466347b70a53f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-26.csv.gz",
+      "bytes": 134651,
+      "sha256": "114859f9a8ef78127bd5867296776148eea1389a484183dfd726bd6aeb6356e8"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-27.csv.gz",
+      "bytes": 134186,
+      "sha256": "f6977725b2da285f3fe6668a994949f4851a295ad23406958461500a3972c420"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-28.csv.gz",
+      "bytes": 133923,
+      "sha256": "8740709a7a8a466393aba9dfd974e36b39565d343d44789b05469387a223d046"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-29.csv.gz",
+      "bytes": 134928,
+      "sha256": "c3d8922943aba523a6c46c3d162a11583e735ffbc49b39e7dfc147f48a72bc1e"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-30.csv.gz",
+      "bytes": 134680,
+      "sha256": "98242c7b0e6408e442d03a87f4b03d4406a3d0f1a480e615baea4e67b8e167e1"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-31.csv.gz",
+      "bytes": 134824,
+      "sha256": "488f6e220a7bbe829746be307a1638d15bbf0e0f8461dd9f270d7b8bd08cd9f4"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-32.csv.gz",
+      "bytes": 134831,
+      "sha256": "55197327eb382d269be04fa27d377cd3c9234419873c0f0a0e9e48eff0d2be51"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-33.csv.gz",
+      "bytes": 135298,
+      "sha256": "b394f233da5c854c01c2f6a1a6dad4aa7be64e72ff37b1dd63df7c3eb03b55af"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-34.csv.gz",
+      "bytes": 135034,
+      "sha256": "a350bd19a8ec47dc916e4bb1b9da0864b66ada118d7a765a184c57fef2adaa55"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-35.csv.gz",
+      "bytes": 134778,
+      "sha256": "600b2db7fc64736e43a65e9562f20a15f01d0125cc36f123e48f59beadd1e333"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-36.csv.gz",
+      "bytes": 134260,
+      "sha256": "751b59022e59da083471ceb343497286b36b85f7e928afe6393b1f9be0242b56"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-37.csv.gz",
+      "bytes": 134235,
+      "sha256": "43f432de1addfe2ed49587f1a13e347e974335805787370a9d1cb889d8ddf292"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-38.csv.gz",
+      "bytes": 134180,
+      "sha256": "b4e42905ec6364451329db5e89449a10e70251cb474080b169a7a34bf7d6d506"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\cases-39.csv.gz",
+      "bytes": 134040,
+      "sha256": "fe28e9341e198e32223f6955fd6ad2ac8eccfc8f6828ea3197d8b4536aa8fff2"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-00.joblib",
+      "bytes": 4090985,
+      "sha256": "b5712f04090cc30b709be255e0563a52c5fcb866b4b252766ad5661cf525c170"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-01.joblib",
+      "bytes": 4090955,
+      "sha256": "3e416e335bd574bbe073f5869966b97d162f0adbc3063b14e6564915ef67e1d0"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-02.joblib",
+      "bytes": 4091230,
+      "sha256": "09cf9f8cd70076be7c86b60268b352d31a44fd2f21ea4b2a8715aa58daa38f16"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-03.joblib",
+      "bytes": 4091271,
+      "sha256": "d42d820817712e9ee2fdc22f7b1dbb537bf1cfdac41bfeea268f05c07a703795"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-04.joblib",
+      "bytes": 4091234,
+      "sha256": "79e4840db4be400d0f2efa65f00d64648c60f7efe16381dc493776b81f74bcb9"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-05.joblib",
+      "bytes": 4090825,
+      "sha256": "12c27fab5e3376d301496317ef7f71fc8d66f44757e1e37e47bf324d86eed224"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-06.joblib",
+      "bytes": 4090049,
+      "sha256": "208ebf4cb16fadafed9e9393baea989eb0a75b0996e7cd6756c4a9f124822863"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-07.joblib",
+      "bytes": 4090762,
+      "sha256": "8f6c1788f27e7070dd1db89346a0606c239acfcba2a457dcbc59b1823eb44516"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-08.joblib",
+      "bytes": 4091147,
+      "sha256": "3b2a0490215a99c5b6f95886be936d455fb2d299192029b459e655b4b4ce7075"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-09.joblib",
+      "bytes": 4091120,
+      "sha256": "323dc3c316a2f892ae4c90a667ea8a940dc16f07b310f547fdbeb004a27f7d65"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-10.joblib",
+      "bytes": 4091334,
+      "sha256": "013b57e8abbe6a2a9794849f302104add235d0f02499cb687d4b3ec857b2c0d8"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-11.joblib",
+      "bytes": 4091403,
+      "sha256": "0d54f987d83de932071c7591cc81efb494e72fcd7175132461f8db1d8f462d83"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-12.joblib",
+      "bytes": 4091036,
+      "sha256": "2bf6aa885943c68a0151acdd963d743136346b827dce239afdc3672c7849cd16"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-13.joblib",
+      "bytes": 4091213,
+      "sha256": "79dc61c22c5c4333bddb242dfa803a3d23762893c6418cf2ea336488eec422e1"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-14.joblib",
+      "bytes": 4091528,
+      "sha256": "fd62f2e85cbfc980be3e2ac2177515a1769ad0876b06df092d4240ea9549a58f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-15.joblib",
+      "bytes": 4091390,
+      "sha256": "49230c467129073b00b482a9b12347587d810d67fc71587a91aae416a7e6ec7b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-16.joblib",
+      "bytes": 4090851,
+      "sha256": "2a4d5e59dea17269925e3e473ffee44c06c80e49cbd217f40442bd8a788bf238"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-17.joblib",
+      "bytes": 4091094,
+      "sha256": "ada66deb489059d88bc1aeba65bba0577533b0beb29313a890e5ea2ae01a35df"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-18.joblib",
+      "bytes": 4090561,
+      "sha256": "de4fa9ec907f3d316eb4dd5e7ff12c001a2d8277de807ed997021af16d573f39"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-19.joblib",
+      "bytes": 4090773,
+      "sha256": "1f19d715c7001adb6dd40942f286d1facf72fed44ac21238b9be037f30127c53"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-20.joblib",
+      "bytes": 4091648,
+      "sha256": "2e78e26cac13fdb9963982eca4080d91f6df409bfe70be7b31be06cbc7fe4639"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-21.joblib",
+      "bytes": 4090646,
+      "sha256": "f73eb198931f741a96aad12cb6a95754a769e2a7b4d51c41bb2a681f18b0d847"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-22.joblib",
+      "bytes": 4091064,
+      "sha256": "69e8f9fef8ffa56a9edf7ded3cab2b2cfb846c72ece5b5be6c68b95dd6890d61"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-23.joblib",
+      "bytes": 4091457,
+      "sha256": "48040502b5cb06d59fc787a5de6cdee39c6d32f24f83facb73666ecabde41010"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-24.joblib",
+      "bytes": 4091340,
+      "sha256": "e0b5dcf6b7fff7d0ec3c6eab2d1fcd7b306ac186daebe542559a7b2d256d736c"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-25.joblib",
+      "bytes": 4091044,
+      "sha256": "a7fe982457499af3102b340dba88b84c1a860324547daa1c0b0b429aae38d98b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-26.joblib",
+      "bytes": 4090227,
+      "sha256": "23650d88b9a942901f6959ab4f63c63204e0afd773961b8e77ef8135e8acad2a"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-27.joblib",
+      "bytes": 4091240,
+      "sha256": "d948e4ed41b2e954cb279c74a12771c0d2af2a900b80ba0aac0c954d824d0830"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-28.joblib",
+      "bytes": 4091106,
+      "sha256": "8691acb2cb8221c9354c1e6a4b234bda5307717491016d6a8ca845df1459adc0"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-29.joblib",
+      "bytes": 4091204,
+      "sha256": "ec5b7b5e83e94b8aa77add659a494574f8be0afb52cdfb6dd83d34ba35c0036b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-30.joblib",
+      "bytes": 4090922,
+      "sha256": "42e7ce78fe2cf604751018bada6ec669ef9b399f1a9663cc3c379a99cea0ce92"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-31.joblib",
+      "bytes": 4090851,
+      "sha256": "8f97016f280080bc0dcf5c82a9592e0787d9b91ac2319b778d24b30ebd4d5683"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-32.joblib",
+      "bytes": 4090780,
+      "sha256": "643abbb3f38f16e32b274bf606d8a46e0a8dde89cb4356dc8910050af35b7b6b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-33.joblib",
+      "bytes": 4090431,
+      "sha256": "212b08cc93abc5bb7e45b2cca2cd14b17b828d4d5f9bfe46cf1ed50dfe96dbff"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-34.joblib",
+      "bytes": 4090690,
+      "sha256": "7a0dd89a66b6e8652aa0d6a5570efaf14dab1db52b8a0a5d2e4b787d7dad80fd"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-35.joblib",
+      "bytes": 4090595,
+      "sha256": "e0e45578a6b790f645071e4de34340c476c29e1d14b9f7443e833b8c9fe805a7"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-36.joblib",
+      "bytes": 4091257,
+      "sha256": "e66b97d4370ae4364838aab239bfa45d48560233ca06b1f037d438b44e9d62f1"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-37.joblib",
+      "bytes": 4091054,
+      "sha256": "19447e4638a06719fcdb503b37948648432c4686f8270820c2b3dc842403bfda"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-38.joblib",
+      "bytes": 4091158,
+      "sha256": "085f1afbeb7418df3a06a15c51b49cd0cb3471c773a9e8f1bc4ba6c68cefb749"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\fits-39.joblib",
+      "bytes": 4090716,
+      "sha256": "16ac3652525a0bc9f4b7b724a764026ecdcddf5f09d9df18e854747a66615cec"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-00.json.gz",
+      "bytes": 130312,
+      "sha256": "31f5a15aff42c941bfd200a46c8899760b5880d099236c004feb508371e0b755"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-01.json.gz",
+      "bytes": 130305,
+      "sha256": "b1e78b323cf2d7116fcd17d94d2cd7d6b78986ec5b6f83d9544244cc1d94f007"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-02.json.gz",
+      "bytes": 130397,
+      "sha256": "87f5fce41340018bc835f90b40c689d2ab2157b6d66fd1d2cd1f350afb1db2a6"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-03.json.gz",
+      "bytes": 130429,
+      "sha256": "e1d7890560a1bb7e20d4d7955b7611f45eff2ecd114950e0cc11e150697f9cac"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-04.json.gz",
+      "bytes": 130411,
+      "sha256": "c6e3e9586ebba9da8ea6937c52672705b275985eb7f984279d339ea3a7eedc28"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-05.json.gz",
+      "bytes": 130382,
+      "sha256": "591e0d30c4925c71609b5ccebef34795f72312a0f7a4589185d92f8af381898f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-06.json.gz",
+      "bytes": 130303,
+      "sha256": "e86943f2d52e0704860fa77a01b3668e9af202636776ca11274bfed9a5d7acb2"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-07.json.gz",
+      "bytes": 130302,
+      "sha256": "c0a4be42e52a15b74bcdd1156f0aba1068ed818116e531894459da2b2e21035e"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-08.json.gz",
+      "bytes": 130245,
+      "sha256": "bcb7402214e11d1a6c9e626ca80cfa56239ed50c45ef81c9fbfc1214118cb3da"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-09.json.gz",
+      "bytes": 130329,
+      "sha256": "dc789d2b2f4b81c41083b460a433e0111b59fe9a6d084f6d0be8e2e6bd666cb8"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-10.json.gz",
+      "bytes": 130375,
+      "sha256": "23b8942bb13c5fde661d9bc56b243d4cbe75996eef120bfd2a9630b8191af026"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-11.json.gz",
+      "bytes": 130310,
+      "sha256": "2e7dc2909c21a976d63466028cc8d918bcb05ab67a15e792e453ae342e92cd42"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-12.json.gz",
+      "bytes": 130387,
+      "sha256": "ba59492fb1e6138bbfcf796fa35aacac8a1ea8a39c73ad2b36da2e1e6d8e1ddf"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-13.json.gz",
+      "bytes": 130417,
+      "sha256": "129a3c3dcb1f714fed18a9ffbeb28f89ca8d454409a9c95d1d18954f0ef85f25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-14.json.gz",
+      "bytes": 130354,
+      "sha256": "62af37f89fb0e809749d45ace27b6d6dd3c9770d26e42a45db77ee6786116ffc"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-15.json.gz",
+      "bytes": 130352,
+      "sha256": "09bda66443ac443fa5eb803b632af40221c7517daf7ee5be9d4ee611cb39d981"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-16.json.gz",
+      "bytes": 130348,
+      "sha256": "ab9879cbc2be324540712ebd60ed6be19d2e20b4279fca21bee10958e5c4b4ad"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-17.json.gz",
+      "bytes": 130344,
+      "sha256": "671c7be4d49a721400eeb4781dc183ea5322962f0d9b93487e51e95d21250dc0"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-18.json.gz",
+      "bytes": 130300,
+      "sha256": "e0ec70907326c03ff26d7f921f664a4164edeeddc9e6a31d65ad214dac1ff2ae"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-19.json.gz",
+      "bytes": 130379,
+      "sha256": "5447f2dee89ae08041d569d4961947b166f6efa0f55f21755a516576cc9e94da"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-20.json.gz",
+      "bytes": 130313,
+      "sha256": "e79b59c5687a6e312e02eb8f4f46bf30c283e01eeac9e8bc7027194fc1897430"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-21.json.gz",
+      "bytes": 130438,
+      "sha256": "516eab8733948ab2433a5194a403c07859bf2061cf692ae3d846ba290fb9d25f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-22.json.gz",
+      "bytes": 130411,
+      "sha256": "f5ea16f51b8dd4e6e04f6fe68f44b2d23da7ef622364bea62f5e01e932f6e97a"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-23.json.gz",
+      "bytes": 130291,
+      "sha256": "f0cb323015a2cd7ff439b1f72b0b4481d429b9072421f055e12b6faedae8f98f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-24.json.gz",
+      "bytes": 130347,
+      "sha256": "dae38d94c72899c6d24f03c24594ca2b8f878c28268bab42088321273748ffb5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-25.json.gz",
+      "bytes": 130301,
+      "sha256": "91ef358fc44cef1891a83cbc26b9a21ce2354e27555dfee4d16f1ca26d312a77"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-26.json.gz",
+      "bytes": 130329,
+      "sha256": "f39740882370f2d9054744c27dcb2f5153034b59ac854430282560661e547c68"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-27.json.gz",
+      "bytes": 130404,
+      "sha256": "cf836448b17b3802280d9e740914f79ec71db2330316c091cc6f9a58734e152d"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-28.json.gz",
+      "bytes": 130286,
+      "sha256": "34c294df7fdef2273b5c0a570fdcb51c89ab19f3ca27a2edef6e2aae5764c35c"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-29.json.gz",
+      "bytes": 130321,
+      "sha256": "5182cf9dae779b9810c86f2b44adb6255720aea1fd47d0afff5882cbcf60ad46"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-30.json.gz",
+      "bytes": 130351,
+      "sha256": "a4f47f17c0910a1d5f20401c04f197af699d83188a25920f909386a30415f64f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-31.json.gz",
+      "bytes": 130434,
+      "sha256": "198e5aa120e0c964f9536ead43a05f4125142d37367656856a82b3496936564c"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-32.json.gz",
+      "bytes": 130390,
+      "sha256": "7b51fbc654352adf7dcac908e2342a9e1a51da3cfdca355662d1308b57211ae2"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-33.json.gz",
+      "bytes": 130348,
+      "sha256": "487d5ac50d5f38c424dbd23974acb0cc3668d3217107f09fdeb37ffafb03b308"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-34.json.gz",
+      "bytes": 130445,
+      "sha256": "0e92cf01fa6d8281e303a1192484f96e01dca7773bf913d3197748b7170b36e0"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-35.json.gz",
+      "bytes": 130256,
+      "sha256": "dbb102379bdf69a0f5641e793d3be8a3b204c4c9f9e9d128559e611662da7015"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-36.json.gz",
+      "bytes": 130175,
+      "sha256": "ded07d0ddefffe2117992c7e6ec048ef5c4d495e01d56ab4843ae290da5d2268"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-37.json.gz",
+      "bytes": 130350,
+      "sha256": "a8d4637ecbbf289097b6b2e6e791f0a7360394440182f932d6e134fe8e6b5050"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-38.json.gz",
+      "bytes": 130451,
+      "sha256": "e4322f77fd23570e21c4cc1c84cfa363ac06c8bb9e17747728e17a6583c08dc7"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\recipes-39.json.gz",
+      "bytes": 130325,
+      "sha256": "fcf9a23486f9e0410711cc6cb5ad69cbec3d584d5b24f9f410289b82940de597"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-00.csv.gz",
+      "bytes": 18505,
+      "sha256": "cd5c95a3c0b8ba4d06b6806657a4da8893bab36a57ebb7005dc540fe35fe299b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-01.csv.gz",
+      "bytes": 18599,
+      "sha256": "b825272d16b2ce66bba1cf27b5356606f379ca2e0a4383421b35cb50767ae823"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-02.csv.gz",
+      "bytes": 18431,
+      "sha256": "347038739b7c075cc7589fefcabe396557c08bcbde7ca4f5d4b7c1cf67a7847b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-03.csv.gz",
+      "bytes": 18521,
+      "sha256": "91a8d23c2871bb3efc9f9a70e1c4dcbff4cc061ceb990a342df22feb9c851877"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-04.csv.gz",
+      "bytes": 18431,
+      "sha256": "410eeacd9e9f014d08bd4dda614be8de53b855d0f81d80ad9f72b77ac1760e0b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-05.csv.gz",
+      "bytes": 18511,
+      "sha256": "07ff21bf575b4f15bd52a2618e161863f1cd26115c7264ab320d6b0079fcbdb8"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-06.csv.gz",
+      "bytes": 18618,
+      "sha256": "4123bed7a5d6f814918a5b88c1aefcaaabea6710d9f48bcdcfe8f5afcf24bcba"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-07.csv.gz",
+      "bytes": 18467,
+      "sha256": "afd2f72b5d3bf48bf530262713b9c7c88f399ea6043d7cb3d5c063fa1a3da291"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-08.csv.gz",
+      "bytes": 18616,
+      "sha256": "343b829fdc2d78ad5fa18ea8ee8ee6d41019fee09b484512e84631a1d9b01652"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-09.csv.gz",
+      "bytes": 18450,
+      "sha256": "cad1098a0e772230303053b051f160d25edad9f79811cd3d1b479b66e5e37136"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-10.csv.gz",
+      "bytes": 18539,
+      "sha256": "7f02a2564dda3076b94719c0e8c6ea161252e0b438889086c9af5d5ae085b6ab"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-11.csv.gz",
+      "bytes": 18488,
+      "sha256": "3c7abd496344a1a64c6428170154bd78b0f77f9fc6b95b225dc7527dbaa56ed6"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-12.csv.gz",
+      "bytes": 18462,
+      "sha256": "ba954cc2935a2451c2c59392ea7719b98861d33ee3d491edbe39c4fcbc33ea42"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-13.csv.gz",
+      "bytes": 18589,
+      "sha256": "8137f243642b3de9648b59dc67b79279d4821baa24c590fcd6e3930446d0038e"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-14.csv.gz",
+      "bytes": 18576,
+      "sha256": "8d508c84d2f1b775400a1f746b3f02421f801fb25660924521fd84b592c17f84"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-15.csv.gz",
+      "bytes": 18358,
+      "sha256": "081ac941f8b996135c4a1bd3ce295befb01d678986b26d8b3f0457f2a233761e"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-16.csv.gz",
+      "bytes": 18564,
+      "sha256": "f4ac885a0e45467410d123ee3bf170e3b0c6f44a521000bf039bbd7dce883f75"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-17.csv.gz",
+      "bytes": 18632,
+      "sha256": "d9f28d7b54034406aee9b2f13c25c378ddf383c7235bd3038c0b9e2f359db2a2"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-18.csv.gz",
+      "bytes": 18604,
+      "sha256": "f909097eb334018c5b5577bee30a152e91c90b85db140159399a21285d0c70f0"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-19.csv.gz",
+      "bytes": 18525,
+      "sha256": "f6fce354b8390f4050d518894c852f1e401565a6f959ac348c335ea14f189723"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-20.csv.gz",
+      "bytes": 18630,
+      "sha256": "a84c6c220520396a0a45ffd33d345f01f48cab2b32b97de2f9ee03569a163bc9"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-21.csv.gz",
+      "bytes": 18610,
+      "sha256": "db3f32046e9684fa1a4f8d71100ed6b7ce3652a8652785c69a0fb2c00b6c21a0"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-22.csv.gz",
+      "bytes": 18535,
+      "sha256": "0638500240db0b7290030abab4a8eac80366d6ca1455cd6c5e1d9ff7e733cef1"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-23.csv.gz",
+      "bytes": 18488,
+      "sha256": "c78a897005922efe5d8260b878140e78c67faa5f23eeacf90a49ee9b92b19352"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-24.csv.gz",
+      "bytes": 18573,
+      "sha256": "a1ee6627dcc53491bce814dbf02c9ccd3db9a3d782a1c11d4e7f9d082e86f6b1"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-25.csv.gz",
+      "bytes": 18593,
+      "sha256": "85ec7a92f2ad6b6e36704f83be77ebdefdd65aad71d6f662ffe6748cfaa49116"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-26.csv.gz",
+      "bytes": 18623,
+      "sha256": "6f9fb9c12a2b933cfc3807add721679d9bf62cb84d213d872aeba66d00cb5b47"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-27.csv.gz",
+      "bytes": 18401,
+      "sha256": "5bc09f3ab2b10a5720f140a65c688596277d82f22903761bf4d53e5a9c10c0aa"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-28.csv.gz",
+      "bytes": 18492,
+      "sha256": "b63a79c9740756d4c59e2308bc5817036eb4cfabdf723ba8a0a9c4d2ea65f7d4"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-29.csv.gz",
+      "bytes": 18536,
+      "sha256": "b6deefe5edde5238efdd60a02b86962816171c46e92a125f39f084c9222b200c"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-30.csv.gz",
+      "bytes": 18409,
+      "sha256": "6621741d982c378982f0340e73a835cf31036dc52835713ba05e7916ee4eaaa5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-31.csv.gz",
+      "bytes": 18550,
+      "sha256": "3dcb6479368bbb73549da5fd2a49631267cd2a29f8369aae8e4e87a1151abca5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-32.csv.gz",
+      "bytes": 18682,
+      "sha256": "cb1c8f7f668eda7f50f113b00aa4bbcd5f9f119295b266d063dd832f7c65f89f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-33.csv.gz",
+      "bytes": 18624,
+      "sha256": "2038b2f2c790d9fff50ffcccc4cd4147b701ff8b1e471fc9561047a946c02485"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-34.csv.gz",
+      "bytes": 18479,
+      "sha256": "e116aaaec9faac900290c654809fed1a70c83b2164e80286858c1e80b510462d"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-35.csv.gz",
+      "bytes": 18557,
+      "sha256": "74b2d11fafb0fc031d524944b9b80ba8cede51d061c326f73dc80f14ee53bd4f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-36.csv.gz",
+      "bytes": 18464,
+      "sha256": "2c4d7eabc5c89122e7d4df68628d7a763c414dee1b485daf57a6f246c11653bc"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-37.csv.gz",
+      "bytes": 18608,
+      "sha256": "d8820a2c36dccc93feeb186942cb71e59abdbd78453f94c8a8785db802b9a078"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-38.csv.gz",
+      "bytes": 18548,
+      "sha256": "a32033d9bda96b45247fc32127e48cf54eead5cdb2ad1d2d896263ea8c3f6ad5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\selected-39.csv.gz",
+      "bytes": 18618,
+      "sha256": "4a611240858f9a35771d5a15d0fcf5530daf0f18a0c3dc5dbabd57b4a3a6de2a"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-00.json",
+      "bytes": 583,
+      "sha256": "33ed1acc114ed597a8313edf7bd51f93650e0a6a8e3886a65af7bbfc6f5fccba"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-01.json",
+      "bytes": 577,
+      "sha256": "18239a2c90d0c21e9c51a784b4f27b28e99bbe6374513a0eb870a77ee32233f1"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-02.json",
+      "bytes": 584,
+      "sha256": "4464bf756f95b3b8d2ed1730059381ad64c65311e38eb1199a81f7fb9f2894b5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-03.json",
+      "bytes": 576,
+      "sha256": "842f3077c3c58d2f9292277a489620dba0c84eddcee440044f740e806ff9b345"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-04.json",
+      "bytes": 583,
+      "sha256": "90f14e89730aad33bff172d41906dccf9a5fc9baab51d160348819e2c373b161"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-05.json",
+      "bytes": 584,
+      "sha256": "6cb15acb5cf87d36c9620b131dee482150cd6bec9fe0c2c5593711396376ddd8"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-06.json",
+      "bytes": 579,
+      "sha256": "598cb2f9af35490de8dd0f063f49af2af03e3210fb3effab7a48a377d6f31a6d"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-07.json",
+      "bytes": 578,
+      "sha256": "52374fc7e996cdffee374e1d30d0f4551f70e216ecb6c6121413304923743560"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-08.json",
+      "bytes": 575,
+      "sha256": "64de570f01d4185042abcd7907522d554be7b9b223d1e3dfdd624032e32c4b81"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-09.json",
+      "bytes": 576,
+      "sha256": "a8cdba15e99bbe0fa27cd025f8489387f07918ca6807ddcee84a5edf879143cc"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-10.json",
+      "bytes": 579,
+      "sha256": "b58e144a0eda98c276ed68592fdeee624e31b67d977d907e00c0602ecbeadaf3"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-11.json",
+      "bytes": 579,
+      "sha256": "64192c81db2b9bb27ef586476ceecf6cb8c4b9abee80732b5b665593b72451ed"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-12.json",
+      "bytes": 583,
+      "sha256": "4b0d2181a68ec76de4959d5d78f46248f9560a5e2b2cc704829082380bc6c8f7"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-13.json",
+      "bytes": 578,
+      "sha256": "035b7ca8d65d30346ad9e06704fde98eb8387acb952e33156528345a2c34db1c"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-14.json",
+      "bytes": 581,
+      "sha256": "a28517f8715df01dcbf6956fdbd0df3d09634d72db01808ec1816b43793feade"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-15.json",
+      "bytes": 578,
+      "sha256": "b1316bde0281e8f6006fc50f9838545a8b01c41cb65fc1542124e5d5e1703d9f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-16.json",
+      "bytes": 578,
+      "sha256": "c0dbc2ba2b18b8d17fdeddd3aa80585346fc43c1ec10230610743f0b7cca2ca4"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-17.json",
+      "bytes": 578,
+      "sha256": "7640fdeea347db1677bcb2fa261027d4179410f7ba85a4f69c08f4b1137693a0"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-18.json",
+      "bytes": 579,
+      "sha256": "731211b7ef1c0f60ab9b617ad39134b0eddbbbd9d3397086aa0d99f31d6260c9"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-19.json",
+      "bytes": 582,
+      "sha256": "cc0445f4064d4d60bc898046b4c83cbf9ae1b46d650be1fa45534d7a86908336"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-20.json",
+      "bytes": 586,
+      "sha256": "d3527a1cb7e8b2c084812c272eb3dd89289e530843af21d7ab73eb767cd92297"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-21.json",
+      "bytes": 582,
+      "sha256": "7e64158df6b36b87ce0f0aac01bea43012895475f0b101a5a5026faee2a784e3"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-22.json",
+      "bytes": 577,
+      "sha256": "150fab1ff5a69b12709a36e70f71ef36791ca3369a4efc672f205bf3a6c51597"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-23.json",
+      "bytes": 581,
+      "sha256": "0a0f1be7a950d53e9b38b1d829d1679253cee7905770ce5e62c0ff8ebe8e4d01"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-24.json",
+      "bytes": 578,
+      "sha256": "f4e63d7f8e42941794a19da33e51a1c85f353fa816c955bfa1b34db706ce8b4e"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-25.json",
+      "bytes": 578,
+      "sha256": "206ba62731ac2fa749bda4c7a2bd121444e1e230f2107748ddb4ff14e3eb6d33"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-26.json",
+      "bytes": 581,
+      "sha256": "ad197ae98196e28c5c17ef1a00db4f9fc2e6aa5ae66cd0d31fe5378f3f597b00"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-27.json",
+      "bytes": 575,
+      "sha256": "3ad44e1eb4ab139188a175f73e4954a95b4bb2170a0a3f49ef2abc02ae31b71f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-28.json",
+      "bytes": 578,
+      "sha256": "351fa853424d263b8b7af4166a9d23673f30d7152fda2ba95a7654a0ce2a73ce"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-29.json",
+      "bytes": 583,
+      "sha256": "db8c29fb707d0bde72a7a215834fabde6d9281d7017f6185ca100ef290b4d651"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-30.json",
+      "bytes": 584,
+      "sha256": "da270e59b8fef57d030d27cb9b865fb2c066cf093618a05e1f92cdb257fceb06"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-31.json",
+      "bytes": 580,
+      "sha256": "47051b2745ac498cfa17b7f62492ac171f01fb2d65e2681ea34641dfee8ea3f9"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-32.json",
+      "bytes": 578,
+      "sha256": "c8d3354cee2305d209ef28542bb274cfbdce58f99bc9dc915d3022875d8a9f72"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-33.json",
+      "bytes": 577,
+      "sha256": "5095b02f3ce08a8b3cdcf2aee1d82ff20e40a869ef8150ffe2765986971e7191"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-34.json",
+      "bytes": 584,
+      "sha256": "f394778122bd875f4672a5569a54772754713e821c4ede6d6de773d334f3df39"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-35.json",
+      "bytes": 579,
+      "sha256": "43839494d558cfb6aae048589bc3c00b2489a96a40bfba5904e186be2e6ba748"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-36.json",
+      "bytes": 580,
+      "sha256": "673f45a7136c1e892dbfd95bb859f0d6f206d270e6cff83f5dc599c7878bad5b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-37.json",
+      "bytes": 579,
+      "sha256": "3bf479d185a2fd7d36e1425c2bf25663b4ff497915b93bfab3a36a1c1b0cea8a"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-38.json",
+      "bytes": 580,
+      "sha256": "293ca142f04ebce0e126214c4f475018899a9447744f06eebef365b9b7c8241b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\summary-39.json",
+      "bytes": 576,
+      "sha256": "1c5991796df1cd2cc607c5563b7d368e41abfb2fc827a604169739efbfec5f48"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-00.npz",
+      "bytes": 2476447,
+      "sha256": "06fff87c22649fe4c54777a9fcde2a51dc5433963f0e99f2ab91c985164ecddf"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-01.npz",
+      "bytes": 2476860,
+      "sha256": "3963f1b98233e8fc023e6cf1b09e22e93696029ddaa6bf0b13252103512d99f5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-02.npz",
+      "bytes": 2474554,
+      "sha256": "5584f331cdeefe15f4f615794c78887bcb62496095e5eed2fecfbd65cb58642d"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-03.npz",
+      "bytes": 2475244,
+      "sha256": "0c33c73a065be16ca8a10b3595456cc5cf07f72e234f97b937d68f1e002b6c60"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-04.npz",
+      "bytes": 2477408,
+      "sha256": "be6d88632973f7d9990a7befbfce74e2f96570d57fcf0e19145d5f61aa462a56"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-05.npz",
+      "bytes": 2473158,
+      "sha256": "1de405e5f7e4b11d2f576a67b94a6e7c1aeb6a4ad65cf01cdfbd53036eda9ebb"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-06.npz",
+      "bytes": 2474598,
+      "sha256": "c0a2155713ba281ca355041b2ac5518d844b7ccef534b5580ab68ccf8baaaa17"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-07.npz",
+      "bytes": 2475159,
+      "sha256": "936381244fb8f9cd917a85705c8f5ebeff4aed2a77600afb4d1a142c1a8f83c5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-08.npz",
+      "bytes": 2474517,
+      "sha256": "396a59c0233d7b7d2968716f5366d38cca6bcc54ab412ee96f4e5875fc0c5dbf"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-09.npz",
+      "bytes": 2476146,
+      "sha256": "84b2c71b67e103dfc59c93d77fb794b53bb7b0768b56483ec415eebeddccf72b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-10.npz",
+      "bytes": 2474969,
+      "sha256": "42b27df25eb24c02f36ed6c08e6ad9ec8d534713efefc16936d437eb474ed4e6"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-11.npz",
+      "bytes": 2476756,
+      "sha256": "129a565fd1de0abf94f9590a54303da5355d1efdede2f44f31e7d96d2337dc90"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-12.npz",
+      "bytes": 2476098,
+      "sha256": "9b77061ccc724f6cb3bb12c60df9544741761af72c7b2188b01449a15390eda6"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-13.npz",
+      "bytes": 2476202,
+      "sha256": "170b451677b5e9ad348624c7e2f4cb34f4a927754364de70d9916d64c792ff7d"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-14.npz",
+      "bytes": 2475790,
+      "sha256": "cc10d50807fe22655ff8d59b612f483498c886a81a896780ef1acdcbe90345ae"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-15.npz",
+      "bytes": 2477441,
+      "sha256": "cdffdd40a1f548fbf0bfb216d26a6ff8590d882dd917ccc2d93874911b40e07d"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-16.npz",
+      "bytes": 2471088,
+      "sha256": "5193e62477c8176827436d869c574e21d1b15c09774ab8388cbf9b5d368422f9"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-17.npz",
+      "bytes": 2475503,
+      "sha256": "b7a92fbe07016c7b4e54d808a9642684b7ceed9390d0c33b2cf0dfd25cf8cb1a"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-18.npz",
+      "bytes": 2473746,
+      "sha256": "acd1a92797606f9b6ee6c2c5349ee64b4646e0281ca6bc763dca271762b53721"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-19.npz",
+      "bytes": 2472629,
+      "sha256": "3d45a0b54e4667706d70b1fbadfe60d45e63d251cb201b7349b887129991ffee"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-20.npz",
+      "bytes": 2475997,
+      "sha256": "f94f7e1556dfcc8b86aa29565b96b3ef923937c6eeea1fb9d381b1c9c262babd"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-21.npz",
+      "bytes": 2473883,
+      "sha256": "163d9bf5898a83aeee2424ac73f0331e5dd71ed98ea8f15903bcaea10e52fe1f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-22.npz",
+      "bytes": 2475815,
+      "sha256": "0707058d970f19e916fe68107d49f7a797f16d00087169a50524d77b861113ff"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-23.npz",
+      "bytes": 2476210,
+      "sha256": "0bc99ba9a08c8f414ecfac8989af0565dcda2649f80018226da660dc5a40f3ea"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-24.npz",
+      "bytes": 2475805,
+      "sha256": "b61211831fd4a987408b2c1e09071110579cbefeefc5245bc2c4eafbdd410d67"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-25.npz",
+      "bytes": 2475057,
+      "sha256": "653ce4703fc3734fcbcac93dfec8cc2cb7c02a0e751b5539e1166533edd748e9"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-26.npz",
+      "bytes": 2475803,
+      "sha256": "fff81ed11899fd4706a1f8bb075cd62fbe09a9008aaae909b9c261105cc82391"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-27.npz",
+      "bytes": 2477122,
+      "sha256": "9fc69a58fa080e9797a7dd5dbf2b6110c09d886fbec399d3ba0a0f3bfba74e90"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-28.npz",
+      "bytes": 2474332,
+      "sha256": "d49ab437558dd9de079d5a468f6991f67025162eee92416930f2d22437211145"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-29.npz",
+      "bytes": 2473609,
+      "sha256": "ed36ae8cafea131d1ea5ea81bbdef9039b2a6fde94cadfddb3f86d242afb9e07"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-30.npz",
+      "bytes": 2476083,
+      "sha256": "f51fd77bc8426ed3c0fd2e0f7603602a2be65414934e3fb0c8f5803de9dcd776"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-31.npz",
+      "bytes": 2475658,
+      "sha256": "250609953b95c50120e70af9065ebc98673051cd05770d2c7fba5cc34614e36f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-32.npz",
+      "bytes": 2474432,
+      "sha256": "fa56eaad586f811bbc8eda2731278d5c055f64bd575e793ec0458ba4584ebed8"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-33.npz",
+      "bytes": 2473213,
+      "sha256": "6a42410ffd0a6a2950ba2d9ed3293eba47a613f8480b6e820a37a9afcd3792cc"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-34.npz",
+      "bytes": 2475018,
+      "sha256": "5e399e9750e14c04337432c06265078777862ff8609359e79cbd838a20050290"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-35.npz",
+      "bytes": 2474654,
+      "sha256": "69281adb33e8950c2d8f20c1e23793e6dcaf003eab74d05cf33d9bd2e856c726"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-36.npz",
+      "bytes": 2477027,
+      "sha256": "3ef137ffc13636457e5fcd316afd8507651eb8720cf15db4a168d4eeaf2a4f07"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-37.npz",
+      "bytes": 2475448,
+      "sha256": "87daf20b8dc1b00c8230e6e2f9a14fe5007d555ac71bac5c3afd92064f952f7f"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-38.npz",
+      "bytes": 2473797,
+      "sha256": "c317662acb2caefef52b1d889c206d22dd3f280aa6ab8ef1dba0ba2e5e650faf"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\falsification\\worlds\\support-39.npz",
+      "bytes": 2475161,
+      "sha256": "7be973171bc60385277059cde960772d29a43bff34f78fb51235762f77c5b433"
+    }
+  ],
+  "input_hashes_verified_after_run": true,
+  "postrun_verification_file": "falsification/input-postrun-verification.json",
+  "report_editorial_cleanup": "Spacing and explanatory counts only; registered source, models, supports and statistics unchanged."
+}

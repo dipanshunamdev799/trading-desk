@@ -1,0 +1,463 @@
+{
+  "review_started_at_utc": "2026-11-26T06:20:23.786936+00:00",
+  "review_finished_at_utc": "2026-11-26T06:20:41.260020+00:00",
+  "status": "complete_corrected_statistical_lane_review",
+  "checks": {
+    "chronology_and_units": {
+      "observations": 466,
+      "bounds": [
+        "2025-01-01",
+        "2026-11-17"
+      ],
+      "daily_states": 390,
+      "head_fits_checked": 1924,
+      "date_balanced_pooled_heads": 390,
+      "bootstrap_coefficient_fits": 6240,
+      "monthly_process_fits": 20,
+      "maximum_arithmetic_unit_error": 4.440892098500626e-16,
+      "maximum_log_innovation_error": 4.440892098500626e-16,
+      "maximum_prequential_empirical_error": 1.3322676295501878e-15,
+      "information": "Every daily/bootstrap/head/VAR/process label fully mature before guarded08:55. Empirical pools use only earlier prequential log errors. Arithmetic innovation moments use the actual finite baseline law.",
+      "intraday": "Stored intraday RV is unannualized sqrt(sum intraday logreturn\u00b2). Its square plus overnight logreturn\u00b2 has the same daily log\u00b2 units as the forecast second moment."
+    },
+    "gas_scores": {
+      "points": 63,
+      "max_relative_mu_score_error": 9.495501527924587e-11,
+      "max_logsigma_score_error": 3.212745625091884e-10,
+      "identity": "raw dlogp/dmu=7z/[sigma(4+z\u00b2)]; dlogp/dlogsigma=7z\u00b2/(4+z\u00b2)-1. The implemented location update sigma*7z/(4+z\u00b2) equals sigma\u00b2 times the raw location score.",
+      "mode": "Location-only GAS uses its fixed fitted sigma; joint GAS updates both location and log sigma using Student6 likelihood scores."
+    },
+    "small_weighted_laws": {
+      "laws": 41,
+      "maximum_pairwise_CDF_and_Law_error": 1.3877787807814457e-17,
+      "includes_explicit_zero_mass": true
+    },
+    "synthetic": {
+      "analytical_lognormal_quadrature_cases": 80,
+      "maximum_crps_quadrature_error": 1.1130755771581218e-15,
+      "synthetic_rows": 50880,
+      "environments": [
+        "break",
+        "latent_shifts",
+        "leverage",
+        "misspecified_transition",
+        "null",
+        "persistent",
+        "scale_only",
+        "temporary"
+      ],
+      "replicates_per_environment": 12,
+      "origins_per_rep": 53,
+      "models": 5,
+      "unaffected_seven_environment_forecast_errors": {
+        "actual": 0.0,
+        "mu_log": 0.0,
+        "sd_log": 0.0,
+        "p": 0.0,
+        "brier": 0.0,
+        "crps": 0.0
+      },
+      "distinct_threshold_nonlinear_seeds": [
+        253526,
+        253527,
+        253528,
+        253529,
+        253530,
+        253531,
+        253532,
+        253533,
+        253534,
+        253535,
+        253536,
+        253537
+      ],
+      "maximum_direct_persistence_normalized_coefficient_error": 2.0582494042464816e-15,
+      "first_pass_preserved": {
+        "cases.csv.gz": "916a67420b4d1007715a9f1015bbcb219e2605ce1165d232c4bedc11fd62f7a9",
+        "recipes.json": "fbb35119c1f59f10087b5c0c2b492c606ce426f16ec9b439a3151c94a8eaf681",
+        "summary.csv": "9cf3c25f3ab775cce93aafa3cd88e4808e7abac34a7be15e43a965dfa9ccb353",
+        "synthetic.py": "ee925b6e3a32171d46bfe8e3c6d5f25f0cf405c0560927f2868610cb4b8c6e3c"
+      },
+      "correction_registered_before_saved_rerun": true,
+      "metadata_limitation": "Direct horizon slope is normalized by sum(phi**k,k=0..h-1), the corresponding conditional-mean exposure; daily slope uses one-step labels. Target recovery uses the same exposure-weighted true beta. See synthetic-correction.json."
+    },
+    "protected_risk_thresholds": [
+      {
+        "horizon": 5,
+        "origins": 265,
+        "maximum_RMS_threshold_error": 1.5557000132560006e-14,
+        "maximum_actual_RV_error": 2.0539125955565396e-15,
+        "event_mismatches": 0,
+        "origin_mapping": "Native issue day -> immediately preceding observed session, then protectedV14 target row.",
+        "canonical": "sqrt252*RMS last h close-to-close logreturns, expansion>=1.25\u00d7RMS and contraction<=.8\u00d7RMS."
+      },
+      {
+        "horizon": 21,
+        "origins": 217,
+        "maximum_RMS_threshold_error": 8.68749516769185e-15,
+        "maximum_actual_RV_error": 1.3600232051658168e-15,
+        "event_mismatches": 0,
+        "origin_mapping": "Native issue day -> immediately preceding observed session, then protectedV14 target row.",
+        "canonical": "sqrt252*RMS last h close-to-close logreturns, expansion>=1.25\u00d7RMS and contraction<=.8\u00d7RMS."
+      }
+    ],
+    "full_path_information_and_parameters": {
+      "full_law_future_and_copy_tests": 30,
+      "parameter_persistence_reconstructions": 3,
+      "all_exact": true,
+      "detailed_file": "validation/independent-path-sentinels.json",
+      "source_columns": 40,
+      "models": [
+        "zero_gjr_student",
+        "ridge_gjr_student",
+        "gas_location",
+        "gas_scale_zero",
+        "gas_location_scale",
+        "state_persistence_gjr",
+        "state_mean_revert_gjr",
+        "state_fitted_var_gjr",
+        "state_reversed_gjr",
+        "parameter_mixture_gjr"
+      ]
+    },
+    "arithmetic_innovation_translation": {
+      "rows": 5460,
+      "maximum_errors": {
+        "actual_innovation": 1.0408340855860843e-16,
+        "predicted_innovation": 9.996344030316351e-17,
+        "innovation_sign_p": 1.1102230246251565e-16,
+        "innovation_sign_brier": 9.71445146547012e-17,
+        "extreme_probability": 9.71445146547012e-17,
+        "extreme_brier": 1.1102230246251565e-16,
+        "CRPS_translation": 2.0122792321330962e-16,
+        "MAE_translation": 2.0122792321330962e-16
+      },
+      "interpretation": "Known date-specific translation of each law and its outcome leaves CRPS and MAE identical. Innovation CRPS/MAE are not independent confirmations of return-law skill. Innovation sign/extreme-event Brier and standardized-residual magnitude/serial questions differ.",
+      "density_units": "negative_log_density in daily cases is the underlying continuous daily LOGreturn density, separate from the finite513-quantile support used for CRPS. Arithmetic-return density adds the log-Jacobian r to logreturn NLL; matched same-day model comparisons are unchanged."
+    },
+    "original_population_and_unchanged_controls": {
+      "original_population": {
+        "5": 265,
+        "21": 217
+      },
+      "primary_endpoint_models": 33,
+      "primary_original_horizon_laws": 15906,
+      "joint_generators": 25,
+      "direct_heads": 5,
+      "endpoint_only_mixtures": 3,
+      "joint_six_prefix_rows": 32550,
+      "joint_six_segment_rows": 32550,
+      "maximum_original_target_error": 2.28723290307542e-15,
+      "maximum_prefix_target_error": 9.985502008591496e-17,
+      "maximum_segment_target_error": 9.985502008591496e-17,
+      "unaffected_endpoint_models": 28,
+      "unaffected_endpoint_rows": 13496,
+      "maximum_unaffected_endpoint_errors": {
+        "p": 0.0,
+        "mean": 0.0,
+        "crps": 0.0,
+        "brier": 0.0,
+        "mae": 0.0
+      },
+      "corrected_models": [
+        "state_persistence_gjr",
+        "state_mean_revert_gjr",
+        "state_fitted_var_gjr",
+        "state_reversed_gjr",
+        "direct75_state_fitted_var_gjr25"
+      ],
+      "source_clock": "All primary native09:10; archived guarded08:55 predictors; exact original issues/target/maturity preserved. Earlier-clock symmetric neutral is explicitly carried forward unchanged in evidence.py.",
+      "known_gap_supplement": "Separate late-exposed two-model supplement, not part of33 primary or H11 four-candidate search. Native component means use nine guarded predictors; post09:20 component heads remain a separate clock. gap_adjusted_daily translates the six-field total-day law; it is not a newly conditioned GIFT residual head."
+    },
+    "complete_law_replays": [
+      {
+        "cases": "daily/cases.csv.gz",
+        "law_file": "daily/laws.npz",
+        "rows": 5460,
+        "laws": 5460,
+        "atoms": 2644911,
+        "models": 14,
+        "horizons": {},
+        "clocks": {},
+        "maximum_errors": {
+          "mass": 6.661338147750939e-16,
+          "p": 5.551115123125783e-17,
+          "mean": 9.993633524885137e-17,
+          "brier": 8.326672684688674e-17,
+          "crps": 1.4155343563970746e-15,
+          "mae": 1.8328437725867452e-16,
+          "squared_error": 9.950265437985717e-17
+        },
+        "case_sha256": "586823e6d94df6c5c0d45266b2131a03d980990eae0560316495e44d89177aa6",
+        "law_sha256": "280ced208553752e767596ae1f2c5b10932497fcd90920af904a112850a9e35e"
+      },
+      {
+        "cases": "daily/component-cases.csv.gz",
+        "law_file": "daily/component-laws.npz",
+        "rows": 3116,
+        "laws": 3116,
+        "atoms": 1598508,
+        "models": 2,
+        "horizons": {},
+        "clocks": {
+          "native_0910": 2340,
+          "postopen_0920_completed_bar": 776
+        },
+        "maximum_errors": {
+          "mass": 0.0,
+          "p": 1.1102230246251565e-16,
+          "mean": 9.982791503160282e-17,
+          "brier": 1.1102230246251565e-16,
+          "crps": 8.881784197001252e-16,
+          "mae": 1.9168694409543718e-16,
+          "squared_error": 1.0386656812411132e-16
+        },
+        "case_sha256": "9f874eeb6b5522f9780b0f2abf258e87890bf789f9f3bfee825aac306c3863cb",
+        "law_sha256": "48add6e391ca142f75cd29c91cb0e5f863f14a1a2165b847b2c131752fd334fa"
+      },
+      {
+        "cases": "primary/cases.csv.gz",
+        "law_file": "primary/laws.npz",
+        "rows": 15906,
+        "laws": 15906,
+        "atoms": 15077594,
+        "models": 33,
+        "horizons": {
+          "5": 8745,
+          "21": 7161
+        },
+        "clocks": {
+          "native_0910": 15906
+        },
+        "maximum_errors": {
+          "mass": 6.661338147750939e-16,
+          "p": 1.1102230246251565e-16,
+          "mean": 9.996344030316351e-17,
+          "brier": 1.1102230246251565e-16,
+          "crps": 1.5543122344752192e-15,
+          "mae": 9.997699283031958e-17,
+          "squared_error": 9.996344030316351e-17
+        },
+        "case_sha256": "f8b6832dd8bec4f8bcd20170a7368c6fa2e45bbeae91fde68d57a88cebb24bf8",
+        "law_sha256": "a06ce29768febfaa935de2c5e8b043a0f1014e286b293868d8b266f806195e2a"
+      },
+      {
+        "cases": "precision/cases.csv.gz",
+        "law_file": "precision/laws.npz",
+        "rows": 288,
+        "laws": 288,
+        "atoms": 2064384,
+        "models": 4,
+        "horizons": {
+          "5": 144,
+          "21": 144
+        },
+        "clocks": {},
+        "maximum_errors": {
+          "mass": 0.0,
+          "p": 0.0,
+          "mean": 9.974659986866641e-17,
+          "brier": 1.1102230246251565e-16,
+          "crps": 1.0061396160665481e-16,
+          "mae": 1.0703785947863143e-16,
+          "squared_error": 9.6710833785707e-17
+        },
+        "case_sha256": "4d48e8c8411333b0e8339b3bdcf77a7ebf7ccd63ebf8d5bc68877e08ad9e3384",
+        "law_sha256": "1f8d5c52dd4e15af39db46800b58218b73ae75fd6359074e0dbc3f6df7de4872"
+      },
+      {
+        "cases": "precision/parameter-cases.csv.gz",
+        "law_file": "precision/parameter-laws.npz",
+        "rows": 204,
+        "laws": 204,
+        "atoms": 393216,
+        "models": 2,
+        "horizons": {
+          "5": 102,
+          "21": 102
+        },
+        "clocks": {},
+        "maximum_errors": {
+          "mass": 0.0,
+          "p": 0.0,
+          "mean": 9.974659986866641e-17,
+          "brier": 1.1102230246251565e-16,
+          "crps": 1.196959198423997e-16,
+          "mae": 1.734723475976807e-16,
+          "squared_error": 9.921805130957972e-17
+        },
+        "case_sha256": "f8977e9391744bbded4a2b720d311ac5875157ad9c7bdf7e3d0712c851091530",
+        "law_sha256": "bac671237a42a3547d6de1a96bd6322daf524ffd4ab4903dcc3bda33eca8e5a1"
+      },
+      {
+        "cases": "gap-controls/cases.csv.gz",
+        "law_file": "gap-controls/laws.npz",
+        "rows": 964,
+        "laws": 964,
+        "atoms": 987136,
+        "models": 2,
+        "horizons": {
+          "5": 530,
+          "21": 434
+        },
+        "clocks": {
+          "native_0910": 964
+        },
+        "maximum_errors": {
+          "mass": 0.0,
+          "p": 0.0,
+          "mean": 9.974659986866641e-17,
+          "brier": 5.637851296924623e-17,
+          "crps": 1.0408340855860843e-16,
+          "mae": 9.974659986866641e-17,
+          "squared_error": 9.996344030316351e-17
+        },
+        "case_sha256": "f880ba5a7e3eb7924f4cf0e6f14c5f534428d075568fd5fb8cd710758ab8d2ec",
+        "law_sha256": "3ae27d8a0c77b65e8cc8ad7f63790992c564280772f7b025ecaeb93420e0d561"
+      },
+      {
+        "cases": "gap-controls/daily-cases.csv.gz",
+        "law_file": "gap-controls/daily-laws.npz",
+        "rows": 780,
+        "laws": 780,
+        "atoms": 400140,
+        "models": 2,
+        "horizons": {},
+        "clocks": {
+          "native_0910": 780
+        },
+        "maximum_errors": {
+          "mass": 0.0,
+          "p": 1.1102230246251565e-16,
+          "mean": 9.94484442712329e-17,
+          "brier": 9.80118763926896e-17,
+          "crps": 8.187894806610529e-16,
+          "mae": 1.5959455978986625e-16,
+          "squared_error": 9.790345617544105e-17
+        },
+        "case_sha256": "c0dc9ce411fe1f1795d6ae57fd3cb8f92feeae3dec11b67652e56d52d49c1657",
+        "law_sha256": "5202a632b08531ebd24f787083d27fbbe18b9f7493626374bd4316f45549ce48"
+      }
+    ],
+    "source_stability": {
+      "before": {
+        "models.py": "d85ba69c58ed93d201e5077c51c4c811b17e21309c6426b436ff823a799565bc",
+        "generate.py": "854c9fec504f62426a16853f63a77f63ca41234fd42163ddfaf0bfa9e2e3efd1",
+        "database.py": "282a653aaf6e6c215e7f7047314c215670fae09a3c58543e8ea2483db5ba4357",
+        "diagnostics.py": "cf5f5d23916defe46f0660b49ea122bb4520cde6f50fb5f135c795fb541a6648",
+        "precision.py": "d3b1ad34d5c4a2b869f8c54a9cd241d5f2b3893d5966d7ec539b107ebbc8b39f",
+        "evidence.py": "21c23c46f294412f457cc8b13a84dd4c62b506e2415876d6334670b3dcbec789",
+        "synthetic.py": "8418533e2b22f5dce924a8ea362c47d455cf648f8e48c1437c2a9847e1e58015",
+        "gap_controls.py": "d2c4969a4db193c3d7d6b219206284e6adba9c8f8e94aa1e60f0e63c0e640326",
+        "laws.py": "e637f44a9b1ded769094b5f307b059d6316d5a30d36ac98bb024118a7b29e36b",
+        "common.py": "93d7386a1a6a2e7822218ea52cd6b1f8dd344b393dc9170e7dd3a120b20c5dfb",
+        "reviewer.py": "dad433fd7fca707aacb0fc07d7d2d16d4eb9c2f8061865f13b60d31a2c3041d3"
+      },
+      "after": {
+        "models.py": "d85ba69c58ed93d201e5077c51c4c811b17e21309c6426b436ff823a799565bc",
+        "generate.py": "854c9fec504f62426a16853f63a77f63ca41234fd42163ddfaf0bfa9e2e3efd1",
+        "database.py": "282a653aaf6e6c215e7f7047314c215670fae09a3c58543e8ea2483db5ba4357",
+        "diagnostics.py": "cf5f5d23916defe46f0660b49ea122bb4520cde6f50fb5f135c795fb541a6648",
+        "precision.py": "d3b1ad34d5c4a2b869f8c54a9cd241d5f2b3893d5966d7ec539b107ebbc8b39f",
+        "evidence.py": "21c23c46f294412f457cc8b13a84dd4c62b506e2415876d6334670b3dcbec789",
+        "synthetic.py": "8418533e2b22f5dce924a8ea362c47d455cf648f8e48c1437c2a9847e1e58015",
+        "gap_controls.py": "d2c4969a4db193c3d7d6b219206284e6adba9c8f8e94aa1e60f0e63c0e640326",
+        "laws.py": "e637f44a9b1ded769094b5f307b059d6316d5a30d36ac98bb024118a7b29e36b",
+        "common.py": "93d7386a1a6a2e7822218ea52cd6b1f8dd344b393dc9170e7dd3a120b20c5dfb",
+        "reviewer.py": "dad433fd7fca707aacb0fc07d7d2d16d4eb9c2f8061865f13b60d31a2c3041d3"
+      },
+      "unchanged": true
+    },
+    "optimizer_outcomes": {
+      "records": 120,
+      "all_success": true,
+      "all_finite_objectives": true,
+      "source": "validation/optimizer-outcomes.csv"
+    },
+    "corrected_H11": {
+      "receipt": "falsification/receipt.json",
+      "receipt_sha256": "10c8d384329d6581cf39d89b8eaf7b9fd4718d5378db849c4970ea227078db38",
+      "worlds": 40,
+      "laws": 52080,
+      "original_origins": 217,
+      "selection_candidates": 4,
+      "diagnostic_shift5_excluded": true,
+      "ranks": [
+        {
+          "statistic": "selected_brier_gain",
+          "observed": -0.003147336195141459,
+          "null_count_at_least_observed": 2,
+          "replicates": 39,
+          "rank_fraction": 0.075,
+          "null_mean": -0.03164512384561843,
+          "null_min": -0.09659706502466159,
+          "null_max": 0.008646424464915758
+        },
+        {
+          "statistic": "selected_crps_gain",
+          "observed": -0.00011752972311227655,
+          "null_count_at_least_observed": 4,
+          "replicates": 39,
+          "rank_fraction": 0.125,
+          "null_mean": -0.001852234000329973,
+          "null_min": -0.006123803862920874,
+          "null_max": 0.0019926376008600963
+        },
+        {
+          "statistic": "best_brier_gain",
+          "observed": 0.0019193552606117104,
+          "null_count_at_least_observed": 7,
+          "replicates": 39,
+          "rank_fraction": 0.2,
+          "null_mean": -0.013518241820120722,
+          "null_min": -0.06213943200177313,
+          "null_max": 0.022454064013221836
+        },
+        {
+          "statistic": "best_crps_gain",
+          "observed": 0.00022999041022825004,
+          "null_count_at_least_observed": 8,
+          "replicates": 39,
+          "rank_fraction": 0.225,
+          "null_mean": -0.0005835862693675623,
+          "null_min": -0.003272212661188493,
+          "null_max": 0.002341245609809986
+        }
+      ],
+      "same_original_null_return_permutations": true,
+      "own_world_causal_SD_and_lag_features_verified": true,
+      "all_six_sources_and_four_inputs_unchanged": true,
+      "first_pass_withdrawn": true
+    }
+  },
+  "demonstrated_findings": [
+    {
+      "id": "R1",
+      "status": "corrected; all first-pass evidence retained",
+      "finding": "Recursive state branch previously replaced rolling21 regression normalization/features with conditionalGJR noise sigma; independent materiality mean2.70bp/day and max43.22bp at step2 for feature-only change.",
+      "evidence": "validation/volatility-feature-definition-mismatch.csv",
+      "resolution": "Current generator keeps simulated21-return rolling sampleSD and scales Ridge mean by that SD; GJR remains separate innovation scale. All corrected state day1 means match daily origin prediction; corrected H11 reruns same family/return permutations."
+    },
+    {
+      "id": "R2",
+      "status": "metadata corrected",
+      "finding": "Synthetic recipe still described beta/h after the coefficient-estimand correction.",
+      "resolution": "Current metadata describes normalization by known persistence sum; independent test verifies seven unchanged DGP forecast laws and all12 nonlinear eighth-DGP seeds."
+    },
+    {
+      "id": "R3",
+      "status": "canonical thresholds independently matched",
+      "finding": "First-pass risk expansion/contraction used sampleSD21 for both horizons, unlike protected horizon-specific RMS5/RMS21.",
+      "resolution": "Current canonical past-h RMS and realized-RV values match every protected original origin; first-pass risk event comparisons withdrawn."
+    },
+    {
+      "id": "R4",
+      "status": "parser guard applied in reviewer; reported to root",
+      "finding": "pandas default NA inference interprets literal synthetic environment null as missing.",
+      "resolution": "Synthetic CSV readers in this reviewer retain null as text with keep_default_na=False,na_values=[empty]. Raw experiments and all eight summary environments were present."
+    }
+  ],
+  "outstanding": "None in the requested statistical-lane review. Earlier exposed history and conditional/bounded-family inference limitations remain as documented.",
+  "invariance": "Existing independent H11 tests cover future-state poisoning, exact-copy fitted predictions and law hashes; this script adds independent CDF integration and likelihood finite differences. No fitted model changed by reviewer.",
+  "finalized_at_utc": "2026-11-26T06:24:54.598637+00:00"
+}

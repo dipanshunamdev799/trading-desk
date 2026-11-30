@@ -1,0 +1,22 @@
+{
+  "fields": [
+    "domestic_rotation_finance",
+    "eq500_spread5",
+    "FII_index_futures_d21",
+    "count9",
+    "prior_daily_return",
+    "log_trailing_sigma"
+  ],
+  "external_states": [
+    "domestic_rotation_finance",
+    "eq500_spread5",
+    "FII_index_futures_d21",
+    "count9"
+  ],
+  "gas_source": "https://doi.org/10.1002/jae.1279",
+  "gas_score": "nu=6 standardized t: score_mu=7z/(4+z\u00b2),score_logsigma=7z\u00b2/(4+z\u00b2)-1; location scaling sigma; persistence.97; at most2fitted gains.",
+  "garch": "Reuse exact V14 variance parameterization and filter; refit from prior daily returns with fixedStudent6, monthly schedule. These are established controls, not a new mechanism.",
+  "baseline_innovation": "Arithmetic observed return minus prequential structural Gaussian expected arithmetic return; standardize by its own predictive arithmetic SD. Log residuals are stored separately.",
+  "causal": "Each origin state contains every exact training index. Future state transition errors require both next state and daily outcome observed before cutoff. No smoothing.",
+  "failures": "Optimizer success flags/messages retained for every monthly fit; finite terminal iterates used under fixed bounds, no quiet penalty changes."
+}

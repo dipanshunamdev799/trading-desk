@@ -1,0 +1,98 @@
+{
+  "verified_at_utc": "2026-11-26T06:05:01.972818+00:00",
+  "historical_rows": 402,
+  "fields": [
+    "eq500_spread5",
+    "domestic_rotation_finance",
+    "iv_prev",
+    "vix_move",
+    "FII_index_futures_level",
+    "FII_index_futures_d21",
+    "index_futures_detail_hhi_z"
+  ],
+  "vix_reference_rows": 403,
+  "fred_receipt": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2026-11-18&coed=2026-11-25&id=VIXCLS",
+    "sent_at_utc": "2026-11-26T06:03:07.377485+00:00",
+    "status": 200,
+    "received_at_utc": "2026-11-26T06:03:08.418253+00:00",
+    "server_date": "Thu, 26 Nov 2026 06:03:08 GMT",
+    "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\fred\\VIXCLS-2026-11-25.csv",
+    "sha256": "71465812b44a250df37a6be84d420dd5b41b39f81395b395854926b9ea7754c5"
+  },
+  "vix_source_clock": [
+    {
+      "reference_day": "2026-11-08",
+      "source_day": "2026-11-04",
+      "assumed_available": "2026-11-07T04:00:00+00:00",
+      "decision": "2026-11-09T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-09",
+      "source_day": "2026-11-05",
+      "assumed_available": "2026-11-10T04:00:00+00:00",
+      "decision": "2026-11-11T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-11",
+      "source_day": "2026-11-06",
+      "assumed_available": "2026-11-11T04:00:00+00:00",
+      "decision": "2026-11-12T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-12",
+      "source_day": "2026-11-09",
+      "assumed_available": "2026-11-12T04:00:00+00:00",
+      "decision": "2026-11-13T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-13",
+      "source_day": "2026-11-11",
+      "assumed_available": "2026-11-14T04:00:00+00:00",
+      "decision": "2026-11-16T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-16",
+      "source_day": "2026-11-11",
+      "assumed_available": "2026-11-14T04:00:00+00:00",
+      "decision": "2026-11-17T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-17",
+      "source_day": "2026-11-12",
+      "assumed_available": "2026-11-17T04:00:00+00:00",
+      "decision": "2026-11-18T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-18",
+      "source_day": "2026-11-13",
+      "assumed_available": "2026-11-18T04:00:00+00:00",
+      "decision": "2026-11-19T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-19",
+      "source_day": "2026-11-16",
+      "assumed_available": "2026-11-19T04:00:00+00:00",
+      "decision": "2026-11-20T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-20",
+      "source_day": "2026-11-18",
+      "assumed_available": "2026-11-21T04:00:00+00:00",
+      "decision": "2026-11-23T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-23",
+      "source_day": "2026-11-19",
+      "assumed_available": "2026-11-24T04:00:00+00:00",
+      "decision": "2026-11-25T03:40:00+00:00"
+    },
+    {
+      "reference_day": "2026-11-25",
+      "source_day": "2026-11-20",
+      "assumed_available": "2026-11-25T04:00:00+00:00",
+      "decision": "2026-11-26T03:40:00+00:00"
+    }
+  ],
+  "policy": "Frozen FRED prefix retained, post-freeze continuation only; original2 full US-business-day plus23:00 NewYork release buffer; original3-native-reference-session difference."
+}

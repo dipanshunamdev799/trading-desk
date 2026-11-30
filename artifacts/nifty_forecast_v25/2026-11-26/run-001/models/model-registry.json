@@ -1,0 +1,193 @@
+{
+  "created_at_utc": "2026-11-26T06:36:44.532211+00:00",
+  "recursive_specs": {
+    "zero_fixed_gaussian": {
+      "location": "zero",
+      "scale": "fixed",
+      "innovation": "normal",
+      "state_transition": "hold"
+    },
+    "zero_fixed_student": {
+      "location": "zero",
+      "scale": "fixed",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "zero_garch_student": {
+      "location": "zero",
+      "scale": "garch",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "zero_gjr_student": {
+      "location": "zero",
+      "scale": "gjr",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "zero_egarch_student": {
+      "location": "zero",
+      "scale": "egarch",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "zero_iv_student": {
+      "location": "zero",
+      "scale": "iv",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "zero_iv_gjr_mix": {
+      "location": "zero",
+      "scale": "iv_gjr",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "ridge_fixed_gaussian": {
+      "location": "ridge",
+      "scale": "fixed",
+      "innovation": "normal",
+      "state_transition": "hold"
+    },
+    "ridge_gjr_student": {
+      "location": "ridge",
+      "scale": "gjr",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "ridge_decay5_gjr": {
+      "location": "decay",
+      "scale": "gjr",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "historical_drift_gjr": {
+      "location": "history",
+      "scale": "gjr",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "filtered_location_gjr": {
+      "location": "filtered",
+      "scale": "gjr",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "gas_location": {
+      "location": "gas_location",
+      "scale": "gas_location",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "gas_scale_zero": {
+      "location": "zero",
+      "scale": "gas_scale",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "gas_location_scale": {
+      "location": "gas_joint",
+      "scale": "gas_joint",
+      "innovation": "student",
+      "state_transition": "hold"
+    },
+    "zero_gjr_empirical": {
+      "location": "zero",
+      "scale": "gjr",
+      "innovation": "empirical",
+      "state_transition": "hold"
+    },
+    "ridge_gjr_empirical": {
+      "location": "ridge",
+      "scale": "gjr",
+      "innovation": "empirical",
+      "state_transition": "hold"
+    },
+    "ridge_gjr_symmetric": {
+      "location": "ridge",
+      "scale": "gjr",
+      "innovation": "symmetric",
+      "state_transition": "hold"
+    },
+    "ridge_gjr_skew_student": {
+      "location": "ridge",
+      "scale": "gjr",
+      "innovation": "skew_student",
+      "state_transition": "hold"
+    },
+    "state_persistence_gjr": {
+      "location": "state",
+      "scale": "gjr",
+      "innovation": "joint",
+      "state_transition": "hold"
+    },
+    "state_mean_revert_gjr": {
+      "location": "state",
+      "scale": "gjr",
+      "innovation": "joint",
+      "state_transition": "zero"
+    },
+    "state_fitted_var_gjr": {
+      "location": "state",
+      "scale": "gjr",
+      "innovation": "joint",
+      "state_transition": "estimated"
+    },
+    "state_reversed_gjr": {
+      "location": "state",
+      "scale": "gjr",
+      "innovation": "joint",
+      "state_transition": "reversed"
+    },
+    "state_random_gjr": {
+      "location": "random",
+      "scale": "gjr",
+      "innovation": "student",
+      "state_transition": "random"
+    },
+    "parameter_mixture_gjr": {
+      "location": "bootstrap",
+      "scale": "gjr",
+      "innovation": "student",
+      "state_transition": "hold"
+    }
+  },
+  "daily_models": [
+    "daily_ar_gaussian",
+    "daily_structural_gaussian",
+    "gas_joint",
+    "gas_location",
+    "gas_scale",
+    "historical_beta_sign",
+    "historical_drift_gaussian",
+    "innovation_regression_gaussian",
+    "structural_empirical_asymmetric",
+    "zero_egarch_student",
+    "zero_empirical_symmetric",
+    "zero_garch_student",
+    "zero_gjr_student",
+    "zero_trailing_gaussian"
+  ],
+  "direct_training_horizons": [
+    1,
+    3,
+    5,
+    21,
+    "pooled"
+  ],
+  "direct_mixtures": {
+    "direct_weight": 0.75,
+    "recursive_weight": 0.25,
+    "generators": [
+      "zero_gjr_student",
+      "gas_location_scale",
+      "state_fitted_var_gjr"
+    ]
+  },
+  "fixed_seed": 251126,
+  "primary_draws": 1024,
+  "primary_endpoints": 15906,
+  "parameter_draws": 16,
+  "primary_hypotheses": 11,
+  "late_known_gap_controls": "Separate exposed attribution supplement; not included in33model family orH11 selector."
+}

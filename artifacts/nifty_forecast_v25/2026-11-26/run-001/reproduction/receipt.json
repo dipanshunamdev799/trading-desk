@@ -1,0 +1,67 @@
+{
+  "recorded_at_utc": "2026-11-26T05:41:10.174900+00:00",
+  "custody_records": 256,
+  "v24_reports": 23,
+  "v24_source_files": 20,
+  "law_replays": [
+    {
+      "kind": "probability-cases.csv.gz",
+      "laws": 28438,
+      "atoms": 10629866,
+      "maximum_differences": {
+        "mass": 1.1102230246251565e-15,
+        "probability": 1.1102230246251565e-16,
+        "mean": 9.996344030316351e-17,
+        "brier": 9.71445146547012e-17,
+        "crps": 9.974659986866641e-17
+      }
+    },
+    {
+      "kind": "benchmark-cases.csv.gz",
+      "laws": 5832,
+      "atoms": 2765512,
+      "maximum_differences": {
+        "mass": 8.881784197001252e-16,
+        "probability": 1.1102230246251565e-16,
+        "mean": 9.974659986866641e-17,
+        "brier": 9.8879238130678e-17,
+        "crps": 9.974659986866641e-17
+      }
+    },
+    {
+      "kind": "multihorizon-calibration-cases.csv.gz",
+      "laws": 5208,
+      "atoms": 5332992,
+      "maximum_differences": {
+        "mass": 8.881784197001252e-16,
+        "probability": 5.551115123125783e-17,
+        "mean": 9.996344030316351e-17,
+        "brier": 8.326672684688674e-17,
+        "crps": 1.1275702593849246e-16
+      }
+    },
+    {
+      "kind": "falsification-all-cases.csv.gz",
+      "laws": 2170,
+      "atoms": 728686,
+      "maximum_differences": {
+        "mass": 8.881784197001252e-16,
+        "probability": 9.71445146547012e-17,
+        "mean": 9.93129189996722e-17,
+        "brier": 9.71445146547012e-17,
+        "crps": 9.8879238130678e-17
+      }
+    }
+  ],
+  "selected_direct_benchmarks": 2627,
+  "separate_path_endpoint_laws": 217,
+  "separate_path_endpoint_crps": 0.022693258513155165,
+  "null_refits": {
+    "worlds": 40,
+    "synthetic_nulls": 39,
+    "probabilities": 60760,
+    "maximum_probability_error": 1.1102230246251565e-16,
+    "maximum_coefficient_error": 0.0
+  },
+  "predecessor_writers_invoked": false
+}

@@ -1,0 +1,73 @@
+{
+  "recorded_at_utc": "2026-11-26T06:19:40.488205+00:00",
+  "decision": "2026-11-26",
+  "model": "V23/residual_worst_environment",
+  "state": "BLOCKED BY REPLAY",
+  "required_fields": [
+    "prior_ret5",
+    "prior_ret21",
+    "trailing_vol",
+    "iv_prev",
+    "iv_skew",
+    "iv_term",
+    "domestic_rotation_finance",
+    "eq500_spread5",
+    "allEQ_advance",
+    "reaction_mean",
+    "count9",
+    "FII_index_futures_d21",
+    "index_futures_detail_hhi_z",
+    "gift_proxy",
+    "expected_gap",
+    "foreign_sd",
+    "vix_level"
+  ],
+  "verified_current_feature_families": [
+    "trailing_vol",
+    "iv_prev",
+    "domestic_rotation_finance",
+    "eq500_spread5",
+    "allEQ_advance",
+    "reaction_mean",
+    "count9",
+    "FII_index_futures_d21",
+    "index_futures_detail_hhi_z"
+  ],
+  "gift": {
+    "state": "VERIFIED",
+    "gift_proxy": 0.003215096382622975,
+    "prior_close": 25929.5,
+    "morning_close": 26013.0,
+    "anchor_bar_end": "2026-11-25T15:30:00+05:30",
+    "morning_bar_end": "2026-11-26T08:50:00+05:30",
+    "model_available": "2026-11-26T08:55:00+05:30",
+    "receipt_received": "2026-11-26T08:54:06.148224+05:30",
+    "receipt_file": "artifacts/nifty_forecast_v23/2026-11-26/run-001/forward/opening-capture.json",
+    "receipt_sha256": "5ad3ea426cd1f90b5e36cb5dc18c8ac042b4eaf0be24387cfe921368e57f0bf8"
+  },
+  "expected_gap": {
+    "state": "BLOCKED BY REPLAY",
+    "available_original_opening_issue_p_up": 0.921875,
+    "available_original_log_law_mean": 0.003419186428681641,
+    "available_original_training_last_mature": "2026-11-17",
+    "available_original_train_n": 160,
+    "reason": "The genuine archived GIFT opening law is preserved and can supply its own log expectation. The V17 baseline expectation feature uses a rolling160 matured-origin history. A date-generalized Nov26 baseline must replay the newly matured Nov18/19/20/23/25 opening-gap-minus-dated-GIFT residuals before substituting its expected_log_gap under the unchanged V23 model. The preserved original opening issue is not a replay receipt for that newly fitted feature."
+  },
+  "remaining_field_replay": [
+    "prior_ret5",
+    "prior_ret21",
+    "iv_skew",
+    "iv_term",
+    "foreign_sd",
+    "vix_level"
+  ],
+  "remaining_details": {
+    "iv_skew_iv_term": "Underlying option surfaces are available, but the complete V12/V13 inherited source-expiry selection and iv_term handoff have not been replayed for this full17-column current state.",
+    "foreign_sd": "Original V16 field is the population SD of six specific V15 foreign returns: SPX,Dow,FTSE,DAXtotal,Nikkei,HSI, with their original daily-source and release buffers. V22 new20-market price-state repair uses DAXprice for its German primary. DAXprice or V22 cross_dispersion cannot replace original DAXtotal/foreign_sd. The exact six-source continuation and source-vintage bridge still need replay.",
+    "prior_ret5_prior_ret21_vix_level": "Raw cash and IndiaVIX continuations exist; these three V14-to-V17 feature mappings still need their combined full17-column replay receipt.",
+    "newly_matured_library": "Six newly matured exact V22 domestic parents are reconstructed. V23 worst-environment fitting also needs the matching17-feature origin rows for those parents, including the Nov18 GIFT/expected-gap/foreign state; one Nov26 opening quote cannot supply all historical origin states."
+  },
+  "parent_chain": "Current exact V14\u2192V18\u2192V20\u2192V21\u2192V22 parent is verified separately; V23 location-only is a separate verified model and is never labeled worst-environment.",
+  "requested_action": "Keep original full V23 worst-environment model gated until all17 current and newly matured origin rows pass the dated source/feature replay. Preserve genuine original opening issue, its settlement, and every prior forecast law.",
+  "new_issues": 0
+}

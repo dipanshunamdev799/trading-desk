@@ -1,0 +1,93 @@
+{
+  "registered_at_utc": "2026-11-26T05:37:51.676512+00:00",
+  "seed": 251126,
+  "hypotheses": [
+    {
+      "id": "H01",
+      "mechanism": "Prequential daily innovations",
+      "experiment": "Zero/historical/Beta/AR/structural/rth controls; all daily predictive errors formed before outcomes",
+      "metrics": "Daily Brier,CRPS; mean and magnitude separate",
+      "budget": "8 fixed daily mechanisms; no penalty sweep"
+    },
+    {
+      "id": "H02",
+      "mechanism": "Likelihood score recursion",
+      "experiment": "Student6 GAS location, scale and joint two-gain update versus static and GJR",
+      "metrics": "Daily log score/CRPS; original5/21 Brier/CRPS",
+      "budget": "Three GAS specifications; gains bounded and fitted on past only"
+    },
+    {
+      "id": "H03",
+      "mechanism": "Innovation asymmetry",
+      "experiment": "Gaussian, Student6, skew-Student and prequential empirical standardized innovations",
+      "metrics": "Daily and original-horizon proper scores",
+      "budget": "Four shape families; fixed asymmetry shrinkage, not selected from full evaluation"
+    },
+    {
+      "id": "H04",
+      "mechanism": "Persistent external states",
+      "experiment": "Strongly regularized one-factor AR/VAR with joint return/state residual draws",
+      "metrics": "State error and incremental endpoint proper scores",
+      "budget": "Persistence,mean-reversion,estimated,random/shifted/reversed controls; max4state dimensions"
+    },
+    {
+      "id": "H05",
+      "mechanism": "Label maturity and efficiency",
+      "experiment": "Equivalent6-input heads learned on1/3/5/21 or date-balanced pooled labels",
+      "metrics": "Original horizons; coefficient/parameter stability",
+      "budget": "One fixed Ridge125 penalty on normalized per-day returns; direct controls"
+    },
+    {
+      "id": "H06",
+      "mechanism": "Recursive distribution generation",
+      "experiment": "Fixed state,dynamic volatility,dynamic location,joint evolution and empirical innovations",
+      "metrics": "Original5/21 and true1/3/5/10/15/21 prefixes",
+      "budget": "At most24 primary recursive/static/control specs,1024draws,common random numbers"
+    },
+    {
+      "id": "H07",
+      "mechanism": "Predictability decay",
+      "experiment": "Constant versus fixed half-life5 decay versus learned state persistence",
+      "metrics": "Six nonoverlapping path segments and cumulative5/21",
+      "budget": "Fixed decay,training-only persistence; no retrospectively chosen decay"
+    },
+    {
+      "id": "H08",
+      "mechanism": "Direct/iterated mixtures",
+      "experiment": "Fixed25% daily law plus75% protected direct reference",
+      "metrics": "Brier,CRPS with same-clock matched parents",
+      "budget": "At most3 fixed mixture pairs; no learned mixture weight"
+    },
+    {
+      "id": "H09",
+      "mechanism": "Parameter and simulation uncertainty",
+      "experiment": "16 block-refitted parameter draws held fixed across each path",
+      "metrics": "Brier/log loss/CRPS; Monte Carlo versus estimation spread",
+      "budget": "1024/4096/16384 draws on6 representative origins,2seeds; no precision-driven model selection"
+    },
+    {
+      "id": "H10",
+      "mechanism": "Controlled synthetic mechanisms",
+      "experiment": "Eight environments: null,persistent,temporary,scale-only,leverage,latent shifts,breaks,misspecification",
+      "metrics": "Parameter recovery and endpoint probability/distribution/coverage",
+      "budget": "12 fixed seeds,analytical Gaussian generated-law controls; separate from market evidence"
+    },
+    {
+      "id": "H11",
+      "mechanism": "Recursive refit/reselection falsification",
+      "experiment": "39 blocked residual/state alignment worlds; refit daily coefficients and state persistence then rerun full recursive forecast",
+      "metrics": "Selected gain versus zero-drift GJR; bounded family only",
+      "budget": "4 recursive mechanisms;39nulls,512draws common random numbers; not cumulativeV1\u2013V25 adjustment"
+    }
+  ],
+  "bounds": [
+    "2025-01-01",
+    "2026-11-17"
+  ],
+  "information": "Native09:10 primary; existing archived preauction08:55 inputs. Daily labels mature18:00 IST on the completed session; every training label strictly precedes the snapshot.",
+  "fits": "One daily baseline and six-state structural regularized heads; first60 labels warm-up; rolling252 daily memory. Monthly parameter refits for GARCH/GAS; no pre2025 state.",
+  "future_information": "No actual future feature rows enter recursive generation: state held, decayed, excluded or simulated from training-only joint innovations. Structural regression coefficients fixed across path; GAS/GJR states update only with simulated returns.",
+  "uncertainty": "Shared circular21/42session block bootstrap999replicates,centered standardized family bounds separately by horizon/metric/reference; all original53/11 disjoint windows and all phases retained.",
+  "safety": "No broker orders, no pre2025 observations or fitted states, no2027 targets, preserveV1\u2013V24, no backdated issues.",
+  "novelty": "Daily prequential forecast-error library, fitted likelihood-score recursion and matched label-efficiency study; GJR,Kalman,EW Ridge,session decomposition,recursive simulation and state transitions already existed and are controls rather than newly claimed inventions."
+}

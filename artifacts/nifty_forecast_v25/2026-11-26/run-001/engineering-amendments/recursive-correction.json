@@ -1,0 +1,25 @@
+{
+  "recorded_at_utc": "2026-11-26T06:10:31.722788+00:00",
+  "preserved_first_pass": "engineering-amendments/recursive-first-pass",
+  "falsification_first_pass": "falsification-first-pass",
+  "correction": [
+    "State Ridge output scales by rolling21 sampleSD, matching fitted response, while conditional GJR remains the independent innovation noise scale.",
+    "The same simulated21-return buffer updates previous-return and log-trailing-SD features. The observed raw external current-state fields are used at session1; persistence holds those raw fields, other state mechanisms evolve after session1.",
+    "Every state-model first-day location equals the chronological fitted daily location to1e-13.",
+    "Path expansion/contraction thresholds use the original horizon-specific past5/past21 annualized RMS; independently matched every original origin to V14 thresholds, max error1.56e-14."
+  ],
+  "unchanged": "No change to candidate set, penalty, persistence, clipping bounds, seeds, populations or selection rule. Other endpoint laws expected byte-identical.",
+  "tests": "Twelve corrected state-path smoke tests across early/middle/latest origins; first-day normalization assertions passed.",
+  "metadata_correction": [
+    [
+      "limitations",
+      "Twelve synthetic replications per environment. Latent-shift,break,leverage environments deliberately violate the fitted Gaussian AR approximation. Direct beta/h is a daily-average location coefficient, not the structural daily beta when persistence differs from one. These results are separate from actual market evidence."
+    ]
+  ],
+  "source_hashes": {
+    "generate.py": "854c9fec504f62426a16853f63a77f63ca41234fd42163ddfaf0bfa9e2e3efd1",
+    "precision.py": "d3b1ad34d5c4a2b869f8c54a9cd241d5f2b3893d5966d7ec539b107ebbc8b39f",
+    "models.py": "d85ba69c58ed93d201e5077c51c4c811b17e21309c6426b436ff823a799565bc",
+    "laws.py": "e637f44a9b1ded769094b5f307b059d6316d5a30d36ac98bb024118a7b29e36b"
+  }
+}

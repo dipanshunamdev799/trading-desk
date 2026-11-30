@@ -1,0 +1,7 @@
+{
+  "recorded_at_utc": "2026-11-26T04:32:53.699980+00:00",
+  "kind": "Implementation correction before interpretation or promotion",
+  "defect": "Dimensionless volatility-normalized log innovations were exponentiated at unit scale and clipped before the arithmetic moment-preserving map. This changes arithmetic donor shape nonlinearly and is not the intended volatility-normalized return comparison.",
+  "repair": "Represent standardized arithmetic returns at an arbitrary small linear unit (0.01) before the final parent mapping. Affine arithmetic moment mapping then cancels this unit. Preserve all first-pass outcomes and code. No thresholds, penalties or selectors are tuned to the observed scores.",
+  "registration": "Existing H03; no new primary hypothesis. First-pass result is excluded from primary candidate selection and retained as a numerical sensitivity."
+}

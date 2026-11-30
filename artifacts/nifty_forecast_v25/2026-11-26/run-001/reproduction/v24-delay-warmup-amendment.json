@@ -1,0 +1,81 @@
+{
+  "recorded_at_utc": "2026-11-26T05:12:31.627024+00:00",
+  "reason": "First five dates of a five-issue delay have no eligible five-date-old correction; unchanged parent is required.",
+  "changed_cases": [
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "old_probability": 0.7894736842105262,
+      "new_probability": 0.6517578125000001,
+      "law": 21
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-16",
+      "old_probability": 0.749825246710526,
+      "new_probability": 0.6121093750000001,
+      "law": 80
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-17",
+      "old_probability": 0.8004111842105261,
+      "new_probability": 0.6626953124999999,
+      "law": 139
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-20",
+      "old_probability": 0.7976768092105262,
+      "new_probability": 0.6599609375,
+      "law": 198
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-21",
+      "old_probability": 0.7949424342105262,
+      "new_probability": 0.6572265624999997,
+      "law": 257
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "old_probability": 0.5121951219512195,
+      "new_probability": 0.521484375,
+      "law": 15656
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-03",
+      "old_probability": 0.5121951219512195,
+      "new_probability": 0.521484375,
+      "law": 15715
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-04",
+      "old_probability": 0.5161013719512197,
+      "new_probability": 0.525390625,
+      "law": 15774
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-05",
+      "old_probability": 0.5161013719512197,
+      "new_probability": 0.525390625,
+      "law": 15833
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-08",
+      "old_probability": 0.5161013719512197,
+      "new_probability": 0.525390625,
+      "law": 15892
+    }
+  ],
+  "number_changed": 10,
+  "superseded_complete_laws": "delay-warmup-superseded-laws.npz",
+  "all_other_fits_and_laws": "Unchanged; refit/reselection null and path studies do not use this control.",
+  "retrospective_only": true,
+  "status": "completed"
+}

@@ -1,0 +1,31 @@
+{
+  "state": "VERIFIED",
+  "generated_at_utc": "2026-11-26T06:16:18.248135+00:00",
+  "decision": {
+    "day": "2026-11-26",
+    "timestamp": "2026-11-26T09:10:00+05:30",
+    "information_cutoff": "2026-11-26T08:55:00+05:30",
+    "completed_session": "2026-11-25",
+    "horizon": 21
+  },
+  "classification": "late current-data reconstruction; not a genuine issue",
+  "model": "V22 foreign-tail mixture",
+  "horizon": 21,
+  "original_parent": "anchor_aggregate_position",
+  "parent_p": 0.19921875,
+  "tail_members": 12,
+  "original_donor_members": 48,
+  "tail_share": 0.12,
+  "quantile10_log": -0.0653352234997171,
+  "quantile90_log": 0.06479795486683489,
+  "donor_receipt": {
+    "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\foreign\\2026-11-26\\receipt.json",
+    "sha256": "d280aa467db519983fb13ca9d9e8ac960ec98a7cbcdbca6dcb4c40534e88ed61"
+  },
+  "p": 0.23517124053765515,
+  "mean": -0.024394057172909735,
+  "variance": 0.0018771568421355202,
+  "latest_donor_maturity": "2026-11-25T22:00:00+00:00",
+  "new_issues": 0,
+  "orders": 0
+}

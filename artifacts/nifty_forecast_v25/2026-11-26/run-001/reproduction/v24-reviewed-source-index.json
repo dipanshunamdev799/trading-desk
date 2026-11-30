@@ -1,0 +1,646 @@
+[
+  {
+    "path": "research\\nifty_forecast_v24\\__init__.py",
+    "sha256": "c0c0ef125a4e5d37c6ce78aebbd81b15b34b7e1cd3e6134ffa183339a938d335",
+    "characters": 77,
+    "definitions": []
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\calibration.py",
+    "sha256": "338ef35e06381b23c5df8c64800ac4ee2ef7f65560eebece8280e92760952119",
+    "characters": 2467,
+    "definitions": [
+      {
+        "name": "logistic_fit",
+        "line": 5,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "logistic_predict",
+        "line": 35,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "block_weights",
+        "line": 44,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "auc",
+        "line": 50,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\common.py",
+    "sha256": "092e6c4969617855550e127c049bdcbf20e8554d6a592ad978b8bcfba17dd619",
+    "characters": 6877,
+    "definitions": [
+      {
+        "name": "now",
+        "line": 29,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "sha",
+        "line": 32,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "save",
+        "line": 36,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "read",
+        "line": 41,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "write",
+        "line": 44,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "register",
+        "line": 49,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\data.py",
+    "sha256": "7344c83f3f8303122d1453a72fb56024dd5a68cca41c823639d0620d396d6653",
+    "characters": 2040,
+    "definitions": [
+      {
+        "name": "inputs",
+        "line": 8,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\evidence.py",
+    "sha256": "ec5c77db6597bfbc024864dd934e246b58e439ccfa47e8b6e9ebc6fa48ef1e34",
+    "characters": 13751,
+    "definitions": [
+      {
+        "name": "scopes",
+        "line": 16,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "disjoint",
+        "line": 21,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "diagnostics",
+        "line": 27,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "block_intervals",
+        "line": 44,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "reliability",
+        "line": 57,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "endpoint",
+        "line": 70,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "tail_mean",
+        "line": 134,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "geometry",
+        "line": 140,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "paths_and_horizons",
+        "line": 163,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 195,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "fn",
+        "line": 32,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\experiment.py",
+    "sha256": "ab50bb1a36d5e4dfeb65e783a73209cbc26063795295f412ba988e2e943ebf52",
+    "characters": 17872,
+    "definitions": [
+      {
+        "name": "decreasing",
+        "line": 10,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "delayed_probability",
+        "line": 18,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "threshold_law",
+        "line": 22,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "descriptive",
+        "line": 32,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 45,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\falsification.py",
+    "sha256": "3ed83a9336a753bf446ab7c741d965dfe156b812d26b5fc2a7470679e8778fcf",
+    "characters": 10760,
+    "definitions": [
+      {
+        "name": "shapes",
+        "line": 14,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "run_world",
+        "line": 21,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 49,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "aggregate",
+        "line": 64,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\forward.py",
+    "sha256": "a2d0a9beab0c1ba50bc81406cad5416c90c8aaf8cf08fd34d73c4784fc7b1b3d",
+    "characters": 6695,
+    "definitions": [
+      {
+        "name": "credential",
+        "line": 8,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "capture",
+        "line": 21,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 38,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\laws.py",
+    "sha256": "4d2425c4c8dddbe9af1aee2e1fcd10382dd5659caec6edcb1742230bb8425844",
+    "characters": 3912,
+    "definitions": [
+      {
+        "name": "score",
+        "line": 7,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "sign_projection",
+        "line": 14,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "shape_map",
+        "line": 28,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "mean_preserving_sign",
+        "line": 44,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "store",
+        "line": 69,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "load",
+        "line": 73,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "piece",
+        "line": 77,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "candidate",
+        "line": 56,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\monthly_current.py",
+    "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7",
+    "characters": 12126,
+    "definitions": [
+      {
+        "name": "acquire",
+        "line": 18,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 66,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "daily",
+        "line": 20,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\native_current.py",
+    "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91",
+    "characters": 15570,
+    "definitions": [
+      {
+        "name": "native_features",
+        "line": 20,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "phase_laws",
+        "line": 44,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "grid",
+        "line": 55,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "neutral_replay_and_current",
+        "line": 61,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "option_surface_replay_and_current",
+        "line": 88,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 136,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "fetch",
+        "line": 148,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\numerics.py",
+    "sha256": "c0a886f9737243715624de6f802cfae4902627382167271b333d4434d16548ed",
+    "characters": 5797,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 8,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\path_calibration.py",
+    "sha256": "fb312ce1901c2554d5a79057fa0d6dd9978c1fa5f3f988d83b556d5c32099fa2",
+    "characters": 12011,
+    "definitions": [
+      {
+        "name": "weights_for_sign",
+        "line": 12,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "first_passage",
+        "line": 24,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "evaluate",
+        "line": 28,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 45,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "multihorizon",
+        "line": 121,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\pipeline.py",
+    "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde",
+    "characters": 22270,
+    "definitions": [
+      {
+        "name": "DependencyFailure",
+        "line": 18,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "native_v14",
+        "line": 21,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "dependency_graph",
+        "line": 44,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "historical",
+        "line": 61,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "validate_snapshot",
+        "line": 95,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "dry_run",
+        "line": 115,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "issue",
+        "line": 168,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 207,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\repair_delay_warmup.py",
+    "sha256": "45da9bf57d406f5c224af567d16d0a1d2e53474428cbf769bd41aebe0c575781",
+    "characters": 2697,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 5,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\report.py",
+    "sha256": "4dacf92e0e1a8b9d818a1b8f28066c727a559a76e7b0eb2b277e3e2c61812d52",
+    "characters": 65079,
+    "definitions": [
+      {
+        "name": "csv",
+        "line": 6,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "cell",
+        "line": 8,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "table",
+        "line": 14,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "evidence",
+        "line": 20,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "prose_spaces",
+        "line": 22,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "report",
+        "line": 26,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "figures",
+        "line": 31,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 80,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "pick",
+        "line": 82,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "paired",
+        "line": 85,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\reproduce.py",
+    "sha256": "08ae9d72425d257977b97c3e9bfd79de44160ad03c05d756481c96c22e4e06f7",
+    "characters": 6842,
+    "definitions": [
+      {
+        "name": "custody",
+        "line": 5,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "replay_cases",
+        "line": 19,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 39,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "add",
+        "line": 49,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\state_archive.py",
+    "sha256": "a9e20c098b1e077e75a2266a050a140393fa7b2ffa71b513e7cf77f4ff06ad2b",
+    "characters": 4581,
+    "definitions": [
+      {
+        "name": "serial",
+        "line": 8,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 11,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\test_contracts.py",
+    "sha256": "5bb39ca44c944e8538d81fb317e3547438f659175c57fb1e18640a584794a7fd",
+    "characters": 6910,
+    "definitions": [
+      {
+        "name": "DistributionContracts",
+        "line": 10,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "TransportContracts",
+        "line": 62,
+        "kind": "ClassDef"
+      },
+      {
+        "name": "test_sign_projection_zero_mass_and_conditionals",
+        "line": 11,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_missing_sign_and_degenerate_support",
+        "line": 20,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_mean_constrained_projection",
+        "line": 29,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_ordered_threshold_law_and_tail_support",
+        "line": 38,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_rank_ties_survive_law_representation",
+        "line": 46,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_delayed_control_warmup_is_unchanged",
+        "line": 49,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_future_poison_does_not_enter_past_fit",
+        "line": 54,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_missing_dependencies_fail_closed",
+        "line": 63,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_missing_source_receipts_fail_closed",
+        "line": 68,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_node_names_alone_are_not_verification",
+        "line": 71,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_dry_run_and_missed_cutoff_cannot_issue",
+        "line": 77,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_late_input_rejected_before_dependencies",
+        "line": 92,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_bad_source_hash_rejected",
+        "line": 97,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "test_pre2025_state_rejected",
+        "line": 102,
+        "kind": "FunctionDef"
+      }
+    ]
+  },
+  {
+    "path": "research\\nifty_forecast_v24\\verify.py",
+    "sha256": "8a34c29e051e78cd7ced7711259456bda596760274241c99a38b7955efd60415",
+    "characters": 7209,
+    "definitions": [
+      {
+        "name": "book_check",
+        "line": 7,
+        "kind": "FunctionDef"
+      },
+      {
+        "name": "main",
+        "line": 26,
+        "kind": "FunctionDef"
+      }
+    ]
+  }
+]

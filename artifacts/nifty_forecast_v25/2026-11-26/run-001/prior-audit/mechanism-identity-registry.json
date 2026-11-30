@@ -1,0 +1,51 @@
+[
+  {
+    "version": 9,
+    "mechanism": "EW Ridge and coefficient Kalman",
+    "actual": "Half-lives90/45; Ridge100; Kalman noise-scaled coefficient random walk process .00025/k or .00004/k; covariance noise/40, intercept noise/10; all targets endpoint-matured.",
+    "new_claim_forbidden": "Recency weighting, Kalman filter, rolling126 fit or gated experts alone are not novel.",
+    "v25_increment": "One-day conditional-distribution likelihood and prequential daily innovations, with equivalent direct-horizon comparator."
+  },
+  {
+    "version": 14,
+    "mechanism": "Original-issue recursive daily paths",
+    "actual": "21 daily steps; fixed trend decay .83/.90, lag coefficient .40*clip(sample AR,\u00b1.32), weekly-supervised Ridge225 location then /5*.45; GJR/Gaussian/Student/skew/empirical innovations; filtered log-vol and two-state simulations.",
+    "new_claim_forbidden": "Compounding daily simulations, Student/GJR, empirical innovation pools or fixed drift decay are not new.",
+    "v25_increment": "Fit daily target laws, compare label horizons, estimate/filter state persistence from training only; likelihood-score recursion distinct from fixed decay."
+  },
+  {
+    "version": 15,
+    "mechanism": "Fixed-endpoint post-issue state updates",
+    "actual": "Known prefix updates anchor/particle/GJR state. Innovation filter base/60 variance and obs/270 process; .97 prior pull; CUSUM .45/2.75, shock2.15, repeat>.65, corroborating breadth/finance; bounded .17 continuation or\u2212.085 reversal impulse.",
+    "new_claim_forbidden": "Observed-prefix assimilation cannot be credited to original-cutoff future-state prediction.",
+    "v25_increment": "At original cut, all subsequent observations must be simulated, integrated, frozen explicitly or excluded. Daily GAS requires a declared likelihood and score."
+  },
+  {
+    "version": 16,
+    "mechanism": "Gap + regular + remaining4/20 decomposition",
+    "actual": "08:55 separate matured component labels, coherent historical residual blocks and future financial/global blocks; rank2 multitask outcomes; GIFT first gap.",
+    "new_claim_forbidden": "Session separation, joint residual rows and state layers already tested.",
+    "v25_increment": "More frequent one-day labels and innovation residual database; score gap-adjusted regular return separately."
+  },
+  {
+    "version": 17,
+    "mechanism": "Session residual and rank2 multi-task heads",
+    "actual": "Prior-evening/preauction and eight postopen clocks; targets gap, initialRTH,1/3/5/21; last140 fully matured21session labels for shared rank2; structural+stock residual overlays.",
+    "new_claim_forbidden": "Larger stock/breadth panels and multitask shared heads alone are old.",
+    "v25_increment": "Date-balanced training with horizon-specific maturity and causal daily parameter estimation, compared on original populations."
+  },
+  {
+    "version": 20,
+    "mechanism": "Four-block monthly decomposition",
+    "actual": "1\u20135,6\u201310,11\u201315,16\u201321; shared/multioutput Ridge170, reduced rank2 Ridge180, specialized165; residual row vectors and independent-column control; half-nearest conditional libraries.",
+    "new_claim_forbidden": "Recombining segment returns or conditioning historical vectors is not new daily process learning.",
+    "v25_increment": "Estimate one-session mechanism and propagate uncertainty through simulated state transitions, against zero-drift GJR and direct laws."
+  },
+  {
+    "version": 24,
+    "mechanism": "Probability shape/calibration search",
+    "actual": "59 laws;24 shape maps; at most126 matured forecasts/min30; four-shape39null worlds; complete-law sign projection.",
+    "new_claim_forbidden": "Another selected retrospective shape or calibrated terminal sign correction is not a new daily-learning hypothesis.",
+    "v25_increment": "Actual daily-label/refit/recursive-generation nulls must cover the new family, not reuse old shape null ranks."
+  }
+]

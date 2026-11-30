@@ -1,0 +1,34 @@
+{
+  "checked_at_utc": "2026-11-26T06:23:43.324689+00:00",
+  "inputs": [
+    {
+      "path": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\models\\preparation.joblib",
+      "sha256": "6e3a8b47e45b33871cc3fa0c504ee0027fa0c382158fa8cdd7b19b4c23f0786e",
+      "exact": true
+    },
+    {
+      "path": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\database\\daily-observations.csv",
+      "sha256": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5",
+      "exact": true
+    },
+    {
+      "path": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\database\\prequential-innovations.csv",
+      "sha256": "31ff5b5a0329bab6997414850f3344670b522ba41469d165c66c3aa33efd493a",
+      "exact": true
+    },
+    {
+      "path": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\reproduction\\benchmark-cases.csv.gz",
+      "sha256": "88e9156327a59b064d8dd0e91b87644c593d7bed5c0304d70b9a01a8197fca09",
+      "exact": true
+    }
+  ],
+  "sources": {
+    "models.py": "d85ba69c58ed93d201e5077c51c4c811b17e21309c6426b436ff823a799565bc",
+    "generate.py": "854c9fec504f62426a16853f63a77f63ca41234fd42163ddfaf0bfa9e2e3efd1",
+    "laws.py": "e637f44a9b1ded769094b5f307b059d6316d5a30d36ac98bb024118a7b29e36b",
+    "database.py": "282a653aaf6e6c215e7f7047314c215670fae09a3c58543e8ea2483db5ba4357",
+    "common.py": "93d7386a1a6a2e7822218ea52cd6b1f8dd344b393dc9170e7dd3a120b20c5dfb",
+    "falsification.py": "832fcb1a3941c92f70d551d3db21511dd0136931960fc99ae2fe931c7130e675"
+  },
+  "all_exact": true
+}

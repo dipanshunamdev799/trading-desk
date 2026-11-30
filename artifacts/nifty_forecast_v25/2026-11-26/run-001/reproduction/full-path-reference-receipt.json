@@ -1,0 +1,17 @@
+{
+  "recorded_at_utc": "2026-11-26T06:16:46.904794+00:00",
+  "cases": 2892,
+  "sources": [
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\path-support-5.npz",
+      "sha256": "62430ade6baed5c7ce86143e5baea778657a0c3c806a2d7f78c6265b4588f4da"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\path-support-21.npz",
+      "sha256": "8efbe826947e6521aa448bf9a8f96bc519988f3d007e0acdc3bbef2fd0715396"
+    }
+  ],
+  "origin_match": "Original265/217 dates, same official float64 OHLC actual paths as V25, same horizon-specific trailing RMS event thresholds.",
+  "laws": "Every complete path support and every weight is retained without edits at the hash-pinned V24 source. V24 unchanged controls inherit original08:55 path information;09:10 sign corrections use only archived09:10 probabilities. They are carried forward with their source clocks, never described as observed09:10 reconstructions.",
+  "v23": "Older192-draw08:55 V23 scores kept separately; V24 controls use1024 draws and therefore are separately identified."
+}

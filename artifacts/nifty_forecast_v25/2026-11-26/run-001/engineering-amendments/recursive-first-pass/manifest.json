@@ -1,0 +1,186 @@
+{
+  "recorded_at_utc": "2026-11-26T06:09:29.672134+00:00",
+  "reason": "Preserve complete first pass before correction of state Ridge normalization and simulated trailing-SD feature, and horizon-matched risk-event thresholds. No hyperparameter or candidate selection changes. Separate falsification-first-pass retains all previous null worlds.",
+  "files": [
+    {
+      "path": "primary\\cases.csv.gz",
+      "sha256": "e9d07a2963e7ca6d0ae09465ea210fc954fd09e9ac2b5a11cf37107c376825b5",
+      "bytes": 4357764
+    },
+    {
+      "path": "primary\\joint-marginals.csv.gz",
+      "sha256": "ed9ac3570a158f7777e8ecdf41676a014a38e7012902d01babebf0403fbe664f",
+      "bytes": 8173473
+    },
+    {
+      "path": "primary\\laws.npz",
+      "sha256": "7f08731e9e2454c123f48dcb3c1f4af0f595c4d2b7fe6e79d3339c68f65dafec",
+      "bytes": 112039735
+    },
+    {
+      "path": "primary\\segments.csv.gz",
+      "sha256": "2c7da1c9953c9a4cce9c2876df8bdbf67770e7eb70b3b8daf7261ba6c4884524",
+      "bytes": 8075406
+    },
+    {
+      "path": "paths\\cases.csv.gz",
+      "sha256": "b55f2258cc3b6a3a9dc81f8fdc8b545c382a92b840c95c77901e3565e691730a",
+      "bytes": 1427564
+    },
+    {
+      "path": "paths\\contract.json",
+      "sha256": "e63f2d85e8426c946140045ce3f8621adae3b7288a50358b514310ee224f8d9a",
+      "bytes": 1205
+    },
+    {
+      "path": "paths\\index.csv",
+      "sha256": "8107160da57c615e9e5b87e64e27b87239cf0ae2fa323d86953f3b77a7bcc6c5",
+      "bytes": 6971
+    },
+    {
+      "path": "paths\\joint-gas_location_scale.npz",
+      "sha256": "13e0c5a5f4fe5cc90435248340f3e9228885e4ab0ebc945e5146673ee451ec92",
+      "bytes": 84126419
+    },
+    {
+      "path": "paths\\joint-ridge_gjr_student.npz",
+      "sha256": "70898d0181382b6d60600f8bacc7e9f7c903bd51e9d6e5a8f7f09589b710a580",
+      "bytes": 83900512
+    },
+    {
+      "path": "paths\\joint-state_fitted_var_gjr.npz",
+      "sha256": "56c086ec020fcda0227c9eac6207560ad1c74249b8cbb5d07698fe369ccd758d",
+      "bytes": 83960676
+    },
+    {
+      "path": "paths\\joint-zero_gjr_student.npz",
+      "sha256": "36a262e1bda9ac9a44aeb74d8174357d1d9fbfbcdac0b31d1c73523f2166dd72",
+      "bytes": 84107936
+    },
+    {
+      "path": "paths\\recipes.json.gz",
+      "sha256": "cca6eb0434cfb3530d6b7d6fe9541a911594f22365c502ad86e453b875962d10",
+      "bytes": 497492
+    },
+    {
+      "path": "precision\\cases.csv.gz",
+      "sha256": "c6a67a294901851ab2936e93f750ab3dc3a7d79524e1de7a895ffebf37d00865",
+      "bytes": 163562
+    },
+    {
+      "path": "precision\\contract.json",
+      "sha256": "5025a2a4478103630259c39ac9ac07e773061f3eabfc22b7ee0b130e3aeaa412",
+      "bytes": 1186
+    },
+    {
+      "path": "precision\\laws.npz",
+      "sha256": "0b9f5c07d5730259ca2c6283392ce9bccb0e28c6fc265ccd959d7586396ef69b",
+      "bytes": 15538386
+    },
+    {
+      "path": "precision\\parameter-cases.csv.gz",
+      "sha256": "144f8c36cf4681cf4fef40f820693fe07bc5dee6af0539c5922fbd710eb5622d",
+      "bytes": 56252
+    },
+    {
+      "path": "precision\\parameter-laws.npz",
+      "sha256": "bac671237a42a3547d6de1a96bd6322daf524ffd4ab4903dcc3bda33eca8e5a1",
+      "bytes": 2973651
+    },
+    {
+      "path": "precision\\parameter-states.json",
+      "sha256": "16a0bc418d1e5bd6bc9d1931737be710c5e1e1641adc653a5f2eadc53d4bc8d2",
+      "bytes": 544898
+    },
+    {
+      "path": "precision\\path-recipes.json",
+      "sha256": "db9ed2e311eb0e7310835bafd0c962c6d8cc847fee0eee366d1d173c1fcb20ca",
+      "bytes": 546569
+    },
+    {
+      "path": "analysis\\component-comparison.csv",
+      "sha256": "cf03b9cf6e5e593b90cc6451794dba72b03eab0343593ad7b62da111ba60c90b",
+      "bytes": 3290
+    },
+    {
+      "path": "analysis\\daily-comparison.csv",
+      "sha256": "bac104f8b86963a842eaa17bbcb5271702dedf5254b8bc4a3ca644475020d74b",
+      "bytes": 17372
+    },
+    {
+      "path": "analysis\\daily-family-intervals.csv",
+      "sha256": "5091f5eabc154efce0a1dc04b0c85c4eca3146581f1b6a2278ec90a7198160c1",
+      "bytes": 18653
+    },
+    {
+      "path": "analysis\\daily-volatility-comparison.csv",
+      "sha256": "c385352d39dc1d69fec56e1e613009f0f093cdee3da05f0e2732978a28ded0d5",
+      "bytes": 1343
+    },
+    {
+      "path": "analysis\\innovation-comparison.csv",
+      "sha256": "06f697d213b73239bf45d15d7cf20f84b9289402c3203f084bc2fa4fe7475aeb",
+      "bytes": 1528
+    },
+    {
+      "path": "analysis\\innovation-magnitude-comparison.csv",
+      "sha256": "02eda8f39573e9b5ee518ee54ce2a84c2ad494c5e19d9cb8ede7740b4d2303b9",
+      "bytes": 368
+    },
+    {
+      "path": "analysis\\joint-prefix-comparison.csv",
+      "sha256": "f6712a2e5f15d842b8a4ed01074150a1177827ed4cab1c05c6665f0c34e8ed21",
+      "bytes": 39607
+    },
+    {
+      "path": "analysis\\original-horizon-comparison.csv",
+      "sha256": "ead34b1701caf9beba0a389fce3c202b96dd3c529cd4d13a0610def4c04e8837",
+      "bytes": 130911
+    },
+    {
+      "path": "analysis\\original-stability.csv.gz",
+      "sha256": "c16e6c39a7e3cd24546b415e38bd21d08255c7b652e059e7b28749161f945a7f",
+      "bytes": 155543
+    },
+    {
+      "path": "analysis\\paired-family-intervals.csv.gz",
+      "sha256": "5eafde8c324d8909d5b551a797539890eecb26d1ee6cf4256e99cc3c8ce43f27",
+      "bytes": 239928
+    },
+    {
+      "path": "analysis\\parameter-propagation-summary.csv",
+      "sha256": "2be63fb73553753ed1732c996c4b309bb2259f28fba7d42bdf4e80705d13ea6f",
+      "bytes": 964
+    },
+    {
+      "path": "analysis\\path-comparison.csv",
+      "sha256": "30d33d31ddd1672e183220644787ad405a0d6fc98e9eb271c45e16cacf3b9f32",
+      "bytes": 40710
+    },
+    {
+      "path": "analysis\\path-family-intervals.csv.gz",
+      "sha256": "f87d35e182b787cab579f8a0caf2e2f6cb6e580dd7c52d0ef208c0a41a92b5cc",
+      "bytes": 20868
+    },
+    {
+      "path": "analysis\\precision-summary.csv",
+      "sha256": "0f45d61ee4326c12d6bd47b721ad924350beb3a2f7f98822cdd93c5fa0df75fc",
+      "bytes": 2756
+    },
+    {
+      "path": "analysis\\protected-point-risk.csv",
+      "sha256": "42d60a35587cb101ef51473d4dd9bf86dd5c1073004fde070e1a081b529a5429",
+      "bytes": 1066
+    },
+    {
+      "path": "analysis\\segment-comparison.csv",
+      "sha256": "5904b1bce3d578f3c00814c4fdb8e4c208baa88460bda399e67b43ced39f972d",
+      "bytes": 40320
+    },
+    {
+      "path": "analysis\\state-forecast-comparison.csv",
+      "sha256": "dcc8799f8cf8abea9964ad41d996677977f93496c9945d431c1bc48054926752",
+      "bytes": 1157
+    }
+  ]
+}

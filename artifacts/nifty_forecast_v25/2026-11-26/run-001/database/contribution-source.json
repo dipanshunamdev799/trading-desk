@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-11-26T06:04:36.623082+00:00",
+  "source": "artifacts\\nifty_forecast_v21\\2026-11-25\\run-001\\equity-panel.npz",
+  "sha256": "154501bcb0f54f8314f5a25acf181dcb41f5d94609e9061ca857c9b1a6807f2d",
+  "rows": 21999,
+  "covered_sessions": 438,
+  "total_sessions": 466,
+  "identity": "Authentic dated monthly snapshot weights, delayed5sessions, multiplied by observed adjusted stock returns. These are snapshot-weight contribution PROXIES, not official daily freefloat/divisor index-point contributions. Weights not renormalized when quotes missing.",
+  "vintage": "Same historical guarded weights asV21, retained independently from any future company return forecast. Same-session realized contributions are outcomes, never native predictors.",
+  "model_inputs": "Companion table only; root frozen six-field dailyinputCSV and primary/H11 modelstates unchanged.",
+  "missing": "Daily official freefloat,divisor and every constituent-action attribution remain unavailable. Empty early weight snapshots remain missing coverage, not zero contributions."
+}

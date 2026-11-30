@@ -1,0 +1,20 @@
+{
+  "source": "artifacts\\nifty_forecast_v22\\2026-11-26\\run-001\\india-forecast-cases.csv.gz",
+  "fields": [
+    "reaction_mean",
+    "domestic_rotation_finance",
+    "eq500_spread5",
+    "FII_index_futures_d21",
+    "index_futures_detail_hhi_z",
+    "iv_prev",
+    "trailing_vol",
+    "allEQ_advance",
+    "weight_top5",
+    "effective_expected_contributors",
+    "expected_index_contribution",
+    "expected_contribution_dispersion"
+  ],
+  "code_sha256": "49d356a40fddb52ed7537b26cf25e599ce13b4a849b8643c14368a966f4954e1",
+  "training": "Last140 fully matured original matched cases; minimum45; exact ridge_prediction/residual_variants pure functions.",
+  "inputs_sha256": "70fc5a44e0289048476757aae896ae63b177d437db409db3ccdaa137581f9a39"
+}

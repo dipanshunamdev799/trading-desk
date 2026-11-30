@@ -1,0 +1,372 @@
+{
+  "checked_at_utc": "2026-11-26T06:21:48.735951+00:00",
+  "decision": {
+    "day": "2026-11-26",
+    "timestamp": "2026-11-26T09:10:00+05:30",
+    "information_cutoff": "2026-11-26T08:55:00+05:30",
+    "completed_session": "2026-11-25",
+    "horizon": 21
+  },
+  "valid_states": [
+    "VERIFIED",
+    "READY FOR VALID ISSUE",
+    "ISSUED",
+    "MISSED CUTOFF",
+    "BLOCKED BY DATA",
+    "BLOCKED BY REPLAY",
+    "BLOCKED BY CALENDAR"
+  ],
+  "configurations": [
+    {
+      "model": "exact_v14",
+      "horizon": 5,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\current\\v14-laws.npz",
+      "law_sha256": "0ac462c5e4bd414dfe137b835280810932f7850c75dad39e0bb57a3e2114eaff",
+      "law_index": 0,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\current\\receipt.json",
+        "sha256": "f017db64d4149ecd77e52cc80ddcd5c6ecd06b927fe94fac2fc03a8044f6957d"
+      },
+      "p": 0.5560546875000001,
+      "mean": 0.004463080182028772,
+      "variance": 0.0005724771239323883
+    },
+    {
+      "model": "v18_corporate_native",
+      "horizon": 5,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\preparations\\2026-11-26\\weekly-correction-laws.npz",
+      "law_sha256": "edcfcbbad538e55eb5a00a413a103035e5ace73c19e6164fc53806eff7f0a07d",
+      "law_index": 0,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "05b2024ff02ce27560cdc86bb028bebee530a804becdfbe582b1f90d286deb7a"
+      },
+      "p": 0.6840761264534883,
+      "mean": 0.009810104967905076,
+      "variance": 0.0005785882430417677
+    },
+    {
+      "model": "omit_latest_21_training_origins",
+      "horizon": 5,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\preparations\\2026-11-26\\weekly-correction-laws.npz",
+      "law_sha256": "edcfcbbad538e55eb5a00a413a103035e5ace73c19e6164fc53806eff7f0a07d",
+      "law_index": 1,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "05b2024ff02ce27560cdc86bb028bebee530a804becdfbe582b1f90d286deb7a"
+      },
+      "p": 0.5410767834595959,
+      "mean": 0.0031094502518138143,
+      "variance": 0.0005709352055959815
+    },
+    {
+      "model": "anchor_asymmetry",
+      "horizon": 5,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-laws.npz",
+      "law_sha256": "f184619de99edb855a7d0e5e2e6f8743f34eeb8f038563f539d82e1bcf16e060",
+      "law_index": 0,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "b08e1bbeb0d0a8684e4c8b9ef702f14ca1dd91f9799eef8d3bd7bde5d0353521"
+      },
+      "p": 0.5890924781976746,
+      "mean": 0.007432823743901161,
+      "variance": 0.0005763309492683026
+    },
+    {
+      "model": "exact_v14",
+      "horizon": 21,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\current\\v14-laws.npz",
+      "law_sha256": "0ac462c5e4bd414dfe137b835280810932f7850c75dad39e0bb57a3e2114eaff",
+      "law_index": 1,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\current\\receipt.json",
+        "sha256": "f017db64d4149ecd77e52cc80ddcd5c6ecd06b927fe94fac2fc03a8044f6957d"
+      },
+      "p": 0.486328125,
+      "mean": -0.0008778455418071372,
+      "variance": 0.0011186642281806006
+    },
+    {
+      "model": "v19_position_native",
+      "horizon": 21,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\position\\corrected-laws.npz",
+      "law_sha256": "3444a9d20584b6eec45ca88b4c50c3389670f9a7af6026f2bfc59f7d52a82fb5",
+      "law_index": 0,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\position\\law-index.json",
+        "sha256": "015434fac356fa497ef2abf544e55c44799f9982174111a92dbb8799646e5e78"
+      },
+      "p": 0.3046875,
+      "mean": -0.012795661486191046,
+      "variance": 0.0010921358999900815
+    },
+    {
+      "model": "smooth5",
+      "horizon": 21,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\position\\corrected-laws.npz",
+      "law_sha256": "3444a9d20584b6eec45ca88b4c50c3389670f9a7af6026f2bfc59f7d52a82fb5",
+      "law_index": 1,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\position\\law-index.json",
+        "sha256": "015434fac356fa497ef2abf544e55c44799f9982174111a92dbb8799646e5e78"
+      },
+      "p": 0.3046875,
+      "mean": -0.012795661486191046,
+      "variance": 0.0010921358999900815
+    },
+    {
+      "model": "anchor_aggregate_position",
+      "horizon": 21,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\position\\corrected-laws.npz",
+      "law_sha256": "3444a9d20584b6eec45ca88b4c50c3389670f9a7af6026f2bfc59f7d52a82fb5",
+      "law_index": 2,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\position\\law-index.json",
+        "sha256": "015434fac356fa497ef2abf544e55c44799f9982174111a92dbb8799646e5e78"
+      },
+      "p": 0.19921875,
+      "mean": -0.02479566148619105,
+      "variance": 0.0010921358999900817
+    },
+    {
+      "model": "V22 domestic correction",
+      "horizon": 5,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-laws.npz",
+      "law_sha256": "f184619de99edb855a7d0e5e2e6f8743f34eeb8f038563f539d82e1bcf16e060",
+      "law_index": 1,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "b08e1bbeb0d0a8684e4c8b9ef702f14ca1dd91f9799eef8d3bd7bde5d0353521"
+      },
+      "p": 0.7955786700581394,
+      "mean": 0.018489701771754644,
+      "variance": 0.0005890511832663213
+    },
+    {
+      "model": "V22 foreign-tail mixture",
+      "horizon": 21,
+      "computation_state": "VERIFIED",
+      "state": "MISSED CUTOFF",
+      "reason": "",
+      "reference_session": "2026-11-25",
+      "target_sessions": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "law_file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\foreign-tail\\law.npz",
+      "law_sha256": "6eb2d7aa91d71410665716147aa64dd3d9084480a9a29a24d8051808d9f8c1cd",
+      "law_index": 0,
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\preparations\\2026-11-26\\foreign-tail\\receipt.json",
+        "sha256": "ca5942013725b800512c353450e8cdb74f1a8619473647e9bc28c16aa95428ed"
+      },
+      "p": 0.23517124053765515,
+      "mean": -0.024394057172909735,
+      "variance": 0.0018771568421355202
+    }
+  ],
+  "generated_original_configurations": 10,
+  "original_configuration_count": 10,
+  "forward_panel": [
+    {
+      "model": "residual_worst_environment",
+      "horizon": 5,
+      "computation_state": "BLOCKED BY DATA",
+      "issue_state": "MISSED CUTOFF",
+      "reason": "Late sources/preparation cannot be issued retrospectively"
+    },
+    {
+      "model": "v23_sign_reweighted",
+      "horizon": 21,
+      "computation_state": "VERIFIED",
+      "issue_state": "MISSED CUTOFF",
+      "reason": "Late sources/preparation cannot be issued retrospectively"
+    }
+  ],
+  "classification": "Date-specific reconstruction status, never a genuine forecast issue",
+  "new_issues": 0,
+  "orders": 0
+}

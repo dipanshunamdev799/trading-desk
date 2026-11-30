@@ -1,0 +1,93 @@
+{
+  "checked_at_utc": "2026-11-26T06:07:42.666492+00:00",
+  "state": "VERIFIED",
+  "passed": 20,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "Nov24holiday excluded,Nov25 previous completedNov23",
+      "passed": true
+    },
+    {
+      "test": "Jan15closure used only afterJan12announcement",
+      "passed": true
+    },
+    {
+      "test": "Feb1special session followsJan16announcement",
+      "passed": true
+    },
+    {
+      "test": "Nov8Muhurat session retained",
+      "passed": true
+    },
+    {
+      "test": "Native weekly calendar includesDec2 endpoint",
+      "passed": true
+    },
+    {
+      "test": "Native21session calendar endsDec24",
+      "passed": true
+    },
+    {
+      "test": "holiday rejected",
+      "passed": true
+    },
+    {
+      "test": "wrong0911 rejected",
+      "passed": true
+    },
+    {
+      "test": "timezone missing rejected",
+      "passed": true
+    },
+    {
+      "test": "wrong0856 rejected",
+      "passed": true
+    },
+    {
+      "test": "stale reference rejected",
+      "passed": true
+    },
+    {
+      "test": "2027target rejected",
+      "passed": true
+    },
+    {
+      "test": "microsecondbackdate rejected",
+      "passed": true
+    },
+    {
+      "test": "IncompleteNov26daily bar cannot prepareNov27before1630",
+      "passed": true
+    },
+    {
+      "test": "No complete law is issueable from dryrunmetadata",
+      "passed": true
+    },
+    {
+      "test": "Late source after0855 blocked",
+      "passed": true
+    },
+    {
+      "test": "Source hash poison blocked",
+      "passed": true
+    },
+    {
+      "test": "Every phase coefficient unchanged after poisoning unmatured future labels",
+      "passed": true,
+      "training_rows": 385,
+      "latest_label": "2026-10-29"
+    },
+    {
+      "test": "Exclusive immutable record rejects second write",
+      "passed": true
+    },
+    {
+      "test": "Five distinct completed-date native generations with actual calendar and strict maturity",
+      "passed": true,
+      "dates": 5
+    }
+  ],
+  "scope": "Engineering data-clock/forecast transport tests; not a claim of statistical superiority",
+  "new_issues": 0
+}

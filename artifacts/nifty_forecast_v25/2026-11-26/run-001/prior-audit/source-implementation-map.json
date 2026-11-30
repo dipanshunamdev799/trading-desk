@@ -1,0 +1,1030 @@
+[
+  {
+    "version": 9,
+    "path": "research\\nifty_forecast_v9\\models.py",
+    "sha256": "9c5521aac24a1b9ec3a5b789ab3fb8df7beec0a85f5afa62317f6252f21dfddb",
+    "characters": 5028,
+    "definitions": [
+      {
+        "name": "shift_size",
+        "line": 8
+      },
+      {
+        "name": "fit",
+        "line": 14
+      },
+      {
+        "name": "info",
+        "line": 52
+      },
+      {
+        "name": "location",
+        "line": 62
+      },
+      {
+        "name": "laws",
+        "line": 76
+      }
+    ]
+  },
+  {
+    "version": 9,
+    "path": "research\\nifty_forecast_v9\\run_models.py",
+    "sha256": "ca95d6fed2b5911c6792198b98c08ddf31853bf193a2c1c5bf0fbdeba4d43ae2",
+    "characters": 16001,
+    "definitions": [
+      {
+        "name": "spec",
+        "line": 10
+      },
+      {
+        "name": "inputs",
+        "line": 13
+      },
+      {
+        "name": "cohort_queries",
+        "line": 110
+      },
+      {
+        "name": "indices",
+        "line": 120
+      },
+      {
+        "name": "fit_variant",
+        "line": 132
+      },
+      {
+        "name": "run",
+        "line": 153
+      }
+    ]
+  },
+  {
+    "version": 14,
+    "path": "research\\nifty_forecast_v14\\generation.py",
+    "sha256": "a1b368b711432492516837f216151c52c7a591030c1d3e551829122e0a962260",
+    "characters": 17910,
+    "definitions": [
+      {
+        "name": "random_panel",
+        "line": 14
+      },
+      {
+        "name": "student",
+        "line": 27
+      },
+      {
+        "name": "normalized_pool",
+        "line": 39
+      },
+      {
+        "name": "pool_sample",
+        "line": 48
+      },
+      {
+        "name": "jump_parameters",
+        "line": 52
+      },
+      {
+        "name": "collapse_daily",
+        "line": 72
+      },
+      {
+        "name": "dynamic_paths",
+        "line": 89
+      },
+      {
+        "name": "precclose_log_steps",
+        "line": 183
+      },
+      {
+        "name": "features_for_path",
+        "line": 188
+      },
+      {
+        "name": "conditional_weights",
+        "line": 220
+      },
+      {
+        "name": "block_paths",
+        "line": 228
+      },
+      {
+        "name": "log_ticks",
+        "line": 245
+      },
+      {
+        "name": "log_decode",
+        "line": 252
+      },
+      {
+        "name": "range_from_ticks",
+        "line": 256
+      },
+      {
+        "name": "numpy_zip",
+        "line": 260
+      },
+      {
+        "name": "coherent_calibration",
+        "line": 267
+      },
+      {
+        "name": "make",
+        "line": 305
+      }
+    ]
+  },
+  {
+    "version": 14,
+    "path": "research\\nifty_forecast_v14\\volatility.py",
+    "sha256": "0b08aba76ea817e3071cff4af554378e976a25d142442c800c26cfc83af280b7",
+    "characters": 17890,
+    "definitions": [
+      {
+        "name": "robust_design",
+        "line": 31
+      },
+      {
+        "name": "ridge",
+        "line": 58
+      },
+      {
+        "name": "design_apply",
+        "line": 65
+      },
+      {
+        "name": "skew_constants",
+        "line": 69
+      },
+      {
+        "name": "innovations_logpdf",
+        "line": 76
+      },
+      {
+        "name": "fitted_variables",
+        "line": 84
+      },
+      {
+        "name": "filter_garch",
+        "line": 98
+      },
+      {
+        "name": "fit_garch",
+        "line": 114
+      },
+      {
+        "name": "forecast_variance",
+        "line": 137
+      },
+      {
+        "name": "kfilter",
+        "line": 149
+      },
+      {
+        "name": "fit_kalman",
+        "line": 171
+      },
+      {
+        "name": "markov_filter",
+        "line": 180
+      },
+      {
+        "name": "fit_two_state",
+        "line": 202
+      },
+      {
+        "name": "rs_mode",
+        "line": 217
+      },
+      {
+        "name": "process_inputs",
+        "line": 226
+      },
+      {
+        "name": "processes",
+        "line": 246
+      },
+      {
+        "name": "point_models",
+        "line": 335
+      },
+      {
+        "name": "objective",
+        "line": 125
+      },
+      {
+        "name": "objective",
+        "line": 174
+      }
+    ]
+  },
+  {
+    "version": 14,
+    "path": "research\\nifty_forecast_v14\\data.py",
+    "sha256": "89e52d746b50e444606cbca884d9f8812f481305196cc98b6010852dcc06e997",
+    "characters": 18347,
+    "definitions": [
+      {
+        "name": "market_history",
+        "line": 23
+      },
+      {
+        "name": "intraday_profiles",
+        "line": 36
+      },
+      {
+        "name": "supplemental",
+        "line": 112
+      },
+      {
+        "name": "streaks",
+        "line": 140
+      },
+      {
+        "name": "daily_features",
+        "line": 148
+      },
+      {
+        "name": "observed_targets",
+        "line": 168
+      },
+      {
+        "name": "observed_metrics",
+        "line": 186
+      },
+      {
+        "name": "add_thresholds",
+        "line": 211
+      },
+      {
+        "name": "option_checks",
+        "line": 269
+      },
+      {
+        "name": "prepare",
+        "line": 280
+      }
+    ]
+  },
+  {
+    "version": 14,
+    "path": "research\\nifty_forecast_v14\\path_score.py",
+    "sha256": "6ce24a4160d44f468ce663adaada1c05e4b9fa3c113b7ddc5c3bae8ba8518449",
+    "characters": 12917,
+    "definitions": [
+      {
+        "name": "log_brier",
+        "line": 15
+      },
+      {
+        "name": "summaries",
+        "line": 20
+      },
+      {
+        "name": "path_quantities",
+        "line": 51
+      },
+      {
+        "name": "events",
+        "line": 62
+      },
+      {
+        "name": "indices",
+        "line": 83
+      },
+      {
+        "name": "order",
+        "line": 88
+      },
+      {
+        "name": "score_barriers",
+        "line": 97
+      },
+      {
+        "name": "multivariate",
+        "line": 148
+      },
+      {
+        "name": "time_labels",
+        "line": 162
+      },
+      {
+        "name": "path_score",
+        "line": 175
+      }
+    ]
+  },
+  {
+    "version": 14,
+    "path": "research\\nifty_forecast_v14\\common.py",
+    "sha256": "3686dba1679398c1ec9190767a0cdf5e3b2cd0746d3814254f88d45e7621662a",
+    "characters": 4071,
+    "definitions": [
+      {
+        "name": "save",
+        "line": 41
+      },
+      {
+        "name": "write",
+        "line": 46
+      },
+      {
+        "name": "read",
+        "line": 51
+      },
+      {
+        "name": "matrix",
+        "line": 54
+      },
+      {
+        "name": "mature",
+        "line": 57
+      },
+      {
+        "name": "register",
+        "line": 61
+      }
+    ]
+  },
+  {
+    "version": 15,
+    "path": "research\\nifty_forecast_v15\\sequential.py",
+    "sha256": "e25874d6056ebebbd6eae4fb7caadbbde67faff60f347916500e1756fc909f6b",
+    "characters": 14061,
+    "definitions": [
+      {
+        "name": "RandomPanel",
+        "line": 14
+      },
+      {
+        "name": "from_local",
+        "line": 40
+      },
+      {
+        "name": "continuous",
+        "line": 45
+      },
+      {
+        "name": "garch_paths",
+        "line": 54
+      },
+      {
+        "name": "relative_suffix",
+        "line": 73
+      },
+      {
+        "name": "resample",
+        "line": 79
+      },
+      {
+        "name": "sampled",
+        "line": 83
+      },
+      {
+        "name": "particle",
+        "line": 87
+      },
+      {
+        "name": "innovation_state",
+        "line": 111
+      },
+      {
+        "name": "Simulator",
+        "line": 150
+      },
+      {
+        "name": "run",
+        "line": 275
+      },
+      {
+        "name": "create",
+        "line": 21
+      },
+      {
+        "name": "__init__",
+        "line": 151
+      },
+      {
+        "name": "panel",
+        "line": 170
+      },
+      {
+        "name": "prior",
+        "line": 177
+      },
+      {
+        "name": "update",
+        "line": 183
+      }
+    ]
+  },
+  {
+    "version": 15,
+    "path": "research\\nifty_forecast_v15\\fitting.py",
+    "sha256": "f9cd18aeeb0fe4ba52ff0557e08099809383b2e7fcf7dce5cc30fc15c690f600",
+    "characters": 6773,
+    "definitions": [
+      {
+        "name": "clone_columns",
+        "line": 12
+      },
+      {
+        "name": "Fitted",
+        "line": 27
+      },
+      {
+        "name": "fit",
+        "line": 45
+      },
+      {
+        "name": "RevisionDesign",
+        "line": 64
+      },
+      {
+        "name": "values",
+        "line": 34
+      },
+      {
+        "name": "receipt",
+        "line": 40
+      },
+      {
+        "name": "__init__",
+        "line": 65
+      },
+      {
+        "name": "columns",
+        "line": 84
+      },
+      {
+        "name": "fit_part",
+        "line": 109
+      },
+      {
+        "name": "models",
+        "line": 159
+      }
+    ]
+  },
+  {
+    "version": 15,
+    "path": "research\\nifty_forecast_v15\\scores.py",
+    "sha256": "cef9e0663c7bb8ed2014d68fc5c1e086544abaffadfbd4533c8616a9a2b70298",
+    "characters": 17590,
+    "definitions": [
+      {
+        "name": "losses",
+        "line": 14
+      },
+      {
+        "name": "p_loss",
+        "line": 24
+      },
+      {
+        "name": "positions_of_hit",
+        "line": 31
+      },
+      {
+        "name": "profile",
+        "line": 36
+      },
+      {
+        "name": "opening_code",
+        "line": 65
+      },
+      {
+        "name": "Stream",
+        "line": 73
+      },
+      {
+        "name": "metadata",
+        "line": 103
+      },
+      {
+        "name": "risk_model_rows",
+        "line": 107
+      },
+      {
+        "name": "score_passage",
+        "line": 154
+      },
+      {
+        "name": "compute",
+        "line": 226
+      },
+      {
+        "name": "__init__",
+        "line": 74
+      },
+      {
+        "name": "write",
+        "line": 80
+      },
+      {
+        "name": "__enter__",
+        "line": 84
+      },
+      {
+        "name": "__exit__",
+        "line": 87
+      }
+    ]
+  },
+  {
+    "version": 15,
+    "path": "research\\nifty_forecast_v15\\mechanisms.py",
+    "sha256": "2779167392eb5852efccedc732ee694a1d48ce58ffd60aadcecf1d51e2386cb8",
+    "characters": 10048,
+    "definitions": [
+      {
+        "name": "decomposition",
+        "line": 16
+      },
+      {
+        "name": "refit_null",
+        "line": 95
+      },
+      {
+        "name": "auxiliary",
+        "line": 144
+      }
+    ]
+  },
+  {
+    "version": 15,
+    "path": "research\\nifty_forecast_v15\\comparisons.py",
+    "sha256": "d5989fb7dad9179bb47e46ec1c0a8258a3725f6b6509a7fbd697c63c2daae43f",
+    "characters": 4800,
+    "definitions": [
+      {
+        "name": "sessions",
+        "line": 6
+      },
+      {
+        "name": "cross_vintages",
+        "line": 39
+      }
+    ]
+  },
+  {
+    "version": 16,
+    "path": "research\\nifty_forecast_v16\\paths.py",
+    "sha256": "e881ced94337abc693731734a8398d099b546b03adf14f95f07db5e67bd50b3f",
+    "characters": 16908,
+    "definitions": [
+      {
+        "name": "logs_to_path",
+        "line": 16
+      },
+      {
+        "name": "reshape_local",
+        "line": 21
+      },
+      {
+        "name": "shift",
+        "line": 30
+      },
+      {
+        "name": "select_analogue",
+        "line": 37
+      },
+      {
+        "name": "distance_crps",
+        "line": 51
+      },
+      {
+        "name": "Paths",
+        "line": 56
+      },
+      {
+        "name": "output_scores",
+        "line": 214
+      },
+      {
+        "name": "run",
+        "line": 261
+      },
+      {
+        "name": "__init__",
+        "line": 57
+      },
+      {
+        "name": "fit_tasks",
+        "line": 75
+      },
+      {
+        "name": "make",
+        "line": 101
+      }
+    ]
+  },
+  {
+    "version": 16,
+    "path": "research\\nifty_forecast_v16\\model.py",
+    "sha256": "b2e10c40c58e4e6c9093f53b9ad0cfe1017d62525b863cca1b0f813f0c77b5c0",
+    "characters": 3624,
+    "definitions": [
+      {
+        "name": "history",
+        "line": 11
+      },
+      {
+        "name": "logistic_offset",
+        "line": 18
+      },
+      {
+        "name": "predict_probability",
+        "line": 34
+      },
+      {
+        "name": "quantify",
+        "line": 41
+      },
+      {
+        "name": "law",
+        "line": 61
+      }
+    ]
+  },
+  {
+    "version": 16,
+    "path": "research\\nifty_forecast_v16\\session_models.py",
+    "sha256": "915df60b07201644b24163b11b923940de97bec26165d86bf5d3519ef3c74006",
+    "characters": 14966,
+    "definitions": [
+      {
+        "name": "Spec",
+        "line": 28
+      },
+      {
+        "name": "prepare",
+        "line": 38
+      },
+      {
+        "name": "network_predictions",
+        "line": 60
+      },
+      {
+        "name": "opening_specs",
+        "line": 80
+      },
+      {
+        "name": "decay_specs",
+        "line": 113
+      },
+      {
+        "name": "Engine",
+        "line": 135
+      },
+      {
+        "name": "load",
+        "line": 222
+      },
+      {
+        "name": "run",
+        "line": 228
+      },
+      {
+        "name": "__init__",
+        "line": 136
+      },
+      {
+        "name": "run",
+        "line": 145
+      },
+      {
+        "name": "save",
+        "line": 209
+      }
+    ]
+  },
+  {
+    "version": 16,
+    "path": "research\\nifty_forecast_v16\\absorption.py",
+    "sha256": "e0f7f336667afda85448b2fa58db0799505597c83dd1f2ba0cedd06dc2e38eda",
+    "characters": 7684,
+    "definitions": [
+      {
+        "name": "clipped_log",
+        "line": 11
+      },
+      {
+        "name": "combine_survival",
+        "line": 15
+      },
+      {
+        "name": "run",
+        "line": 25
+      }
+    ]
+  },
+  {
+    "version": 17,
+    "path": "research\\nifty_forecast_v17\\weekly.py",
+    "sha256": "186474cd69b094db691c4fa9fb76fd586f85773847adcdf6b92130ddf92ffa46",
+    "characters": 11256,
+    "definitions": [
+      {
+        "name": "load_legacy",
+        "line": 14
+      },
+      {
+        "name": "evaluate",
+        "line": 24
+      },
+      {
+        "name": "family",
+        "line": 33
+      },
+      {
+        "name": "chronology",
+        "line": 40
+      },
+      {
+        "name": "fit_multitask",
+        "line": 55
+      },
+      {
+        "name": "run",
+        "line": 78
+      }
+    ]
+  },
+  {
+    "version": 17,
+    "path": "research\\nifty_forecast_v17\\residual.py",
+    "sha256": "7aee2c097f717a450d535e229d3960bc51d1df9412c347a034789ecb8c093e52",
+    "characters": 15485,
+    "definitions": [
+      {
+        "name": "Arm",
+        "line": 14
+      },
+      {
+        "name": "prior_idx",
+        "line": 21
+      },
+      {
+        "name": "standardize_raw_features",
+        "line": 26
+      },
+      {
+        "name": "setups",
+        "line": 45
+      },
+      {
+        "name": "Engine",
+        "line": 93
+      },
+      {
+        "name": "run",
+        "line": 264
+      },
+      {
+        "name": "__init__",
+        "line": 94
+      },
+      {
+        "name": "array",
+        "line": 102
+      },
+      {
+        "name": "base_history",
+        "line": 107
+      },
+      {
+        "name": "binary",
+        "line": 124
+      },
+      {
+        "name": "append",
+        "line": 149
+      },
+      {
+        "name": "run",
+        "line": 159
+      },
+      {
+        "name": "save",
+        "line": 252
+      }
+    ]
+  },
+  {
+    "version": 17,
+    "path": "research\\nifty_forecast_v17\\paths.py",
+    "sha256": "7414df8f19f3190631516acd85e56001b6c7594df8963060b2f61c96cffdeb21",
+    "characters": 7219,
+    "definitions": [
+      {
+        "name": "outcome",
+        "line": 8
+      },
+      {
+        "name": "recast",
+        "line": 15
+      },
+      {
+        "name": "compute_one",
+        "line": 36
+      },
+      {
+        "name": "cells",
+        "line": 46
+      },
+      {
+        "name": "pack",
+        "line": 56
+      },
+      {
+        "name": "run",
+        "line": 61
+      }
+    ]
+  },
+  {
+    "version": 17,
+    "path": "research\\nifty_forecast_v17\\network.py",
+    "sha256": "842ae0b1adfad02a8292887d99daf6e295e2eb35920f2737c8a523762a90188a",
+    "characters": 9289,
+    "definitions": [
+      {
+        "name": "interval",
+        "line": 26
+      },
+      {
+        "name": "combined",
+        "line": 35
+      },
+      {
+        "name": "segments",
+        "line": 43
+      },
+      {
+        "name": "run",
+        "line": 90
+      }
+    ]
+  },
+  {
+    "version": 20,
+    "path": "research\\nifty_forecast_v20\\joint.py",
+    "sha256": "e7459908fe27bcf741032d88ed0138659783419d50bb4fb109e1f374fdeac7cd",
+    "characters": 15900,
+    "definitions": [
+      {
+        "name": "archived",
+        "line": 18
+      },
+      {
+        "name": "scale_design",
+        "line": 29
+      },
+      {
+        "name": "reduced_prediction",
+        "line": 40
+      },
+      {
+        "name": "centered",
+        "line": 47
+      },
+      {
+        "name": "historical_state",
+        "line": 53
+      },
+      {
+        "name": "joint_inputs",
+        "line": 59
+      },
+      {
+        "name": "paths_index",
+        "line": 67
+      },
+      {
+        "name": "outcome_series",
+        "line": 70
+      },
+      {
+        "name": "piece_cases",
+        "line": 73
+      },
+      {
+        "name": "architectures",
+        "line": 139
+      },
+      {
+        "name": "complementarity",
+        "line": 216
+      }
+    ]
+  },
+  {
+    "version": 20,
+    "path": "research\\nifty_forecast_v20\\modeling.py",
+    "sha256": "bb22d3b92d27de86817d6d0660db2cf5b7e8171c8fabd26e19711cb3ff22222f",
+    "characters": 5467,
+    "definitions": [
+      {
+        "name": "matrix",
+        "line": 9
+      },
+      {
+        "name": "timed",
+        "line": 12
+      },
+      {
+        "name": "fit_slope",
+        "line": 16
+      },
+      {
+        "name": "center_projection",
+        "line": 21
+      },
+      {
+        "name": "curves",
+        "line": 25
+      },
+      {
+        "name": "center_book",
+        "line": 51
+      },
+      {
+        "name": "variant_matrix",
+        "line": 69
+      },
+      {
+        "name": "rank",
+        "line": 79
+      },
+      {
+        "name": "block_counts",
+        "line": 85
+      },
+      {
+        "name": "block_intervals",
+        "line": 93
+      },
+      {
+        "name": "direction_weights",
+        "line": 110
+      },
+      {
+        "name": "blend_laws",
+        "line": 119
+      },
+      {
+        "name": "sample_law",
+        "line": 125
+      },
+      {
+        "name": "logit_shift",
+        "line": 130
+      },
+      {
+        "name": "weighted_store",
+        "line": 133
+      }
+    ]
+  },
+  {
+    "version": 20,
+    "path": "research\\nifty_forecast_v20\\panel.py",
+    "sha256": "4204dbcd881be2094201c8f0c58f85c89cddae4dff253348f054ec44ba1d09a4",
+    "characters": 14126,
+    "definitions": [
+      {
+        "name": "dedup",
+        "line": 60
+      },
+      {
+        "name": "cash",
+        "line": 63
+      },
+      {
+        "name": "observed",
+        "line": 68
+      },
+      {
+        "name": "analogues",
+        "line": 97
+      },
+      {
+        "name": "activity",
+        "line": 126
+      },
+      {
+        "name": "release_series",
+        "line": 151
+      },
+      {
+        "name": "flows",
+        "line": 159
+      },
+      {
+        "name": "make",
+        "line": 178
+      }
+    ]
+  }
+]

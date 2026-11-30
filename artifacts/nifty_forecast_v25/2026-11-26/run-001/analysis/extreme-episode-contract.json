@@ -1,0 +1,6 @@
+{
+  "recorded_at_utc": "2026-11-26T06:33:45.111832+00:00",
+  "classification": "Retrospective sensitivity, no candidate selection or independent evidence.",
+  "selection": "Episodes selected only from official realized returns inside the original evaluation target span, independently of model gains. Remove every forecast whose outcome window intersects the entire selected episode; do not leave partially exposed overlapping labels.",
+  "separate": "Model-favorable block deletions and leave-month-out diagnostics remain separately preserved in original-stability.csv.gz."
+}

@@ -1,0 +1,5 @@
+{
+  "recorded_before_rerun": "2026-11-26T05:47:19.857593+00:00",
+  "reason": "Initial serialization accidentally reused a V24 writer. It failed before writing because V24/daily did not exist; replaced with a V25-scoped writer and added a checkpoint before serialization. Also corrected location-only GAS daily forecast scale to the fixed scale used in its fitted likelihood, matching recursive generation. Initial daily case table retained; no primary multi-session trial had run.",
+  "predecessor_modified": false
+}

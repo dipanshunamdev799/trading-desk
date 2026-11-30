@@ -1,0 +1,107 @@
+{
+  "completed_at_utc": "2026-11-26T06:22:58.791514+00:00",
+  "state": "VERIFIED",
+  "original_configurations_generated": 10,
+  "original_configurations_total": 10,
+  "current_staged_laws": 15,
+  "source_bodies": 79,
+  "historical_core_and_correction_instances": 4169,
+  "historical_foreign_retrievals": 217,
+  "total_historical_law_instances": 4386,
+  "engineering_checks": 20,
+  "transport_checks": 9,
+  "weekly_current_complete_law_checks": 31,
+  "new_issues": 0,
+  "orders": 0,
+  "preserved_original_issues": 17,
+  "late_state": "MISSED CUTOFF",
+  "experimental_v25_candidate_approved": false,
+  "remaining_original_V23_direction": "Exact17fieldorigin-knownvector,errorhistoryandDAXTOTALforeign_dispersionunreplayed;rawGIFTexactlyavailable",
+  "code": [
+    {
+      "file": "research\\nifty_forecast_v25\\native_core.py",
+      "sha256": "a4ea47e84ec3045be9d9af4050f3751464492899b3f1dd322f959b6af63da23f"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_foreign.py",
+      "sha256": "e3f8ad27801835c0a010c0619ae6d9621c9ef82310d1ba1305248f1baa6b475f"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_macro.py",
+      "sha256": "4ca494bef73f5fe2a3d32f9ae678b1a884245b769e629a35a07858395dd04a3b"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_position.py",
+      "sha256": "751a508fbc1b92fcc592a2b8648808ec8f3bbd52cb7522ec5ac18cf89c0dc8aa"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_v25.py",
+      "sha256": "9b24c450115235792fdc4956867ffe9661dfbf09e71e62abfda96eb5919fe84a"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_weekly.py",
+      "sha256": "5188d9a0dc5784a3ef3b92ea8abdc77c3a0bad67a76ffbfd816198df869e9d20"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_weekly_current.py",
+      "sha256": "81b7af891b353f2094ec36e57f72d222c684c5ae94e6202504c2d9ae71855cbb"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_weekly_domestic.py",
+      "sha256": "161ed5d4109246dfc0076fc27fb79f1b8fe2a94f9eb11bf6307cf50c48c700ab"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_weekly_foreign.py",
+      "sha256": "b772071b809101a0a9b667f47162a7b4f339cba88acd8fe7f6595f668ea776fc"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_weekly_proxy.py",
+      "sha256": "3cf9084f8ca3e04aee8b8d7c160ebcf1c14b37b601445f894c9c474c80768f51"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_weekly_sources.py",
+      "sha256": "300a9c096236272ec86a6e5a9481c612484410d07ddafedce6e9623ebfcb01ec"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\native_weekly_verify.py",
+      "sha256": "4be0e8af382b495a2d1807ceaf0c8568ad4fc795a51ce60c75a925f11938cd0c"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\pipeline.py",
+      "sha256": "138711db9a96bbf2cfbf38e8bc181e05da925743e3689347c30bba039a10e60a"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\pipeline_reports.py",
+      "sha256": "e64d797f59a70f85fd1458f92735148e6886ae1ebe1f6b070568633f25102aea"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\pipeline_transport_verify.py",
+      "sha256": "536901875447e9510414cf9fa0832eb8f1d1d4eb98102a9d6db4a30a7d58b8e9"
+    },
+    {
+      "file": "research\\nifty_forecast_v25\\pipeline_verify.py",
+      "sha256": "abb9fb117fdc992e26c3b7d0f627ce5facf54cdf2b9d80eee1eeee779d75a548"
+    }
+  ],
+  "reports": [
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\V25_NATIVE_PIPELINE_REPAIR.md",
+      "sha256": "52563f1cf03bfdc6122b17689d1f263da84b5a2efeebca6303605a6cad413dc6"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\V25_DATE_GENERALIZATION.md",
+      "sha256": "73d579dc6f85bd4a2fc8cf5dd0173d6dcf887346289e5ec2fdfdfba67ea5274a"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\V25_NATIVE_PIPELINE_VERIFICATION.md",
+      "sha256": "4a412fee0bd7b3bb545cd0b06cf9405ae618cb11e388936a50409311d50773d2"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\V25_FORWARD_RESEARCH_LEDGER.md",
+      "sha256": "7f56520c48b70e8dddaa6db22be57c5f4b386fcbcee38330e4a84d08495a0949"
+    }
+  ],
+  "transport_receipt": "pipeline/verification/transport-checks.json",
+  "date_receipt": "pipeline/verification/date-generalization.csv",
+  "blocker_receipt": "pipeline/weekly/v23-worst-environment-current-blocker.json"
+}

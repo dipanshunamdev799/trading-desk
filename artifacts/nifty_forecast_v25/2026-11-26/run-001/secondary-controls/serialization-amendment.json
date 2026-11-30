@@ -1,0 +1,6 @@
+{
+  "recorded_at_utc": "2026-11-26T06:33:28.675567+00:00",
+  "failure": "Strict JSON serialization rejected legitimate missing current feature fields, after the valid endpoint cases/law arrays were written. No probability/model error.",
+  "repair": "Represent missing feature entries as JSON null. Rerun the identical deterministic control; preserve initial cases/laws/registration and compare numerical arrays.",
+  "partial_archive": "secondary-controls\\partial-json-serialization-failure"
+}

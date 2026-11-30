@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-11-26T05:54:56.499169+00:00",
+  "representative_origins": [
+    "2025-12-02",
+    "2026-02-03",
+    "2026-04-09",
+    "2026-06-15",
+    "2026-08-14",
+    "2026-10-16"
+  ],
+  "selection": "Fixed evenly spread original monthly indices0,43,86,130,173,216; chosen before scores.",
+  "simulation_draws": [
+    1024,
+    4096,
+    16384
+  ],
+  "independent_seeds": 2,
+  "models": [
+    "zero_gjr_student",
+    "ridge_gjr_student",
+    "gas_location_scale",
+    "state_fitted_var_gjr"
+  ],
+  "parameters": "Sixteen coefficient andGJR parameter refits from already registered five-session blocks; parameter vector held fixed for each complete21-session path. Conditional current volatility state filtered using actual PAST returns only. All parameter laws share same1024 innovations, reducing MonteCarlo confounding of parameter spread.",
+  "warning": "Representative six-origin numerical sensitivity is not an additional market validation sample or an estimator of population significance. Two seeds do not justify a precise numerical confidence interval. Full-market uncertainty still uses original265/217 origins and dependent blocks."
+}

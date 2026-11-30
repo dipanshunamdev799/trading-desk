@@ -1,0 +1,17 @@
+{
+  "archived_at_utc": "2026-11-26T06:07:53.921365+00:00",
+  "original_directory": "falsification",
+  "archived_directory": "falsification-first-pass",
+  "original_receipt_sha256": "10541b88285f6b58b9deff97e78affa7e7e1a1c402750bf8e6dee8b9f64fa17b",
+  "reason": "Material recursive covariance-feature/mean-scale semantic mismatch: training uses rolling21 sample sigma, simulated state features and means previously used conditional GJR sigma. Preserve all first-pass laws and code; corrected rerun keeps model family, origins, seeds, null tapes and fitting settings.",
+  "path_remap": "Original receipt paths containing /falsification/ or backslash equivalent now refer to falsification-first-pass. Archived receipt is unedited.",
+  "source_hashes_verified": {
+    "models.py": "d85ba69c58ed93d201e5077c51c4c811b17e21309c6426b436ff823a799565bc",
+    "generate.py": "0c8fec6adb73d4ec730267318926678fc4890ae534571bacffc144fa3bb6fd6e",
+    "laws.py": "e637f44a9b1ded769094b5f307b059d6316d5a30d36ac98bb024118a7b29e36b",
+    "database.py": "282a653aaf6e6c215e7f7047314c215670fae09a3c58543e8ea2483db5ba4357",
+    "common.py": "93d7386a1a6a2e7822218ea52cd6b1f8dd344b393dc9170e7dd3a120b20c5dfb",
+    "falsification.py": "ff1d0f96b204e38486f3a522bb17a4b02008ff1fab0aa86b7b869c793450bd65"
+  },
+  "old_full_path_reconstruction": "Load archived code/generate.py as research.nifty_forecast_v25.archived_generate through importlib; relative .common/.models/.laws modules retain the recorded unchanged hashes; use archived fits/tapes and source preparation. Old-law full path hashes remain archived."
+}

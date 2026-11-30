@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-11-26T06:20:59.875141+00:00",
+  "state": "VERIFIED",
+  "passed": 9,
+  "failed": 0,
+  "snapshot": {
+    "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\staged\\2026-11-26\\062052794057\\snapshot.json",
+    "sha256": "1857bdfc42285816e5cc208e2630165219ec27ef6bd6c6b217018f7118cefcf2"
+  },
+  "tests": [
+    {
+      "test": "Actual complete current laws,source bodies,code,fits,calendar andtarget identities bind to one frozen preparation",
+      "passed": true,
+      "laws": 15,
+      "sources": 79
+    },
+    {
+      "test": "Stale reference is rejected",
+      "passed": true,
+      "returned_state": "BLOCKED BY CALENDAR"
+    },
+    {
+      "test": "Wrong target calendar rejected",
+      "passed": true,
+      "returned_state": "BLOCKED BY CALENDAR"
+    },
+    {
+      "test": "Source arrival edits cannot replace real receipt clocks",
+      "passed": true,
+      "returned_state": "BLOCKED BY DATA"
+    },
+    {
+      "test": "Forecast fromanother preparation rejected",
+      "passed": true,
+      "returned_state": "BLOCKED BY DATA"
+    },
+    {
+      "test": "Changed modelcode rejected",
+      "passed": true,
+      "returned_state": "BLOCKED BY REPLAY"
+    },
+    {
+      "test": "Unmatured fittedlabel rejected",
+      "passed": true,
+      "returned_state": "BLOCKED BY REPLAY"
+    },
+    {
+      "test": "Absent historical replay rejected",
+      "passed": true,
+      "returned_state": "BLOCKED BY REPLAY"
+    },
+    {
+      "test": "Real current late snapshot cannot issue",
+      "passed": true,
+      "returned_state": "MISSED CUTOFF"
+    }
+  ],
+  "new_issues": 0
+}

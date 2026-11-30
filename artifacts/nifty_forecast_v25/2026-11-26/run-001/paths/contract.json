@@ -1,0 +1,17 @@
+{
+  "created_at_utc": "2026-11-26T06:14:59.735415+00:00",
+  "primary_draws": 1024,
+  "full_saved_generators": [
+    "zero_gjr_student",
+    "ridge_gjr_student",
+    "gas_location_scale",
+    "state_fitted_var_gjr"
+  ],
+  "models": 25,
+  "origins": 265,
+  "endpoint_laws": 15906,
+  "exact_reconstruction": "Every remaining joint law has deterministic float32 OHLC support reconstructed by simulate() from retained preparation.joblib,seed,origin,n and immutable daily source database. Per-law path_sha256 verifies full support, not only endpoint moments.",
+  "paths": "Cumulative log OHLC, each close uses exp(sum simulated daily log returns)-1. Same generated21-session support supplies weekly prefix and monthly endpoint. Historical daily candle gap/excursion residuals are training-only and intrabar ordering is unclaimed.",
+  "parameter_uncertainty": "16 block-refit coefficient states,5-session blocks,held fixed per entire simulated path; no independently redrawn coefficient each session.",
+  "exogenous": "Four external-state VAR residuals paired with return residuals. Other future GIFT/global/corporate releases are held/excluded, never replaced with actual future observations."
+}

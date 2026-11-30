@@ -1,0 +1,46 @@
+{
+  "verified_at_utc": "2026-11-26T05:22:54.685000+00:00",
+  "contract_tests": 14,
+  "failures": 0,
+  "law_checks": [
+    {
+      "case_file": "probability-cases.csv.gz",
+      "laws": 28438,
+      "atoms": 10629866,
+      "maximum_crps_error": 9.974659986866641e-17,
+      "independent_pairwise_crps_checks": 29
+    },
+    {
+      "case_file": "benchmark-cases.csv.gz",
+      "laws": 5832,
+      "atoms": 2765512,
+      "maximum_crps_error": 9.974659986866641e-17,
+      "independent_pairwise_crps_checks": 6
+    },
+    {
+      "case_file": "multihorizon-calibration-cases.csv.gz",
+      "laws": 5208,
+      "atoms": 5332992,
+      "maximum_crps_error": 1.1275702593849246e-16,
+      "independent_pairwise_crps_checks": 6
+    },
+    {
+      "case_file": "falsification-all-cases.csv.gz",
+      "laws": 2170,
+      "atoms": 728686,
+      "maximum_crps_error": 9.8879238130678e-17,
+      "independent_pairwise_crps_checks": 3
+    }
+  ],
+  "chronological_fit_receipts": 482,
+  "protected_predecessor_files": 480,
+  "genuine_preserved_issues": 17,
+  "new_issues": 0,
+  "opening_settlements": 1,
+  "native_v14_historical_replays": 482,
+  "current_verified_v14_cores": 2,
+  "downstream_native_status": "Not certified; current corporate/positioning/constituent corrections remain blocked.",
+  "orders": 0,
+  "final": true,
+  "reports": 23
+}

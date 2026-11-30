@@ -1,0 +1,132 @@
+{
+  "registered_at_utc": "2026-11-26T04:22:06.533173+00:00",
+  "seed": 241126,
+  "historical_bounds": [
+    "2025-01-01",
+    "2026-11-17"
+  ],
+  "maximum_target": "2026-12-31",
+  "source_commit": "d038f744028d656d0c179ffb717ed9eda76e1d6a",
+  "hypotheses": [
+    {
+      "id": "H01",
+      "mechanism": "Causal probability bias",
+      "experiment": "Base rates, beta shrinkage and intercept/slope calibration",
+      "primary_metric": "Original Brier; CRPS separate",
+      "negative_controls": "Neutral, unchanged parent, fixed shrinkage; full-sample correction diagnostic only",
+      "budget": "10 fixed controls; no hyperparameter optimization",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    },
+    {
+      "id": "H02",
+      "mechanism": "Date-specific resolution",
+      "experiment": "Low-dimensional conditional probability updates",
+      "primary_metric": "Brier and discrimination",
+      "negative_controls": "Intercept-only, delayed shape corrections, persistent random and blocked corrections",
+      "budget": "One family with at most 6 conditional inputs and three fixed controls",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    },
+    {
+      "id": "H03",
+      "mechanism": "Conditional empirical shapes",
+      "experiment": "Mature return/residual shapes under explicit moment or quantile mapping",
+      "primary_metric": "CRPS; sign Brier separate",
+      "negative_controls": "Symmetric, Gaussian, Student-t, unconditional, random donor and delayed donor",
+      "budget": "At most 12 shape mechanisms, two mapping constraints",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    },
+    {
+      "id": "H04",
+      "mechanism": "Sign and magnitude",
+      "experiment": "Separate causal sign mass and eligible magnitude shapes",
+      "primary_metric": "CRPS and magnitude MAE",
+      "negative_controls": "V23 sign mass, original conditional magnitudes, IV/GJR anchors",
+      "budget": "Six complete-law constructions per horizon",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    },
+    {
+      "id": "H05",
+      "mechanism": "Minimum distortion",
+      "experiment": "Sign KL projection and constrained exponential tilting",
+      "primary_metric": "Brier/CRPS with constraint error",
+      "negative_controls": "Original law, location shift, fixed mixtures; explicit infeasibility",
+      "budget": "Three reweighting mechanisms; no fabricated support",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    },
+    {
+      "id": "H06",
+      "mechanism": "Threshold calibration",
+      "experiment": "Monotone event probabilities on fixed and origin-scaled thresholds",
+      "primary_metric": "Mean threshold Brier and CRPS",
+      "negative_controls": "Parent and empirical bin-mass shrinkage; two tail/interpolation assumptions",
+      "budget": "Seven fixed thresholds per horizon; one regularized map",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    },
+    {
+      "id": "H07",
+      "mechanism": "Probability uncertainty",
+      "experiment": "Parameter averaging and conservative shrinkage",
+      "primary_metric": "Brier and log loss",
+      "negative_controls": "Fixed shrinkage and intercept-only calibration",
+      "budget": "32 block-refitted calibrators at each eligible refit; one uncertainty rule",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    },
+    {
+      "id": "H08",
+      "mechanism": "Horizon calibration",
+      "experiment": "Independent versus shared horizon calibration",
+      "primary_metric": "Brier on six marginal horizons",
+      "negative_controls": "Separate horizon fits, neutral and fixed-shape path marginals",
+      "budget": "1/3/5/10/15/21 sessions; original 5/21 primary; no independence claim",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    },
+    {
+      "id": "H09",
+      "mechanism": "Complete path calibration",
+      "experiment": "Reweight full OHLC paths by an eligible endpoint sign correction",
+      "primary_metric": "Endpoint and range CRPS; RV/drawdown/touch separate",
+      "negative_controls": "Original path weights, half correction and simple endpoint controls",
+      "budget": "Three fixed path generators; 1024 common-random draws; preserve full recipes and sampled paths",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    },
+    {
+      "id": "H10",
+      "mechanism": "Shape-discovery falsification",
+      "experiment": "Past-only shape selection and sign reweighting under blocked state nulls",
+      "primary_metric": "Selected Brier gain against parent and causal calibrator",
+      "negative_controls": "Earlier/later, favorable-block deletion, training-episode deletion, phases and equal complexity random corrections",
+      "budget": "39 representative refit/reselection replicates; bounded family, not cumulative V1-V24 adjustment",
+      "cutoff": "Native 09:10, inputs by 08:55; path lane 08:55. Every training outcome must end before the applicable issue.",
+      "parent": "Protected V21 positioning monthly; V23/V22 protected native weekly, separate same-clock risk parents."
+    }
+  ],
+  "numeric_policy": {
+    "probability_clip": 1e-05,
+    "calibration_training": "At most 126 earlier matured forecast cases, minimum 30; fallback unchanged parent.",
+    "logistic_penalty": "Mean-loss L2 penalties: intercept 0.10, slope deviation from one 0.50, standardized conditional effects 1.0; no retrospective selection.",
+    "base_rate": "Only matured 2025+ market outcomes, Beta(10,10) prior, rolling window 126, dependence controls nonoverlap phases.",
+    "zero_mass": "Preserve original zero mass in sign projection; p is unconditional positive mass. Explicit infeasibility if requested sign mass cannot be supported. Document any fallback mixture separately."
+  },
+  "uncertainty": {
+    "blocks": [
+      21,
+      42
+    ],
+    "replicates": 999,
+    "family": "Maximum absolute centered error over the frozen new family separately by metric/horizon/reference; research-exposed outcomes remain exposed."
+  },
+  "operations": {
+    "today_0910": "Missed before V24 began; no backdated issue.",
+    "pipeline": "Historical replay then separately labelled current-data dry-run; issue only after exact model and causal source checks.",
+    "trade_execution": false
+  }
+}
