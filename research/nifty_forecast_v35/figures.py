@@ -1,0 +1,29 @@
+"""Exportable research figures from saved evidence; no extra fits."""
+from .common import *
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+
+def run():
+    plt.rcParams.update({'font.size':11,'axes.spines.top':False,'axes.spines.right':False,'figure.facecolor':'white','savefig.facecolor':'white','axes.titleweight':'bold'})
+    def finish(fig,name):
+      fig.tight_layout(rect=(0,0,1,.90) if name=='calibration-by-target' else None);fig.savefig(target('figures/'+name+'.png'),dpi=170,bbox_inches='tight');fig.savefig(target('figures/'+name+'.svg'),bbox_inches='tight');plt.close(fig)
+    a=read(OUT/'evidence/event-leaderboard.csv');a=a[a.event.eq('expansion')&a.threshold.eq(.5)].set_index('model');models=['V34_history','V34_logit_base','V34_logit_rich','HAR_empirical','HAR_disp1.2','conditional','derivatives'];labels=['V34 frequency','V34 base','V34 rich','HAR path probability','HAR static spread 1.2','V35 primary conditional','F&O secondary'];fig,ax=plt.subplots(figsize=(10,5.5));bars=ax.barh(labels,a.loc[models,'brier'],color=['#a7b2bd']*3+['#377eb8']*2+['#e69f00','#6a9f8b']);ax.invert_yaxis();ax.set_xlim(0,.19);ax.set_xlabel('Brier loss (lower is better)');ax.set_title('Expansion: stronger volatility controls change the comparison')
+    for bar,v in zip(bars,a.loc[models,'brier']):ax.text(v+.001,bar.get_y()+bar.get_height()/2,f'{v:.5f}',va='center',fontsize=10)
+    fig.text(.01,-.025,'3,456 overlapping forecasts / 216 dates. Secondary rows carry no primary qualification.',fontsize=10);finish(fig,'expansion-benchmarks')
+    p=read(OUT/'evidence/primary-final.csv').sort_values('hypothesis');x=p.gain/p.practical_threshold;lo=p.low42/p.practical_threshold;hi=p.high42/p.practical_threshold;fig,ax=plt.subplots(figsize=(10,5.2));yy=np.arange(6);ax.errorbar(x,yy,xerr=[x-lo,hi-x],fmt='o',color='#377eb8',capsize=4);ax.axvline(0,color='#666666',lw=1);ax.axvline(1,color='#b35a00',ls='--',label='Required practical gain');ax.set_yticks(yy,['H1 Expansion','H2 Contraction','H3 Range path shape','H4 Risk timing','H5 F&O magnitude','H6 Conditional direction']);ax.invert_yaxis();ax.set_xlabel('Gain / registered practical threshold; 42-session block 95% interval');ax.set_title('None of six primary hypotheses qualifies');ax.legend(loc='lower left');finish(fig,'primary-evidence')
+    c=read(OUT/'evidence/calibration-summary.csv');risk=read(OUT/'evidence/HAR-extension-summary.csv').set_index('model');fig,axes=plt.subplots(1,2,figsize=(12,5.5));names=['Direct HAR law','HAR path QV','Mean-fixed spread 0.8'];values=[risk.loc['HAR',['cover80','cover90']].to_numpy(float),c[c.target.eq('variance')&c.factor.eq(1)&~c.mean_preserved][['cover80','cover90']].iloc[0].to_numpy(),c[c.target.eq('variance')&c.factor.eq(.8)&c.mean_preserved][['cover80','cover90']].iloc[0].to_numpy()]
+    for k,level in enumerate([80,90]):axes[0].bar(np.arange(3)+(k-.5)*.35,np.array(values)[:,k]*100,width=.35,label=f'{level}% interval')
+    axes[0].axhline(80,color='#377eb8',ls=':');axes[0].axhline(90,color='#ff7f00',ls=':');axes[0].set_xticks(np.arange(3),names,rotation=15);axes[0].set_ylim(0,100);axes[0].set_ylabel('Observed coverage (%)');axes[0].set_title('Variance: distinct direct and path laws');fig.legend(loc='upper center',bbox_to_anchor=(.5,.99),ncol=2,fontsize=10)
+    rc=c[c.target.eq('range')&c.mean_preserved].sort_values('factor');xx=np.arange(3)
+    for k,level in enumerate([80,90]):axes[1].bar(xx+(k-.5)*.35,rc['cover'+str(level)]*100,width=.35,label=f'{level}% interval')
+    axes[1].axhline(80,color='#377eb8',ls=':');axes[1].axhline(90,color='#ff7f00',ls=':');axes[1].set_xticks(xx,['Spread 0.8','Original 1.0','Spread 1.2']);axes[1].set_ylim(0,100);axes[1].set_title('Range calibration differs from variance');fig.text(.01,-.03,'3,456 forecasts / 216 dates. Marginal spread controls do not define a joint price-path law.',fontsize=10);finish(fig,'calibration-by-target')
+    t=read(OUT/'evidence/timing-allocation-summary.csv').set_index('model');models=['HAR','volstate','conditional','seasonal','flat','recent5'];fig,ax=plt.subplots(figsize=(9,5));bars=ax.barh(models,t.loc[models,'allocation_score'],color=['#377eb8','#8ab6d1','#e69f00','#8ab6d1','#a7b2bd','#a7b2bd']);ax.invert_yaxis();ax.set_xlim(0,.057);ax.set_xlabel('Squared band-share allocation error (lower is better)');ax.set_title('Timing: identical total-risk budget for every allocation')
+    for bar,v in zip(bars,t.loc[models,'allocation_score']):ax.text(v+.0005,bar.get_y()+bar.get_height()/2,f'{v:.5f}',va='center',fontsize=10)
+    fig.text(.01,-.025,'864 remaining-session forecasts / 216 dates. Each scenario keeps its cash endpoint and total QV.',fontsize=10);finish(fig,'timing-fixed-budget')
+    h=read(OUT/'evidence/HAR-extension-summary.csv').set_index('model');models=['HAR','V34_context','realized_range','jump_proxy','context','seasonality','semivariance','overnight','IV'];fig,ax=plt.subplots(figsize=(10,5.5));bars=ax.barh(models,h.loc[models,'qlike'],color=['#377eb8','#8ab6d1','#e69f00']+['#a7b2bd']*6);ax.invert_yaxis();ax.set_xlim(0,.285);ax.set_xlabel('Direct future QV1 QLIKE (lower is better)');ax.set_title('Realized-range HAR: secondary point gain, uncertain paired evidence')
+    for bar,v in zip(bars,h.loc[models,'qlike']):ax.text(v+.002,bar.get_y()+bar.get_height()/2,f'{v:.5f}',va='center',fontsize=10)
+    fig.text(.01,-.035,'3,456 forecasts / 216 dates. Gain vs HAR 0.01278; 21/42-session intervals cross 0; CRPS slightly worse.',fontsize=10);finish(fig,'HAR-extensions')
+    save('figures/receipt.json',dict(figures=5,formats=['PNG170dpi','SVG'],sources=['event-leaderboard','primary-final','calibration-summary','HAR-extension-summary','timing-allocation-summary'],all_secondary_limits_on_charts=True));print('Five research figures exported',flush=True)
+
+if __name__=='__main__':run()

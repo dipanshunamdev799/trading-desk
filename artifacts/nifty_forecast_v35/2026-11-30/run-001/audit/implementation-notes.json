@@ -1,0 +1,12 @@
+{
+  "T5": "Original V34 upward is trough-to-peak runup; preserved. New true excursion measured from initial price.",
+  "calibration": "Variance overcoverage does not establish the same defect in range; directHAR160 law and coherent128path law differ.",
+  "development_fixes": [
+    "Pandas readonly view copied before state-cut assignment.",
+    "History direction source corrected from actual.csv to simple.csv; all primary null ranks recomputed after replacing all-NaN control.",
+    "Full-session training row metadata renamed to avoid collision with fitter count field.",
+    "Behavior diagnostics use exact inherited amplitude and midpoint definitions; assertions protect against relabeling.",
+    "OHLC DD envelopes include the final-close ordering constraint; original targets and predecessor laws unchanged."
+  ],
+  "changes_to_sealed_predecessors": 0
+}

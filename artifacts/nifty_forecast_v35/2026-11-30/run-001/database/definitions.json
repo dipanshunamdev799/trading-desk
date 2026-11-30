@@ -1,0 +1,14 @@
+{
+  "T1": "abs(expm1(fixed_log)); strict issue-minuteclose to endpoint",
+  "T2": "Cash future minute QV1; RV5 offset separate; no closingreconciliation/knownprefix credit",
+  "T3": "expm1(high_log-low_log); inherited V34 log-range separately retained",
+  "T4": "1-exp(-V34closegridlogDD); OHLC envelopes lower/upper distinguish unknown withinbar order",
+  "T5": "expm1(max(high_log,0)); V34upward is trough-to-peak logrunup and retained as another statistic",
+  "T6": "Inherited V34logrange>1.5prior21median,minimum10",
+  "T7": "Inherited V34logrange<.75prior21median,minimum10",
+  "T8": "absreturn>=.25/.50/.75percent; arithrange>=.5/1/1.5percent",
+  "T9": "fixed_log>0; no direction credit from range",
+  "bands": "Nonoverlapping 0-5,5-15,15-30,30-60,60-120,120-end; truncate atH, inactivebands0; sumexactQV1",
+  "firstpassage": "CashOHLC future minute of first \u00b1threshold touch; no withinminute side ordering, simultaneousflags; no hit rightcensored H+1",
+  "features": "Rawknownprefix toissue-1minute only; comp15/60 dividedby shifted21sameclock medianrate; guarded V34features remain frozen"
+}

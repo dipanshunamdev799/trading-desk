@@ -1,0 +1,751 @@
+path,kind,shape
+audit/actual-coefficient-reconstruction.csv,CSV,"(95, 3)"
+audit/all-fit-counts.csv,CSV,"(1852, 6)"
+audit/bridge-coherence.csv.gz,CSV,"(33870, 9)"
+audit/checks.csv,CSV,"(30, 3)"
+audit/chronology.csv,CSV,"(95, 9)"
+audit/control-completion.json,JSON,6
+audit/custody.json,JSON,6
+audit/drawdown-envelope-clarification.json,JSON,4
+audit/event-disjointness.csv,CSV,"(5, 3)"
+audit/full-session-maturity.csv,CSV,"(86, 4)"
+audit/future-prefix-poison.csv,CSV,"(128, 4)"
+audit/HAR-followup-world0.csv,CSV,"(7, 2)"
+audit/implementation-notes.json,JSON,4
+audit/independent-targets.csv,CSV,"(128, 6)"
+audit/inherited-source-contract.json,JSON,6
+audit/intake.json,JSON,5
+audit/null-world0.csv,CSV,"(23, 3)"
+audit/post-freeze-preservation.json,JSON,6
+audit/predecessor-after.csv,CSV,"(45020, 4)"
+audit/predecessor-before.csv,CSV,"(45020, 3)"
+audit/timing-path-coherence.csv.gz,CSV,"(7776, 9)"
+audit/ungated-direction-reconstruction.csv,CSV,"(103, 3)"
+audit/V34-complete-narratives.json,JSON,26
+audit/V34-full-structure.csv,CSV,"(1684, 3)"
+audit/validation.json,JSON,10
+candidate-registration.json,JSON,11
+candidate-specifications.json,JSON,6
+database/additions.csv.gz,CSV,"(32914, 36)"
+database/bands.npz#qv,NPZ,"(32914, 6)"
+database/bands.npz#case_ids,NPZ,"(32914,)"
+database/barrier-features.csv.gz,CSV,"(37819, 629)"
+database/clock-additions.csv.gz,CSV,"(5108, 22)"
+database/definitions.json,JSON,12
+database/first-passage.csv.gz,CSV,"(98742, 8)"
+database/full-session-cases.csv.gz,CSV,"(2304, 29)"
+database/full-session-receipt.json,JSON,9
+database/nonoverlap-band-labels.csv.gz,CSV,"(27292, 12)"
+database/parent-forecasts.csv.gz,CSV,"(32914, 12)"
+database/post-freeze-inventory.csv,CSV,"(90, 4)"
+database/V34-classifier-probabilities.csv.gz,CSV,"(171162, 4)"
+environment.json,JSON,11
+evidence/absolute-return-summary.csv,CSV,"(1, 11)"
+evidence/all-clock-horizon-events.csv,CSV,"(1065, 6)"
+evidence/barrier-paired.csv,CSV,"(3, 18)"
+evidence/barrier-summary.csv,CSV,"(9, 6)"
+evidence/behavior-summary.csv,CSV,"(18, 5)"
+evidence/calibration-summary.csv,CSV,"(12, 14)"
+evidence/complete-model-leaderboard.csv.gz,CSV,"(372, 32)"
+evidence/compression-states.csv,CSV,"(6, 8)"
+evidence/conditional-direction-states.csv,CSV,"(25, 10)"
+evidence/convergence-differences.csv,CSV,"(96, 6)"
+evidence/event-calibration.csv,CSV,"(482, 6)"
+evidence/event-clock-horizons.csv,CSV,"(1312, 8)"
+evidence/event-leaderboard.csv,CSV,"(246, 15)"
+evidence/extreme-absolute-summary.csv,CSV,"(18, 5)"
+evidence/extreme-range-summary.csv,CSV,"(12, 5)"
+evidence/first-passage-cumulative-summary.csv,CSV,"(162, 6)"
+evidence/first-passage-summary.csv,CSV,"(162, 6)"
+evidence/full-session-summary.csv,CSV,"(40, 15)"
+evidence/HAR-date-influence.csv,CSV,"(216, 3)"
+evidence/HAR-extension-paired.csv,CSV,"(10, 17)"
+evidence/HAR-extension-summary.csv,CSV,"(13, 14)"
+evidence/HAR-followup-ranks.csv,CSV,"(3, 8)"
+evidence/HAR-influence-summary.json,JSON,7
+evidence/HAR-world-nominations.csv,CSV,"(7, 2)"
+evidence/joint-summary.csv,CSV,"(60, 13)"
+evidence/movement-source-paired.csv,CSV,"(93, 18)"
+evidence/movement-source-summary.csv,CSV,"(96, 6)"
+evidence/nonoverlap-band-summary.csv,CSV,"(24, 7)"
+evidence/opening-range-summary.csv,CSV,"(2, 5)"
+evidence/option-movement-summary.csv,CSV,"(32, 15)"
+evidence/primary-date-gains.csv,CSV,"(1296, 3)"
+evidence/primary-final.csv,CSV,"(6, 34)"
+evidence/primary-periods.csv,CSV,"(108, 4)"
+evidence/primary-pre-guardrails.csv,CSV,"(6, 23)"
+evidence/prior-novelty-matrix.csv,CSV,"(11, 4)"
+evidence/scenario-convergence.csv,CSV,"(288, 9)"
+evidence/strict-cash-barrier-paired.csv,CSV,"(6, 18)"
+evidence/strict-cash-barrier-summary.csv,CSV,"(9, 6)"
+evidence/timing-allocation-summary.csv,CSV,"(6, 4)"
+evidence/timing-joint-paired.csv,CSV,"(48, 18)"
+evidence/timing-joint-summary.csv,CSV,"(54, 13)"
+figures/receipt.json,JSON,4
+final-questions.json,JSON,18
+knowledge/exact-long-horizon-risk-reference-rows.csv.gz,CSV,"(482, 75)"
+knowledge/findings-register.csv,CSV,"(62, 16)"
+knowledge/findings-register.json,JSON,62
+knowledge/legacy-cumulative-recovered-registrations.csv.gz,CSV,"(479, 5)"
+knowledge/legacy-cumulative-reported-leaders.csv.gz,CSV,"(777, 6)"
+knowledge/legacy-cumulative-version-coverage.csv,CSV,"(22, 10)"
+knowledge/negative-findings-register.csv,CSV,"(74, 7)"
+knowledge/protected-model-inventory.csv,CSV,"(25, 16)"
+knowledge/receipt.json,JSON,11
+knowledge/source-cumulative-hypothesis-registry.csv,CSV,"(13, 9)"
+knowledge/source-cumulative-information-registry.csv,CSV,"(18, 32)"
+knowledge/version-coverage-V1-V35.csv,CSV,"(35, 2)"
+laws/bridge-curves.npz#case_ids,NPZ,"(6774,)"
+laws/bridge-curves.npz#atoms,NPZ,"(6774, 5, 128, 15)"
+laws/bridge-curves.npz#factors,NPZ,"(5,)"
+laws/bridge-curves.npz#fields,NPZ,"(15,)"
+laws/bridge-examples.json,JSON,6
+laws/bridge-receipt.json,JSON,9
+laws/bridge-recipes.json,JSON,6774
+laws/full-session-atoms.npz#atoms,NPZ,"(12552, 160)"
+laws/full-session-index.json,JSON,258
+laws/HAR-atoms.npz#donors,NPZ,"(32914, 128)"
+laws/HAR-atoms.npz#scale,NPZ,"(32914,)"
+laws/HAR-atoms.npz#logrange,NPZ,"(32914, 128)"
+laws/HAR-atoms.npz#absolute,NPZ,"(32914, 128)"
+laws/HAR-atoms.npz#variance,NPZ,"(32914, 128)"
+laws/HAR-atoms.npz#endpoint,NPZ,"(32914, 128)"
+laws/nonoverlap-band-index.json,JSON,19872
+laws/nonoverlap-band-range.npz#logrange,NPZ,"(19872, 128)"
+laws/protected-HAR-direct-variance.npz#atoms,NPZ,"(32914, 160)"
+laws/secondary/actual-context-2025-05.json,JSON,4
+laws/secondary/actual-context-2025-06.json,JSON,4
+laws/secondary/actual-context-2025-07.json,JSON,4
+laws/secondary/actual-context-2025-08.json,JSON,4
+laws/secondary/actual-context-2025-09.json,JSON,4
+laws/secondary/actual-context-2025-10.json,JSON,4
+laws/secondary/actual-context-2025-11.json,JSON,4
+laws/secondary/actual-context-2025-12.json,JSON,4
+laws/secondary/actual-context-2026-01.json,JSON,4
+laws/secondary/actual-context-2026-02.json,JSON,4
+laws/secondary/actual-context-2026-03.json,JSON,4
+laws/secondary/actual-context-2026-04.json,JSON,4
+laws/secondary/actual-context-2026-05.json,JSON,4
+laws/secondary/actual-context-2026-06.json,JSON,4
+laws/secondary/actual-context-2026-07.json,JSON,4
+laws/secondary/actual-context-2026-08.json,JSON,4
+laws/secondary/actual-context-2026-09.json,JSON,4
+laws/secondary/actual-context-2026-10.json,JSON,4
+laws/secondary/actual-context-2026-11.json,JSON,4
+laws/secondary/actual-IV-2025-05.json,JSON,4
+laws/secondary/actual-IV-2025-06.json,JSON,4
+laws/secondary/actual-IV-2025-07.json,JSON,4
+laws/secondary/actual-IV-2025-08.json,JSON,4
+laws/secondary/actual-IV-2025-09.json,JSON,4
+laws/secondary/actual-IV-2025-10.json,JSON,4
+laws/secondary/actual-IV-2025-11.json,JSON,4
+laws/secondary/actual-IV-2025-12.json,JSON,4
+laws/secondary/actual-IV-2026-01.json,JSON,4
+laws/secondary/actual-IV-2026-02.json,JSON,4
+laws/secondary/actual-IV-2026-03.json,JSON,4
+laws/secondary/actual-IV-2026-04.json,JSON,4
+laws/secondary/actual-IV-2026-05.json,JSON,4
+laws/secondary/actual-IV-2026-06.json,JSON,4
+laws/secondary/actual-IV-2026-07.json,JSON,4
+laws/secondary/actual-IV-2026-08.json,JSON,4
+laws/secondary/actual-IV-2026-09.json,JSON,4
+laws/secondary/actual-IV-2026-10.json,JSON,4
+laws/secondary/actual-IV-2026-11.json,JSON,4
+laws/secondary/actual-jump_proxy-2025-05.json,JSON,4
+laws/secondary/actual-jump_proxy-2025-06.json,JSON,4
+laws/secondary/actual-jump_proxy-2025-07.json,JSON,4
+laws/secondary/actual-jump_proxy-2025-08.json,JSON,4
+laws/secondary/actual-jump_proxy-2025-09.json,JSON,4
+laws/secondary/actual-jump_proxy-2025-10.json,JSON,4
+laws/secondary/actual-jump_proxy-2025-11.json,JSON,4
+laws/secondary/actual-jump_proxy-2025-12.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-01.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-02.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-03.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-04.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-05.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-06.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-07.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-08.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-09.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-10.json,JSON,4
+laws/secondary/actual-jump_proxy-2026-11.json,JSON,4
+laws/secondary/actual-overnight-2025-05.json,JSON,4
+laws/secondary/actual-overnight-2025-06.json,JSON,4
+laws/secondary/actual-overnight-2025-07.json,JSON,4
+laws/secondary/actual-overnight-2025-08.json,JSON,4
+laws/secondary/actual-overnight-2025-09.json,JSON,4
+laws/secondary/actual-overnight-2025-10.json,JSON,4
+laws/secondary/actual-overnight-2025-11.json,JSON,4
+laws/secondary/actual-overnight-2025-12.json,JSON,4
+laws/secondary/actual-overnight-2026-01.json,JSON,4
+laws/secondary/actual-overnight-2026-02.json,JSON,4
+laws/secondary/actual-overnight-2026-03.json,JSON,4
+laws/secondary/actual-overnight-2026-04.json,JSON,4
+laws/secondary/actual-overnight-2026-05.json,JSON,4
+laws/secondary/actual-overnight-2026-06.json,JSON,4
+laws/secondary/actual-overnight-2026-07.json,JSON,4
+laws/secondary/actual-overnight-2026-08.json,JSON,4
+laws/secondary/actual-overnight-2026-09.json,JSON,4
+laws/secondary/actual-overnight-2026-10.json,JSON,4
+laws/secondary/actual-overnight-2026-11.json,JSON,4
+laws/secondary/actual-realized_range-2025-05.json,JSON,4
+laws/secondary/actual-realized_range-2025-06.json,JSON,4
+laws/secondary/actual-realized_range-2025-07.json,JSON,4
+laws/secondary/actual-realized_range-2025-08.json,JSON,4
+laws/secondary/actual-realized_range-2025-09.json,JSON,4
+laws/secondary/actual-realized_range-2025-10.json,JSON,4
+laws/secondary/actual-realized_range-2025-11.json,JSON,4
+laws/secondary/actual-realized_range-2025-12.json,JSON,4
+laws/secondary/actual-realized_range-2026-01.json,JSON,4
+laws/secondary/actual-realized_range-2026-02.json,JSON,4
+laws/secondary/actual-realized_range-2026-03.json,JSON,4
+laws/secondary/actual-realized_range-2026-04.json,JSON,4
+laws/secondary/actual-realized_range-2026-05.json,JSON,4
+laws/secondary/actual-realized_range-2026-06.json,JSON,4
+laws/secondary/actual-realized_range-2026-07.json,JSON,4
+laws/secondary/actual-realized_range-2026-08.json,JSON,4
+laws/secondary/actual-realized_range-2026-09.json,JSON,4
+laws/secondary/actual-realized_range-2026-10.json,JSON,4
+laws/secondary/actual-realized_range-2026-11.json,JSON,4
+laws/secondary/actual-seasonality-2025-05.json,JSON,4
+laws/secondary/actual-seasonality-2025-06.json,JSON,4
+laws/secondary/actual-seasonality-2025-07.json,JSON,4
+laws/secondary/actual-seasonality-2025-08.json,JSON,4
+laws/secondary/actual-seasonality-2025-09.json,JSON,4
+laws/secondary/actual-seasonality-2025-10.json,JSON,4
+laws/secondary/actual-seasonality-2025-11.json,JSON,4
+laws/secondary/actual-seasonality-2025-12.json,JSON,4
+laws/secondary/actual-seasonality-2026-01.json,JSON,4
+laws/secondary/actual-seasonality-2026-02.json,JSON,4
+laws/secondary/actual-seasonality-2026-03.json,JSON,4
+laws/secondary/actual-seasonality-2026-04.json,JSON,4
+laws/secondary/actual-seasonality-2026-05.json,JSON,4
+laws/secondary/actual-seasonality-2026-06.json,JSON,4
+laws/secondary/actual-seasonality-2026-07.json,JSON,4
+laws/secondary/actual-seasonality-2026-08.json,JSON,4
+laws/secondary/actual-seasonality-2026-09.json,JSON,4
+laws/secondary/actual-seasonality-2026-10.json,JSON,4
+laws/secondary/actual-seasonality-2026-11.json,JSON,4
+laws/secondary/actual-semivariance-2025-05.json,JSON,4
+laws/secondary/actual-semivariance-2025-06.json,JSON,4
+laws/secondary/actual-semivariance-2025-07.json,JSON,4
+laws/secondary/actual-semivariance-2025-08.json,JSON,4
+laws/secondary/actual-semivariance-2025-09.json,JSON,4
+laws/secondary/actual-semivariance-2025-10.json,JSON,4
+laws/secondary/actual-semivariance-2025-11.json,JSON,4
+laws/secondary/actual-semivariance-2025-12.json,JSON,4
+laws/secondary/actual-semivariance-2026-01.json,JSON,4
+laws/secondary/actual-semivariance-2026-02.json,JSON,4
+laws/secondary/actual-semivariance-2026-03.json,JSON,4
+laws/secondary/actual-semivariance-2026-04.json,JSON,4
+laws/secondary/actual-semivariance-2026-05.json,JSON,4
+laws/secondary/actual-semivariance-2026-06.json,JSON,4
+laws/secondary/actual-semivariance-2026-07.json,JSON,4
+laws/secondary/actual-semivariance-2026-08.json,JSON,4
+laws/secondary/actual-semivariance-2026-09.json,JSON,4
+laws/secondary/actual-semivariance-2026-10.json,JSON,4
+laws/secondary/actual-semivariance-2026-11.json,JSON,4
+laws/secondary/development-context-2025-05.json,JSON,4
+laws/secondary/development-context-2025-06.json,JSON,4
+laws/secondary/development-context-2025-07.json,JSON,4
+laws/secondary/development-context-2025-08.json,JSON,4
+laws/secondary/development-context-2025-09.json,JSON,4
+laws/secondary/development-context-2025-10.json,JSON,4
+laws/secondary/development-context-2025-11.json,JSON,4
+laws/secondary/development-context-2025-12.json,JSON,4
+laws/secondary/development-IV-2025-05.json,JSON,4
+laws/secondary/development-IV-2025-06.json,JSON,4
+laws/secondary/development-IV-2025-07.json,JSON,4
+laws/secondary/development-IV-2025-08.json,JSON,4
+laws/secondary/development-IV-2025-09.json,JSON,4
+laws/secondary/development-IV-2025-10.json,JSON,4
+laws/secondary/development-IV-2025-11.json,JSON,4
+laws/secondary/development-IV-2025-12.json,JSON,4
+laws/secondary/development-jump_proxy-2025-05.json,JSON,4
+laws/secondary/development-jump_proxy-2025-06.json,JSON,4
+laws/secondary/development-jump_proxy-2025-07.json,JSON,4
+laws/secondary/development-jump_proxy-2025-08.json,JSON,4
+laws/secondary/development-jump_proxy-2025-09.json,JSON,4
+laws/secondary/development-jump_proxy-2025-10.json,JSON,4
+laws/secondary/development-jump_proxy-2025-11.json,JSON,4
+laws/secondary/development-jump_proxy-2025-12.json,JSON,4
+laws/secondary/development-overnight-2025-05.json,JSON,4
+laws/secondary/development-overnight-2025-06.json,JSON,4
+laws/secondary/development-overnight-2025-07.json,JSON,4
+laws/secondary/development-overnight-2025-08.json,JSON,4
+laws/secondary/development-overnight-2025-09.json,JSON,4
+laws/secondary/development-overnight-2025-10.json,JSON,4
+laws/secondary/development-overnight-2025-11.json,JSON,4
+laws/secondary/development-overnight-2025-12.json,JSON,4
+laws/secondary/development-realized_range-2025-05.json,JSON,4
+laws/secondary/development-realized_range-2025-06.json,JSON,4
+laws/secondary/development-realized_range-2025-07.json,JSON,4
+laws/secondary/development-realized_range-2025-08.json,JSON,4
+laws/secondary/development-realized_range-2025-09.json,JSON,4
+laws/secondary/development-realized_range-2025-10.json,JSON,4
+laws/secondary/development-realized_range-2025-11.json,JSON,4
+laws/secondary/development-realized_range-2025-12.json,JSON,4
+laws/secondary/development-seasonality-2025-05.json,JSON,4
+laws/secondary/development-seasonality-2025-06.json,JSON,4
+laws/secondary/development-seasonality-2025-07.json,JSON,4
+laws/secondary/development-seasonality-2025-08.json,JSON,4
+laws/secondary/development-seasonality-2025-09.json,JSON,4
+laws/secondary/development-seasonality-2025-10.json,JSON,4
+laws/secondary/development-seasonality-2025-11.json,JSON,4
+laws/secondary/development-seasonality-2025-12.json,JSON,4
+laws/secondary/development-semivariance-2025-05.json,JSON,4
+laws/secondary/development-semivariance-2025-06.json,JSON,4
+laws/secondary/development-semivariance-2025-07.json,JSON,4
+laws/secondary/development-semivariance-2025-08.json,JSON,4
+laws/secondary/development-semivariance-2025-09.json,JSON,4
+laws/secondary/development-semivariance-2025-10.json,JSON,4
+laws/secondary/development-semivariance-2025-11.json,JSON,4
+laws/secondary/development-semivariance-2025-12.json,JSON,4
+laws/selected-shape-functionals.npz#case_ids,NPZ,"(3456,)"
+laws/selected-shape-functionals.npz#atoms,NPZ,"(3456, 128, 15)"
+laws/selected-shape-functionals.npz#fields,NPZ,"(15,)"
+laws/static-calibration-recipes.json,JSON,12
+laws/timing-examples.json,JSON,6
+laws/timing-functionals.npz#atoms,NPZ,"(1105920, 15)"
+laws/timing-functionals.npz#fields,NPZ,"(15,)"
+laws/timing-receipt.json,JSON,6
+laws/timing-recipes.json,JSON,7776
+models/actual-fits.json,JSON,95
+models/actual-predictions.npz#case_ids,NPZ,"(32914,)"
+models/actual-predictions.npz#worlds,NPZ,"(1,)"
+models/actual-predictions.npz#Y,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#logrange,NPZ,"(32914, 1)"
+models/actual-predictions.npz#shape,NPZ,"(32914, 1)"
+models/actual-predictions.npz#permutation_case_ids,NPZ,"(32914, 1)"
+models/actual-predictions.npz#HAR,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#history,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#rolling21,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#rolling63,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#pooled,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#gap_frequency,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#HAR_static,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#volstate,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#conditional,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#derivatives,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#direction,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#HAR_disp0.8,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#HAR_disp1.2,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#V34_logit_base,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#V34_logit_rich,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#unconditional_direction,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#V34_history,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#V34_tree_base,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#V34_tree_rich,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#V34_direction_history,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#neutral,NPZ,"(32914, 1, 4)"
+models/actual-predictions.npz#HAR_empirical,NPZ,"(32914, 1, 4)"
+models/barrier-fits.json,JSON,66
+models/development-event-controls.csv,CSV,"(48, 4)"
+models/development-fits.json,JSON,40
+models/development-predictions.npz#case_ids,NPZ,"(32914,)"
+models/development-predictions.npz#worlds,NPZ,"(1,)"
+models/development-predictions.npz#Y,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#logrange,NPZ,"(32914, 1)"
+models/development-predictions.npz#shape,NPZ,"(32914, 1)"
+models/development-predictions.npz#permutation_case_ids,NPZ,"(32914, 1)"
+models/development-predictions.npz#HAR,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#history,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#rolling21,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#rolling63,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#pooled,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#gap_frequency,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#HAR_static,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#volstate,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#conditional,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#derivatives,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#direction,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#HAR_disp0.8,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#HAR_disp1.2,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#V34_logit_base,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#V34_logit_rich,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#unconditional_direction,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#V34_history,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#V34_tree_base,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#V34_tree_rich,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#V34_direction_history,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#neutral,NPZ,"(32914, 1, 4)"
+models/development-predictions.npz#HAR_empirical,NPZ,"(32914, 1, 4)"
+models/full-session-fits.json,JSON,86
+models/HAR-followup-000-050-fits.json,JSON,133
+models/HAR-followup-000-050.npz#case_ids,NPZ,"(7414,)"
+models/HAR-followup-000-050.npz#worlds,NPZ,"(50,)"
+models/HAR-followup-000-050.npz#actual,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_seasonality,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_overnight,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_semivariance,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_jump_proxy,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_realized_range,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_IV,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_context,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_static60,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_static_all,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#loss_HAR,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#mean_seasonality,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#mean_overnight,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#mean_semivariance,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#mean_jump_proxy,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#mean_realized_range,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#mean_IV,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#mean_context,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#mean_static60,NPZ,"(7414, 50)"
+models/HAR-followup-000-050.npz#mean_static_all,NPZ,"(7414, 50)"
+models/HAR-followup-050-100-fits.json,JSON,133
+models/HAR-followup-050-100.npz#case_ids,NPZ,"(7414,)"
+models/HAR-followup-050-100.npz#worlds,NPZ,"(50,)"
+models/HAR-followup-050-100.npz#actual,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_seasonality,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_overnight,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_semivariance,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_jump_proxy,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_realized_range,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_IV,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_context,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_static60,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_static_all,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#loss_HAR,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#mean_seasonality,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#mean_overnight,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#mean_semivariance,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#mean_jump_proxy,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#mean_realized_range,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#mean_IV,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#mean_context,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#mean_static60,NPZ,"(7414, 50)"
+models/HAR-followup-050-100.npz#mean_static_all,NPZ,"(7414, 50)"
+models/HAR-followup-100-150-fits.json,JSON,133
+models/HAR-followup-100-150.npz#case_ids,NPZ,"(7414,)"
+models/HAR-followup-100-150.npz#worlds,NPZ,"(50,)"
+models/HAR-followup-100-150.npz#actual,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_seasonality,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_overnight,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_semivariance,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_jump_proxy,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_realized_range,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_IV,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_context,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_static60,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_static_all,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#loss_HAR,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#mean_seasonality,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#mean_overnight,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#mean_semivariance,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#mean_jump_proxy,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#mean_realized_range,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#mean_IV,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#mean_context,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#mean_static60,NPZ,"(7414, 50)"
+models/HAR-followup-100-150.npz#mean_static_all,NPZ,"(7414, 50)"
+models/HAR-followup-150-200-fits.json,JSON,133
+models/HAR-followup-150-200.npz#case_ids,NPZ,"(7414,)"
+models/HAR-followup-150-200.npz#worlds,NPZ,"(50,)"
+models/HAR-followup-150-200.npz#actual,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_seasonality,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_overnight,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_semivariance,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_jump_proxy,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_realized_range,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_IV,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_context,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_static60,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_static_all,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#loss_HAR,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#mean_seasonality,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#mean_overnight,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#mean_semivariance,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#mean_jump_proxy,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#mean_realized_range,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#mean_IV,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#mean_context,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#mean_static60,NPZ,"(7414, 50)"
+models/HAR-followup-150-200.npz#mean_static_all,NPZ,"(7414, 50)"
+models/protected-classifier-development-fits.json,JSON,18
+models/strict-cash-barrier-fits.json,JSON,66
+models/timing-actual-fits.json,JSON,38
+models/timing-actual.npz#case_ids,NPZ,"(32914,)"
+models/timing-actual.npz#worlds,NPZ,"(1,)"
+models/timing-actual.npz#actual_shares,NPZ,"(32914, 1, 6)"
+models/timing-actual.npz#total_budget,NPZ,"(32914,)"
+models/timing-actual.npz#feasibility_floor,NPZ,"(32914, 6)"
+models/timing-actual.npz#HAR,NPZ,"(32914, 1, 6)"
+models/timing-actual.npz#flat,NPZ,"(32914, 1, 6)"
+models/timing-actual.npz#seasonal,NPZ,"(32914, 1, 6)"
+models/timing-actual.npz#recent5,NPZ,"(32914, 1, 6)"
+models/timing-actual.npz#volstate,NPZ,"(32914, 1, 6)"
+models/timing-actual.npz#conditional,NPZ,"(32914, 1, 6)"
+models/timing-development-fits.json,JSON,16
+models/timing-development.npz#case_ids,NPZ,"(32914,)"
+models/timing-development.npz#worlds,NPZ,"(1,)"
+models/timing-development.npz#actual_shares,NPZ,"(32914, 1, 6)"
+models/timing-development.npz#total_budget,NPZ,"(32914,)"
+models/timing-development.npz#feasibility_floor,NPZ,"(32914, 6)"
+models/timing-development.npz#HAR,NPZ,"(32914, 1, 6)"
+models/timing-development.npz#flat,NPZ,"(32914, 1, 6)"
+models/timing-development.npz#seasonal,NPZ,"(32914, 1, 6)"
+models/timing-development.npz#recent5,NPZ,"(32914, 1, 6)"
+models/timing-development.npz#volstate,NPZ,"(32914, 1, 6)"
+models/timing-development.npz#conditional,NPZ,"(32914, 1, 6)"
+models/timing-worlds-000-050-fits.json,JSON,38
+models/timing-worlds-000-050.npz#case_ids,NPZ,"(1850,)"
+models/timing-worlds-000-050.npz#worlds,NPZ,"(50,)"
+models/timing-worlds-000-050.npz#actual_shares,NPZ,"(1850, 50, 6)"
+models/timing-worlds-000-050.npz#total_budget,NPZ,"(1850,)"
+models/timing-worlds-000-050.npz#feasibility_floor,NPZ,"(1850, 6)"
+models/timing-worlds-000-050.npz#HAR,NPZ,"(1850, 50, 6)"
+models/timing-worlds-000-050.npz#flat,NPZ,"(1850, 50, 6)"
+models/timing-worlds-000-050.npz#seasonal,NPZ,"(1850, 50, 6)"
+models/timing-worlds-000-050.npz#recent5,NPZ,"(1850, 50, 6)"
+models/timing-worlds-000-050.npz#volstate,NPZ,"(1850, 50, 6)"
+models/timing-worlds-000-050.npz#conditional,NPZ,"(1850, 50, 6)"
+models/timing-worlds-050-100-fits.json,JSON,38
+models/timing-worlds-050-100.npz#case_ids,NPZ,"(1850,)"
+models/timing-worlds-050-100.npz#worlds,NPZ,"(50,)"
+models/timing-worlds-050-100.npz#actual_shares,NPZ,"(1850, 50, 6)"
+models/timing-worlds-050-100.npz#total_budget,NPZ,"(1850,)"
+models/timing-worlds-050-100.npz#feasibility_floor,NPZ,"(1850, 6)"
+models/timing-worlds-050-100.npz#HAR,NPZ,"(1850, 50, 6)"
+models/timing-worlds-050-100.npz#flat,NPZ,"(1850, 50, 6)"
+models/timing-worlds-050-100.npz#seasonal,NPZ,"(1850, 50, 6)"
+models/timing-worlds-050-100.npz#recent5,NPZ,"(1850, 50, 6)"
+models/timing-worlds-050-100.npz#volstate,NPZ,"(1850, 50, 6)"
+models/timing-worlds-050-100.npz#conditional,NPZ,"(1850, 50, 6)"
+models/timing-worlds-100-150-fits.json,JSON,38
+models/timing-worlds-100-150.npz#case_ids,NPZ,"(1850,)"
+models/timing-worlds-100-150.npz#worlds,NPZ,"(50,)"
+models/timing-worlds-100-150.npz#actual_shares,NPZ,"(1850, 50, 6)"
+models/timing-worlds-100-150.npz#total_budget,NPZ,"(1850,)"
+models/timing-worlds-100-150.npz#feasibility_floor,NPZ,"(1850, 6)"
+models/timing-worlds-100-150.npz#HAR,NPZ,"(1850, 50, 6)"
+models/timing-worlds-100-150.npz#flat,NPZ,"(1850, 50, 6)"
+models/timing-worlds-100-150.npz#seasonal,NPZ,"(1850, 50, 6)"
+models/timing-worlds-100-150.npz#recent5,NPZ,"(1850, 50, 6)"
+models/timing-worlds-100-150.npz#volstate,NPZ,"(1850, 50, 6)"
+models/timing-worlds-100-150.npz#conditional,NPZ,"(1850, 50, 6)"
+models/timing-worlds-150-200-fits.json,JSON,38
+models/timing-worlds-150-200.npz#case_ids,NPZ,"(1850,)"
+models/timing-worlds-150-200.npz#worlds,NPZ,"(50,)"
+models/timing-worlds-150-200.npz#actual_shares,NPZ,"(1850, 50, 6)"
+models/timing-worlds-150-200.npz#total_budget,NPZ,"(1850,)"
+models/timing-worlds-150-200.npz#feasibility_floor,NPZ,"(1850, 6)"
+models/timing-worlds-150-200.npz#HAR,NPZ,"(1850, 50, 6)"
+models/timing-worlds-150-200.npz#flat,NPZ,"(1850, 50, 6)"
+models/timing-worlds-150-200.npz#seasonal,NPZ,"(1850, 50, 6)"
+models/timing-worlds-150-200.npz#recent5,NPZ,"(1850, 50, 6)"
+models/timing-worlds-150-200.npz#volstate,NPZ,"(1850, 50, 6)"
+models/timing-worlds-150-200.npz#conditional,NPZ,"(1850, 50, 6)"
+models/worlds-000-050-fits.json,JSON,95
+models/worlds-000-050-predictions.npz#case_ids,NPZ,"(7414,)"
+models/worlds-000-050-predictions.npz#worlds,NPZ,"(50,)"
+models/worlds-000-050-predictions.npz#Y,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#logrange,NPZ,"(7414, 50)"
+models/worlds-000-050-predictions.npz#shape,NPZ,"(7414, 50)"
+models/worlds-000-050-predictions.npz#permutation_case_ids,NPZ,"(32914, 50)"
+models/worlds-000-050-predictions.npz#HAR,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#history,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#rolling21,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#rolling63,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#pooled,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#gap_frequency,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#HAR_static,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#volstate,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#conditional,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#derivatives,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#direction,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#HAR_disp0.8,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#HAR_disp1.2,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#V34_logit_base,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#V34_logit_rich,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#unconditional_direction,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#V34_history,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#V34_tree_base,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#V34_tree_rich,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#V34_direction_history,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#neutral,NPZ,"(7414, 50, 4)"
+models/worlds-000-050-predictions.npz#HAR_empirical,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-fits.json,JSON,95
+models/worlds-050-100-predictions.npz#case_ids,NPZ,"(7414,)"
+models/worlds-050-100-predictions.npz#worlds,NPZ,"(50,)"
+models/worlds-050-100-predictions.npz#Y,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#logrange,NPZ,"(7414, 50)"
+models/worlds-050-100-predictions.npz#shape,NPZ,"(7414, 50)"
+models/worlds-050-100-predictions.npz#permutation_case_ids,NPZ,"(32914, 50)"
+models/worlds-050-100-predictions.npz#HAR,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#history,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#rolling21,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#rolling63,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#pooled,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#gap_frequency,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#HAR_static,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#volstate,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#conditional,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#derivatives,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#direction,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#HAR_disp0.8,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#HAR_disp1.2,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#V34_logit_base,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#V34_logit_rich,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#unconditional_direction,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#V34_history,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#V34_tree_base,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#V34_tree_rich,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#V34_direction_history,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#neutral,NPZ,"(7414, 50, 4)"
+models/worlds-050-100-predictions.npz#HAR_empirical,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-fits.json,JSON,95
+models/worlds-100-150-predictions.npz#case_ids,NPZ,"(7414,)"
+models/worlds-100-150-predictions.npz#worlds,NPZ,"(50,)"
+models/worlds-100-150-predictions.npz#Y,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#logrange,NPZ,"(7414, 50)"
+models/worlds-100-150-predictions.npz#shape,NPZ,"(7414, 50)"
+models/worlds-100-150-predictions.npz#permutation_case_ids,NPZ,"(32914, 50)"
+models/worlds-100-150-predictions.npz#HAR,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#history,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#rolling21,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#rolling63,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#pooled,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#gap_frequency,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#HAR_static,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#volstate,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#conditional,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#derivatives,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#direction,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#HAR_disp0.8,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#HAR_disp1.2,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#V34_logit_base,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#V34_logit_rich,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#unconditional_direction,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#V34_history,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#V34_tree_base,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#V34_tree_rich,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#V34_direction_history,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#neutral,NPZ,"(7414, 50, 4)"
+models/worlds-100-150-predictions.npz#HAR_empirical,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-fits.json,JSON,95
+models/worlds-150-200-predictions.npz#case_ids,NPZ,"(7414,)"
+models/worlds-150-200-predictions.npz#worlds,NPZ,"(50,)"
+models/worlds-150-200-predictions.npz#Y,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#logrange,NPZ,"(7414, 50)"
+models/worlds-150-200-predictions.npz#shape,NPZ,"(7414, 50)"
+models/worlds-150-200-predictions.npz#permutation_case_ids,NPZ,"(32914, 50)"
+models/worlds-150-200-predictions.npz#HAR,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#history,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#rolling21,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#rolling63,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#pooled,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#gap_frequency,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#HAR_static,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#volstate,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#conditional,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#derivatives,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#direction,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#HAR_disp0.8,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#HAR_disp1.2,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#V34_logit_base,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#V34_logit_rich,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#unconditional_direction,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#V34_history,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#V34_tree_base,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#V34_tree_rich,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#V34_direction_history,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#neutral,NPZ,"(7414, 50, 4)"
+models/worlds-150-200-predictions.npz#HAR_empirical,NPZ,"(7414, 50, 4)"
+navigation-pointers.json,JSON,3
+nulls/HAR-followup-000-050.csv,CSV,"(500, 6)"
+nulls/HAR-followup-050-100.csv,CSV,"(500, 6)"
+nulls/HAR-followup-100-150.csv,CSV,"(500, 6)"
+nulls/HAR-followup-150-200.csv,CSV,"(500, 6)"
+nulls/HAR-followup-all.csv,CSV,"(2000, 6)"
+nulls/primary-world-results.csv.gz,CSV,"(1200, 8)"
+nulls/receipt.json,JSON,11
+registration.json,JSON,15
+replay/all-V34-path-laws.csv.gz,CSV,"(10368, 3)"
+replay/classifier-reconstruction.csv,CSV,"(66, 5)"
+replay/classifier-score-receipt.json,JSON,4
+replay/full-path-receipt.json,JSON,5
+replay/HAR-context-fit-reconstruction.csv,CSV,"(41, 6)"
+replay/HAR-path-reconstruction.csv,CSV,"(3456, 6)"
+replay/parent-receipt.json,JSON,6
+report-inventory.json,JSON,5
+scores/absolute-return-HAR.csv.gz,CSV,"(3456, 17)"
+scores/barrier-increments.csv.gz,CSV,"(52656, 14)"
+scores/behavior.csv.gz,CSV,"(62208, 7)"
+scores/event-primary.csv.gz,CSV,"(283392, 11)"
+scores/extreme-absolute-events.csv.gz,CSV,"(62208, 9)"
+scores/extreme-range-events.csv.gz,CSV,"(41472, 7)"
+scores/first-passage-cumulative.csv.gz,CSV,"(134136, 15)"
+scores/first-passage-scored.csv.gz,CSV,"(134136, 15)"
+scores/full-session-complete.csv.gz,CSV,"(16736, 18)"
+scores/full-session.csv.gz,CSV,"(12552, 18)"
+scores/HAR-strong-control-primary.csv.gz,CSV,"(44928, 39)"
+scores/joint-functionals.csv.gz,CSV,"(207360, 18)"
+scores/movement-source-ablations.csv.gz,CSV,"(331776, 11)"
+scores/nonoverlap-band-range.csv.gz,CSV,"(19872, 17)"
+scores/opening-range-continuation.csv.gz,CSV,"(1532, 14)"
+scores/option-movement-diagnostics.csv.gz,CSV,"(6912, 16)"
+scores/static-calibration.csv.gz,CSV,"(41472, 17)"
+scores/strict-cash-barriers.csv.gz,CSV,"(52656, 14)"
+scores/timing-allocation.csv.gz,CSV,"(5184, 8)"
+scores/timing-bands.csv.gz,CSV,"(44712, 11)"
+scores/timing-first-passage.csv.gz,CSV,"(134136, 8)"
+scores/timing-paths.csv.gz,CSV,"(46656, 17)"
+secondary/actual-fits.json,JSON,361
+secondary/actual-forecasts.npz#case_ids,NPZ,"(32914,)"
+secondary/actual-forecasts.npz#variance_seasonality,NPZ,"(32914,)"
+secondary/actual-forecasts.npz#variance_overnight,NPZ,"(32914,)"
+secondary/actual-forecasts.npz#variance_semivariance,NPZ,"(32914,)"
+secondary/actual-forecasts.npz#variance_jump_proxy,NPZ,"(32914,)"
+secondary/actual-forecasts.npz#variance_realized_range,NPZ,"(32914,)"
+secondary/actual-forecasts.npz#variance_IV,NPZ,"(32914,)"
+secondary/actual-forecasts.npz#variance_context,NPZ,"(32914,)"
+secondary/actual-forecasts.npz#events_remove_context,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_remove_compression,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_technical,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_domestic,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_global,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_GIFT,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_memory_equal,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_memory_linear,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_memory_exponential,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_memory_volnorm,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_memory_reliability,NPZ,"(32914, 3)"
+secondary/actual-forecasts.npz#events_internals,NPZ,"(32914, 3)"
+secondary/actual-HAR-scores.csv.gz,CSV,"(190351, 18)"
+secondary/band-receipt.json,JSON,7
+secondary/behavior-definitions.json,JSON,3
+secondary/development-fits.json,JSON,152
+secondary/development-forecasts.npz#case_ids,NPZ,"(32914,)"
+secondary/development-forecasts.npz#variance_seasonality,NPZ,"(32914,)"
+secondary/development-forecasts.npz#variance_overnight,NPZ,"(32914,)"
+secondary/development-forecasts.npz#variance_semivariance,NPZ,"(32914,)"
+secondary/development-forecasts.npz#variance_jump_proxy,NPZ,"(32914,)"
+secondary/development-forecasts.npz#variance_realized_range,NPZ,"(32914,)"
+secondary/development-forecasts.npz#variance_IV,NPZ,"(32914,)"
+secondary/development-forecasts.npz#variance_context,NPZ,"(32914,)"
+secondary/development-forecasts.npz#events_remove_context,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_remove_compression,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_technical,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_domestic,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_global,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_GIFT,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_memory_equal,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_memory_linear,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_memory_exponential,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_memory_volnorm,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_memory_reliability,NPZ,"(32914, 3)"
+secondary/development-forecasts.npz#events_internals,NPZ,"(32914, 3)"
+secondary/development-HAR-scores.csv.gz,CSV,"(82999, 18)"
+secondary/HAR-followup-registration.json,JSON,7
+secondary/HAR-nomination.json,JSON,5
+secondary/options-receipt.json,JSON,5
+secondary/specifications.json,JSON,6
+secondary/state-diagnostic-definitions.json,JSON,5
+secondary/strict-cash-barrier-receipt.json,JSON,9
+source-dependencies.csv,CSV,"(14, 4)"
+source-lineage-notes.json,JSON,9
+source-lineage.csv,CSV,"(670, 4)"
+timing-registration.json,JSON,8

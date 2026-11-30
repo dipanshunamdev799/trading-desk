@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-30T16:45:18.001261+00:00",
+  "before_confirmation_timing_scoring": true,
+  "threshold": 0.001,
+  "development_losses": {
+    "HAR": 0.04258013657518852,
+    "flat": 0.043793268297691715,
+    "seasonal": 0.042100503074039716,
+    "recent5": 0.045641452162246916,
+    "volstate": 0.03899969497829714
+  },
+  "best_parent": "volstate",
+  "bands": [
+    0,
+    5,
+    15,
+    30,
+    60,
+    120,
+    "end"
+  ],
+  "endpoint_constraint": "Cash endpoint preserved separately from officialclose reconciliation. Desired allocation projected to constant-drift plus per-band zero-sum residual family; original unprojected HARallocation remains a strong control.",
+  "budget": "Same original V34HARpath expected remaining cashQV for every allocation; no risk-total credit."
+}

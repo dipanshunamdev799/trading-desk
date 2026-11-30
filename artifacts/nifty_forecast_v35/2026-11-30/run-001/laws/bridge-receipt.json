@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-30T16:48:14.319519+00:00",
+  "case_count": 6774,
+  "grid": [
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2
+  ],
+  "scenarios_per_law": 128,
+  "primary_parent_factor": 1.0,
+  "V34parent_reconstruction_error": 5.221517662690189e-16,
+  "constraints": "Same cash endpoint and official endpoint per scenario. Hence unchanged p_up and E arithmetic return exactly; same one-minute unreported lag. Valid high/low projections; nonnegative cashQV; no intrabar ordering.",
+  "T5": "True high/initial excursion differs from separately retained trough-to-peak runup. Cash vs official closing reconciliation kept distinct.",
+  "new_observations_created": 0
+}

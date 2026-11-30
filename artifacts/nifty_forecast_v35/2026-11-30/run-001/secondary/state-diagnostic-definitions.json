@@ -1,0 +1,7 @@
+{
+  "compression": "Known-prefix15minute QV rate relative to shifted21 same-clock median: compressed <=.75, expanded >=1.5. States are observed inputs, not future labels.",
+  "direction_gate": "HAR predicted expansion >= frozen2025 samecell75th percentile. At development use shifted past60 quantile. Same rows for candidate and every parent.",
+  "random": "Seeded random row selection exactly matching predicted-state row count within each clock/horizon, diagnostic count control, not a fitted model; does not mimic state serial dependence.",
+  "oracle": "Realized future range expansion: infeasible diagnostic, never a feature or qualification sample.",
+  "all_secondary": true
+}

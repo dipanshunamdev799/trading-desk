@@ -1,0 +1,6 @@
+{
+  "utc": "2026-11-30T17:00:47.638927+00:00",
+  "definition": "OHLC log-DD bounds include the known ordering that cash highs precede final close. Bounds include high_log-final_log as well as close-gridDD. No withinminute high/low order is invented.",
+  "scope": "Drawdown-envelope diagnostics only. Primary range/event/timing targets and fits unchanged.",
+  "T5": "True max high /initial -1; inherited upward is separately scored trough-to-peak logrunup."
+}

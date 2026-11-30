@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-30T17:27:52.751714+00:00",
+  "cases": 864,
+  "independent_dates": 216,
+  "range_threshold": "Past21 same-clock/band/minutes log-range median, minimum10, shifted before current date; this correct diagnostic is separate from duration-scaled whole-range proxy in timing-bands.csv.",
+  "band_targets": "Nonoverlapping futurecash bands, range includes band initial and final prices; QV1 exact rawminute returns; no officialclosingreconciliation.",
+  "first_passage": "First cashOHLCminute with either-side threshold hit; no-hit H+1 censored, same-minute sides unresolved; by-band and cumulative Brier reported. No invented subminute hit times.",
+  "inference": "Secondary, descriptive; registered H4 tests fixed-budget allocation score only."
+}

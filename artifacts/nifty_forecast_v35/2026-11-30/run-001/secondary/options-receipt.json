@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-30T17:09:23.884137+00:00",
+  "annual_IV_units": "Prior-EOD annual decimal, e.g.0.13means13percent, inherited source contract. Not a fresh current chain.",
+  "clock_conversions": "Two explicitly assumed square-root time conversions; neither is an observed intraday option premium/straddle. Gaussian Eabs and Brownian Erange are model assumptions, not interchangeable risks.",
+  "barrier": "Same future-touch target, outward genuine priorEOD NEXT LIVE strikes, actual random chain strikes and round levels; currentHAR-derived touch distribution added before OI. No intraday chains, Greeks, signedflow, bidask or dealerpositions.",
+  "scope": "Secondary only; no selection-adjusted primary rank, trade or profitability conclusion."
+}

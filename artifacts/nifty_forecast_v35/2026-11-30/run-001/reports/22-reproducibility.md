@@ -1,0 +1,19 @@
+# NIFTY V35 — Reproducibility, lineage and archive map
+
+The archive contains the user mission, intake registration, exact V34 replay, frozen development decisions, authentic feature/target additions, source lineage and availability references, every new fitted state/normalizer/nested choice, exact empirical laws or reconstructable recipes, forecasts, primary and secondary scores, failed experiments, 199 primary and 199 secondary conditional worlds, block uncertainty, coherent path examples, cumulative knowledge records and five exportable figures.
+
+The frozen window is 2025-01-01 through 2026-11-17, with 466 authentic sessions. No pre-2025 warm-up/fit, post-freeze observation or 2027 label enters a new fit. The preserved post-freeze inventory has 90 series/516 observations, zero used. The original 25-minute sector and constituent-source restrictions remain. Missing minute intervals are excluded, not interpolated; missing past covariates are imputed using training-only statistics. Both special sessions use actual schedules.
+
+New code uses Python, NumPy/pandas/SciPy/scikit-learn and Matplotlib with deterministic seeds. It reuses hashed pure fit/math routines from V34 while keeping every old write path untouched. Code is snapshotted inside this archive. `reproduce.py` runs the dependency order into a **new directory within the repository**, using the frozen predecessors; it refuses an existing output directory. The sealed canonical path rejects further writes. Reproduction preserves conditional-parent scope rather than pretending old transformed sources were refitted in every raw-market world.
+
+Run `C:/Python3/python.exe -X utf8 -W ignore -m research.nifty_forecast_v35.reproduce --output artifacts/nifty_forecast_v35/reproduction-001` from the repository, with OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1 and PYTHONDONTWRITEBYTECODE=1. A `--dry-run` checks the plan without fitting. The full program runs development before actual scoring, every engine/timing world before control augmentation, secondary risk preparation before its worlds and summaries, and validation/custody/figures/reports before sealing. It never updates operational root summaries from a reproduction output.
+
+Independent substantive validation passed **30** checks; all **45,020** predecessor file records are unchanged. Markdown links, structured payloads, array schemas, source dependencies, figure render review, required 22 categories and 18 answers are checked before the final manifest. SHA256 sealing excludes its own circular hash and includes new code snapshot, external code references and frozen source hashes. Figure review checks exported PNGs, with SVG counterparts provided. A separate full rerun has not been performed for V35; its dependency plan is dry-run checked, while exact saved-state and independent score reconstructions supply the reported numerical reproduction evidence.
+
+[source-lineage.csv](../source-lineage.csv) · [source-dependencies.csv](../source-dependencies.csv) · [source-lineage-notes.json](../source-lineage-notes.json) · [environment.json](../environment.json) · [validation.json](../audit/validation.json) · [custody.json](../audit/custody.json) · [final-QA.json](../audit/final-QA.json) · [manifest.json](../manifest.json) · [reproduce.py](../code/research/nifty_forecast_v35/reproduce.py)
+
+The metadata and manifest describe the final observed archive, rather than promising tests that have not run. Completion is valid only alongside successful final-QA and manifest verification.
+
+All 2025–2026 observations are research-exposed. The 2026 segment is a chronological comparison, not an independent prospective holdout. Lower Brier, CRPS and QLIKE are better. Repeated clocks, overlapping horizons and simulated atoms are not independent market dates. No result establishes trading profit.
+
+[Archive index](../README.md) · [All 18 research answers](../V35_CONCLUSIONS.md)

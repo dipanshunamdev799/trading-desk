@@ -1,0 +1,25 @@
+{
+  "source": "artifacts/nifty_forecast_v34/2026-11-30/run-001/database/availability.csv.gz",
+  "sha256": "ad065d76ad2c367d66ec1b51fe2186632a419c956b83dd0f09765041a852f05f",
+  "rows": 126287,
+  "columns": [
+    "day",
+    "clock",
+    "source",
+    "available_ns",
+    "decision_ns",
+    "eligible"
+  ],
+  "V34validation": {
+    "utc": "2026-11-30T15:46:56.756178+00:00",
+    "all_checks_passed": true,
+    "checks": 20,
+    "source_rows": 126287,
+    "target_rebuilds": 128,
+    "future_poison": true,
+    "duplicate_invariant": true,
+    "no_credential_reads": true,
+    "no_operations": true
+  },
+  "scope": "The original availability contracts are unchanged and custody-hashed; new raw-prefix tests below independently check V35 features."
+}

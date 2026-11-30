@@ -1,0 +1,121 @@
+{
+  "utc": "2026-11-30T16:43:47.390415+00:00",
+  "before_new_confirmation_candidate_scoring": true,
+  "primary_hypotheses": 6,
+  "thresholds": {
+    "H1": {
+      "threshold": 0.0025,
+      "development_best": "HAR_static",
+      "development_loss": 0.1236597435774063
+    },
+    "H2": {
+      "threshold": 0.0025,
+      "development_best": "volstate",
+      "development_loss": 0.18140055384302725
+    },
+    "H5": {
+      "threshold": 0.0025,
+      "development_best": "HAR_static",
+      "development_loss": 0.03406883045210866
+    },
+    "H6": {
+      "threshold": 0.0025104620758203125,
+      "development_best": "pooled",
+      "development_loss": 0.2510462075820312
+    },
+    "H3": {
+      "threshold": 1.3719964566009783e-05,
+      "development_parent_crps": 0.0006859982283004891
+    },
+    "H4": {
+      "threshold_floor": 0.001,
+      "formula": "max(.001,2%development strongest timing-parent loss), calculated from development-only bands before confirmation timing scoring"
+    }
+  },
+  "source_additions_sha256": "99f7d29c562762cb5888931e8a346719a8905ee5ee27ee7c2e4a4a1880859ab1",
+  "source_parent_sha256": "d7b189d519ef35e8b70372de34401c11caca0ba04128c93f65af0964119bdda2",
+  "features": {
+    "volstate": [
+      "log_har",
+      "log_duration",
+      "time_fraction",
+      "log_prefix_rate",
+      "hf_logrv",
+      "hf_logrv5",
+      "hf_logrv21",
+      "iv_prev"
+    ],
+    "conditional": [
+      "log_har",
+      "log_duration",
+      "time_fraction",
+      "log_prefix_rate",
+      "hf_logrv",
+      "hf_logrv5",
+      "hf_logrv21",
+      "iv_prev",
+      "compression15",
+      "compression60",
+      "vol_ratio",
+      "bb_width",
+      "donchian_width",
+      "dwell_band",
+      "dist_extrema",
+      "opening_range_ratio",
+      "FII_index_futures_own_ratio",
+      "FII_index_futures_d1",
+      "FII_index_futures_d5",
+      "DII_index_futures_own_ratio",
+      "count9",
+      "earnings9",
+      "fund_surprise",
+      "reaction_mean"
+    ],
+    "derivatives": [
+      "log_har",
+      "log_duration",
+      "time_fraction",
+      "log_prefix_rate",
+      "hf_logrv",
+      "hf_logrv5",
+      "hf_logrv21",
+      "iv_prev",
+      "compression15",
+      "compression60",
+      "vol_ratio",
+      "bb_width",
+      "donchian_width",
+      "dwell_band",
+      "dist_extrema",
+      "opening_range_ratio",
+      "live_oi_pc",
+      "live_vol_pc",
+      "live_call_hhi",
+      "live_put_hhi",
+      "live_call_near_share",
+      "live_put_near_share",
+      "live_strength_call",
+      "live_strength_put"
+    ],
+    "direction": [
+      "ret5",
+      "ret15",
+      "prefix_return",
+      "trend_agreement",
+      "p_expansion",
+      "p_contraction",
+      "state_ret5",
+      "state_ret15"
+    ]
+  },
+  "shape_grid": [
+    0.8,
+    0.9,
+    1,
+    1.1,
+    1.2
+  ],
+  "state_rule": "PredictedHARexpansion >past60observation75th percentile in development, frozen full-development75th percentile in2026; no realized future state used",
+  "null_refinement": "Expansion and contraction are generated together by range-PIT inversion, preserving disjointness and the same protected HAR range law; refines the registered binary-PIT implementation without changing hypotheses or controls.",
+  "restrictions": "No code mutates any predecessor or operational system. Secondary studies do not inherit primary significance."
+}
