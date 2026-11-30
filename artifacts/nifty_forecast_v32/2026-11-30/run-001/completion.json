@@ -1,0 +1,44 @@
+{
+  "utc": "2026-11-30T12:51:30.023102+00:00",
+  "state": "COMPLETE \u2014 EXPOSED RETROSPECTIVE RESEARCH",
+  "hypotheses": 3,
+  "original_origins": {
+    "weekly": 265,
+    "monthly": 217
+  },
+  "case_counts": {
+    "static.csv.gz": 34632,
+    "conditional.csv.gz": 11544,
+    "highres-static.csv.gz": 173160,
+    "highres-conditional.csv.gz": 57720
+  },
+  "autopsy_parent_cases": 1924,
+  "autopsy_side_cases": 3848,
+  "primary_cells": 72,
+  "qualified": 0,
+  "candidate": "NO_CANDIDATE_QUALIFIES",
+  "null_worlds": 99,
+  "marginal_null_rows": 7920,
+  "joint_null_rows": 7920,
+  "independent_scores": 115440,
+  "max_score_error": 6.938893903907228e-16,
+  "exact_highres_parent_origins": 265,
+  "nested_scenarios": [
+    512,
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "predecessor_entries_unchanged": 6726,
+  "runtime_files_unchanged": 307,
+  "code_files_snapshotted": 131,
+  "agent_forecasts": 0,
+  "orders": 0,
+  "scheduler_changes": 0,
+  "figures_reviewed": [
+    "static.png",
+    "coverage.png",
+    "convergence.png"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "utc": "2026-11-30T12:37:58.395728+00:00",
+  "poisons": [
+    {
+      "parent": "Gaussian_EGARCH",
+      "clock": "1500",
+      "day": "2026-03-13",
+      "change": 0.0
+    },
+    {
+      "parent": "Gaussian_EGARCH",
+      "clock": "1500",
+      "day": "2026-06-30",
+      "change": 0.0
+    },
+    {
+      "parent": "Gaussian_EGARCH",
+      "clock": "1500",
+      "day": "2026-09-23",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1500",
+      "day": "2026-03-13",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1500",
+      "day": "2026-06-30",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1500",
+      "day": "2026-09-23",
+      "change": 0.0
+    },
+    {
+      "parent": "refreshed_Gaussian",
+      "clock": "1815",
+      "day": "2026-03-13",
+      "change": 0.0
+    },
+    {
+      "parent": "refreshed_Gaussian",
+      "clock": "1815",
+      "day": "2026-06-30",
+      "change": 0.0
+    },
+    {
+      "parent": "refreshed_Gaussian",
+      "clock": "1815",
+      "day": "2026-09-23",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1815",
+      "day": "2026-03-13",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1815",
+      "day": "2026-06-30",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1815",
+      "day": "2026-09-23",
+      "change": 0.0
+    }
+  ],
+  "duplicate_invariance": true,
+  "maturity_pass": true,
+  "clock_pass": true,
+  "max_sign_mean_error": 8.881784197001252e-16,
+  "max_B2_budget_error": 2.7755575615628914e-16,
+  "min_joint_weight": 0.0008244927110252
+}
