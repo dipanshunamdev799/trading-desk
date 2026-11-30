@@ -1,0 +1,250 @@
+{
+  "frozen_at_utc": "2026-11-26T05:22:17.921932+00:00",
+  "configurations": [
+    {
+      "model": "exact_v14",
+      "horizon": 5,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "verified core dry-run; actual09:10 cutoff missed",
+      "required_unverified_current_inputs": [],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    },
+    {
+      "model": "v18_corporate_native",
+      "horizon": 5,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "blocked; no approximate law emitted",
+      "required_unverified_current_inputs": [
+        "V18 current corporate/reaction state"
+      ],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    },
+    {
+      "model": "omit_latest_21_training_origins",
+      "horizon": 5,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "blocked; no approximate law emitted",
+      "required_unverified_current_inputs": [
+        "V18/V20 current corporate state"
+      ],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    },
+    {
+      "model": "anchor_asymmetry",
+      "horizon": 5,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "blocked; no approximate law emitted",
+      "required_unverified_current_inputs": [
+        "V20 current parent",
+        "V21 current stock/sector proxies"
+      ],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    },
+    {
+      "model": "exact_v14",
+      "horizon": 21,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "verified core dry-run; actual09:10 cutoff missed",
+      "required_unverified_current_inputs": [],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    },
+    {
+      "model": "v19_position_native",
+      "horizon": 21,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "blocked; no approximate law emitted",
+      "required_unverified_current_inputs": [
+        "V19 current participant/innovation state"
+      ],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    },
+    {
+      "model": "smooth5",
+      "horizon": 21,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "blocked; no approximate law emitted",
+      "required_unverified_current_inputs": [
+        "V19 current participant state",
+        "exact five-session design mean"
+      ],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    },
+    {
+      "model": "anchor_aggregate_position",
+      "horizon": 21,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "blocked; no approximate law emitted",
+      "required_unverified_current_inputs": [
+        "V20 smooth5 parent",
+        "V21 three-position-input correction"
+      ],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    },
+    {
+      "model": "V22 domestic correction",
+      "horizon": 5,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "blocked; no approximate law emitted",
+      "required_unverified_current_inputs": [
+        "current V21 weekly parent",
+        "current domestic residual state"
+      ],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    },
+    {
+      "model": "V22 foreign-tail mixture",
+      "horizon": 21,
+      "clock": "native_0910",
+      "input_cutoff": "08:55 IST",
+      "current_status": "blocked; no approximate law emitted",
+      "required_unverified_current_inputs": [
+        "current V21 monthly parent",
+        "fully matured foreign-tail state"
+      ],
+      "code_sources": [
+        {
+          "path": "research\\nifty_forecast_v24\\pipeline.py",
+          "sha256": "83c4c91973c5a00074b3ed8ccea020d7abfc3eeae496a579324b409b5fa7cbde"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\native_current.py",
+          "sha256": "49f0fa7a41509c8ee653c16f1aa622d41e9dfb132e26070a645e4a23d4511e91"
+        },
+        {
+          "path": "research\\nifty_forecast_v24\\monthly_current.py",
+          "sha256": "a2a2e0ebfec44cf758989bacf3cc8adbdbba6949a437838544fbd07de7dd05e7"
+        }
+      ]
+    }
+  ],
+  "v23_monthly_shape_and_sign": "Additional forward panel identifiers depend on the exact current V21 positioning law; blocked until it is verified.",
+  "interpretation": "The selected V14 weekly branch uses PH_NATIVE, and monthly uses NEUTRAL. V12 group-balanced expert is a separate audited branch, not a mathematical input to those two selected V14 cores.",
+  "scope": "Completed2025\u20132026 observations only; all late acquisitions remain dry-run sources.",
+  "orders": false
+}

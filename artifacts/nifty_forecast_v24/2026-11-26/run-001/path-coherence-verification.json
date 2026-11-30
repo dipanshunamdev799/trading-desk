@@ -1,0 +1,56 @@
+{
+  "verified_at_utc": "2026-11-26T05:00:18.286164+00:00",
+  "checks": [
+    {
+      "horizon": 5,
+      "generator": "india_independent_days",
+      "origins": 265,
+      "paths": 271360,
+      "valid_ohlc": true,
+      "normalized_weight_vectors": 1060
+    },
+    {
+      "horizon": 5,
+      "generator": "constant_vol_diffusion",
+      "origins": 265,
+      "paths": 271360,
+      "valid_ohlc": true,
+      "normalized_weight_vectors": 1060
+    },
+    {
+      "horizon": 5,
+      "generator": "student_t_gjr_same_anchor",
+      "origins": 265,
+      "paths": 271360,
+      "valid_ohlc": true,
+      "normalized_weight_vectors": 1060
+    },
+    {
+      "horizon": 21,
+      "generator": "india_independent_days",
+      "origins": 217,
+      "paths": 222208,
+      "valid_ohlc": true,
+      "normalized_weight_vectors": 868
+    },
+    {
+      "horizon": 21,
+      "generator": "constant_vol_diffusion",
+      "origins": 217,
+      "paths": 222208,
+      "valid_ohlc": true,
+      "normalized_weight_vectors": 868
+    },
+    {
+      "horizon": 21,
+      "generator": "student_t_gjr_same_anchor",
+      "origins": 217,
+      "paths": 222208,
+      "valid_ohlc": true,
+      "normalized_weight_vectors": 868
+    }
+  ],
+  "prefix_marginals": 5208,
+  "coherence": "Identical1024 complete ordered OHLC paths and one positive normalized weight vector induce every prefix, endpoint, RV, range, drawdown and passage probability.",
+  "monte_carlo": "512-vs1024 support sensitivity is conditional on one saved simulation; it is not a replacement for the preserved V23 independent1024/4096 two-seed exercise or data-source uncertainty."
+}

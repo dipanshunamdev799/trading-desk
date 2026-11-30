@@ -1,0 +1,24 @@
+{
+  "classification": "late current-data dry-run; never issued",
+  "generated_at_utc": "2026-11-26T04:55:56.264685+00:00",
+  "source_close": "2026-11-25",
+  "native_identifier": "V14/sign_shrinkage",
+  "p": 0.5560546875000001,
+  "mean": 0.0044630801820287735,
+  "variance": 0.0005724771239323882,
+  "notes": {
+    "kind": "sign_shrinkage",
+    "atm_horizon_sd": 0.023790501215410865,
+    "original_p": 0.580078125,
+    "sign_mass": 0.5560546875
+  },
+  "dependency_chain": [
+    "57 exact native features",
+    "November fixed phase mixture",
+    "exact step512 grid and moments",
+    "official lagged TRADE IV",
+    "exact replayed V14 formula"
+  ],
+  "remaining": "New V18+ overlays and monthly domestic inputs have separate gates; this verified weekly core does not certify them.",
+  "new_issues": 0
+}

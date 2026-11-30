@@ -1,0 +1,36 @@
+{
+  "classification": "current-data dry-run",
+  "requested_native_cutoff": "2026-11-26T09:10:00+05:30",
+  "checked_at_utc": "2026-11-26T05:22:17.887075+00:00",
+  "existing_verified_option_books": 5,
+  "source_credential_present": true,
+  "fresh_nse_opening": "Captured separately after the forecast cutoff and strictly excluded from its inputs",
+  "available_nodes": [
+    "official option books",
+    "verified cached GJR continuation",
+    "403x57 exact domestic input reconstruction",
+    "482 neutral grid replays",
+    "482 exact historical V14 laws",
+    "current weekly phase + nearest-IV V14",
+    "current monthly domestic178-origin/GJR V14"
+  ],
+  "verified_current_cores": [
+    {
+      "model": "weekly exact V14",
+      "receipt": "pipeline/current-v14-weekly-dry-run.json",
+      "sha256": "768b9af8051f71fb5f2ba54c83e3e4019a78e6a14fe588f63cfdca8f0c4c89d5"
+    },
+    {
+      "model": "monthly exact V14",
+      "receipt": "pipeline/current-v14-monthly-dry-run.json",
+      "sha256": "40ed9abc0ac6d64bc6f56e8783fb09d57d0d22649a811d48d9e5808c975eca8b"
+    }
+  ],
+  "missing_exact_dependencies": [
+    "Fresh timestamped corporate event/reaction feature matrix, exact V18/V20 re-fits and weekly V21 joint-proxy correction",
+    "Fresh complete positioning/innovation matrix and five-session smoothing, with exact V19/V20/V21 current replays",
+    "V22/V23 current parent overlays depend on those unverified current corrections"
+  ],
+  "status": "two exact V14 cores generated as late dry-runs; downstream native overlays remain blocked",
+  "new_issues": 0
+}

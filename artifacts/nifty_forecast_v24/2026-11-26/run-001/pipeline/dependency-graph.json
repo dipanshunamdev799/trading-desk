@@ -1,0 +1,205 @@
+{
+  "nodes": [
+    {
+      "id": "V12_PHASE",
+      "requires": [
+        "dated native feature row",
+        "frozen phase-calendar positions",
+        "phase outer/inner coefficient states",
+        "matured validation errors",
+        "historical fallback returns"
+      ],
+      "source": "research/nifty_forecast_v12/phase.py",
+      "state": "models/phase/*.joblib; laws/phase.npz",
+      "time": "Monthly fold fit; all labels before fold boundary",
+      "transform": "Five complete phase-law mixture with 65% residual / 35% history",
+      "replay": "Re-evaluate cached phase betas on archived feature rows; compare exact atom law",
+      "blocker": "Current complete native input matrix and its exact phase-state replay are required",
+      "current_status": "verified403x57 inputs and7 archived November phase forecasts; new weekly phase dry-run"
+    },
+    {
+      "id": "V12_GROUP",
+      "requires": [
+        "V12_STAT",
+        "V12_IV_SCALE",
+        "V12_JOINT_IV",
+        "V12_PHASE",
+        "V12_HIST"
+      ],
+      "source": "research/nifty_forecast_v12/ensemble.py",
+      "state": "ensemble-registry.json; fixed group weights",
+      "time": "Declared native decision and prior-session options",
+      "transform": "Group-balanced complete distribution mixture",
+      "replay": "Archived member atoms and exact fixed mixture",
+      "blocker": "Fresh component laws require verified market features",
+      "current_status": "current downstream input/recipe replay not certified"
+    },
+    {
+      "id": "V12_NEUTRAL",
+      "requires": [
+        "matured 2025+ return library",
+        "fixed neutral law configuration"
+      ],
+      "source": "research/nifty_forecast_v10/experiments.py",
+      "state": "neutral model configuration; law archive",
+      "time": "Only outcomes ending before original origin",
+      "transform": "Symmetric empirical law",
+      "replay": "Exact quantile and moment reconstruction",
+      "blocker": "Forward donor window and raw source references must be generated and checked",
+      "current_status": "verified482 historical512-point grids; two new neutral cores"
+    },
+    {
+      "id": "V13_GRID",
+      "requires": [
+        "V12_PHASE",
+        "V12_GROUP",
+        "V12_NEUTRAL"
+      ],
+      "source": "research/nifty_forecast_v13/volatility.py",
+      "state": "prior-endpoint-quantiles.npz",
+      "time": "V12 law must exist before native issue",
+      "transform": "512 fixed inverse-CDF points plus exact original arithmetic mean and SD",
+      "replay": "Quantiles and moments compared to original V12 atoms",
+      "blocker": "Fresh V12 laws; a historical lookup is insufficient",
+      "current_status": "verified selected phase/neutral branches; alternate group-balanced branch not refreshed"
+    },
+    {
+      "id": "V14_GJR",
+      "requires": [
+        "published cash returns since 2025",
+        "frozen monthly GJR parameters"
+      ],
+      "source": "research/nifty_forecast_v14/volatility.py",
+      "state": "process-fits.json; exact variance filter",
+      "time": "Reference cash close; fit_first >= 2025-01-01",
+      "transform": "Student GJR variance recurrence, annualized horizon RMS",
+      "replay": "Replay original November variance curves then append certified post-freeze returns",
+      "blocker": "Core cached risk continuation already available; latest closed-session receipts still required",
+      "current_status": "verified original monthly fit/filter continuation throughNovember25"
+    },
+    {
+      "id": "V14_NATIVE",
+      "requires": [
+        "V13_GRID",
+        "V14_GJR",
+        "prior official option ATM/term state",
+        "dated domestic inputs for monthly"
+      ],
+      "source": "research/nifty_forecast_v14/endpoint.py",
+      "state": "178 matured-origin monthly Ridge; weekly sign-shrink formula",
+      "time": "08:55 input snapshot, 09:10 issue",
+      "transform": "Weekly fixed 70/30 sign shrink; monthly domestic location with GJR scale",
+      "replay": "Independent forecast-only engine reconstructs all 482 archived native laws",
+      "blocker": "Current V12 grid and exact domestic feature row not restored by risk availability alone",
+      "current_status": "verified482 original laws and two exact current V14 core dry-runs"
+    },
+    {
+      "id": "V18",
+      "requires": [
+        "V14_NATIVE",
+        "eligible timed issuer announcements",
+        "completed corporate price reactions",
+        "earlier mature parent errors"
+      ],
+      "source": "research/nifty_forecast_v18/forecast.py",
+      "state": "frozen event feature and residual recipe",
+      "time": "Issuer publication and reaction eligibility <=08:55",
+      "transform": "Bounded chronological corporate residual correction",
+      "replay": "Recompute correction on matched parent and original errors",
+      "blocker": "Current corporate state and fresh exact V14 law",
+      "current_status": "current downstream input/recipe replay not certified"
+    },
+    {
+      "id": "V19",
+      "requires": [
+        "V14_NATIVE",
+        "eligible participant OI/volume and positioning history"
+      ],
+      "source": "research/nifty_forecast_v19/forecast.py",
+      "state": "positioning matrices and earlier residual fits",
+      "time": "Declared 08:15 report allowance; 08:55 snapshot",
+      "transform": "Aggregate positioning log-location correction",
+      "replay": "Actual prior source availability and exact residual-training cut",
+      "blocker": "Fresh exact V14 plus consecutive positioning history",
+      "current_status": "current downstream input/recipe replay not certified"
+    },
+    {
+      "id": "V20",
+      "requires": [
+        "V18",
+        "V19",
+        "V14_NATIVE",
+        "calendar-aware prior errors and participant lags"
+      ],
+      "source": "research/nifty_forecast_v20/native.py",
+      "state": "omit latest 21; eight-day embargo; smooth5 settings",
+      "time": "Same native 09:10 issue; past labels strictly ended",
+      "transform": "Re-fit fixed residual design with exact omissions or smoothed inputs",
+      "replay": "Exact shifts and complete law against native-mechanism cases",
+      "blocker": "Upstream current laws and dated residual state",
+      "current_status": "current downstream input/recipe replay not certified"
+    },
+    {
+      "id": "V21",
+      "requires": [
+        "V20",
+        "guarded constituent weights",
+        "current stock/sector forecast proxies"
+      ],
+      "source": "research/nifty_forecast_v21/joint.py",
+      "state": "joint proxy and chronological anchor corrections",
+      "time": "Proxy inputs <=08:55; no realized future constituent contributions",
+      "transform": "Weekly asymmetry or monthly aggregate positioning correction",
+      "replay": "Exact proxy construction and earlier-only error head",
+      "blocker": "Fresh constituent/proxy state and native anchors",
+      "current_status": "current downstream input/recipe replay not certified"
+    },
+    {
+      "id": "V22",
+      "requires": [
+        "V21",
+        "V20",
+        "domestic residual inputs",
+        "mature foreign tail donors"
+      ],
+      "source": "research/nifty_forecast_v22/india.py",
+      "state": "140 mature cases; fixed residual and 12% foreign-tail law mixture",
+      "time": "Foreign/local targets fully mature by 08:55 snapshot",
+      "transform": "Domestic correction and complete-law tail mixture",
+      "replay": "Same donors, mapping, coefficients and native parents",
+      "blocker": "Fresh exact parents plus current domestic/foreign state",
+      "current_status": "current downstream input/recipe replay not certified"
+    },
+    {
+      "id": "V23",
+      "requires": [
+        "V21",
+        "V22",
+        "eligible domestic return library"
+      ],
+      "source": "research/nifty_forecast_v23/forecast.py",
+      "state": "Fixed median/IDR mapping; original sign-mass projection",
+      "time": "Native parent available at 09:10",
+      "transform": "Shape replacement or reweight original parent atoms",
+      "replay": "Exact shape law, positive mass and parent conditional shapes",
+      "blocker": "Fresh exact positioning parent; donor-only availability does not suffice",
+      "current_status": "current downstream input/recipe replay not certified"
+    },
+    {
+      "id": "V24_CALIBRATION",
+      "requires": [
+        "V21",
+        "earlier matured probability forecasts",
+        "frozen V24 calibrator"
+      ],
+      "source": "research/nifty_forecast_v24/calibration.py",
+      "state": "Frozen causal logistic/Beta configuration and data cut",
+      "time": "No evaluation-wide positive frequency; labels ended before snapshot",
+      "transform": "Coherent sign KL projection with zero support guard",
+      "replay": "All calibration coefficients and complete laws archived",
+      "blocker": "Do not promote a new retrospective variant without forward panel qualification",
+      "current_status": "current downstream input/recipe replay not certified"
+    }
+  ],
+  "checked_at_utc": "2026-11-26T05:22:17.897642+00:00"
+}

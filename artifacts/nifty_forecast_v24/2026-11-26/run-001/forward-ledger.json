@@ -1,0 +1,171 @@
+{
+  "checked_at_utc": "2026-11-26T05:01:03.344339+00:00",
+  "preserved_issues": 17,
+  "legacy_and_v19_v20_count": 13,
+  "genuine_v23_count": 4,
+  "predecessor_ledger_sha256": "abf6156f65872e0a91be547cfa522e6bba7fa23825e0bdcf0f39b757e10cab43",
+  "preserved_v23_issue_laws": [
+    {
+      "model": "V22_architecture_india_monthly_path",
+      "issue_sha256": "e5d175e5280f6502d1b67f5017f00dd05188d45b69de0601d5becdcc72cc8b9a",
+      "law": "forward/laws/V22_architecture_india_monthly_path.npz",
+      "law_sha256": "3e7672ac8ef8ad290bf0eedd74c11455b65736bd86bc26a2766a1338307a32d9"
+    },
+    {
+      "model": "V22_architecture_mixed_monthly_path",
+      "issue_sha256": "75d091f50dd23f710c6ab7a5786ca9da3fecd09f28ba8852ddf5006fc7d1ca90",
+      "law": "forward/laws/V22_architecture_mixed_monthly_path.npz",
+      "law_sha256": "33babe398663e9f59675db6b3160264a0a8d6f6cae6ea03bb22184e56387108b"
+    },
+    {
+      "model": "V14_GJR_state_continuation_risk_21",
+      "issue_sha256": "b43bd7c38395c1ff16a3533551dcff3b4f84d5e624eb6ef18bd2c01b1a4ada0a",
+      "law": "forward/laws/V14_GJR_state_continuation_risk_21.npz",
+      "law_sha256": "4e2b0df75921e4cdb29bd948ce9662d89b8718d46e7a3d1a8f7d533bfc570164"
+    },
+    {
+      "model": "V17_GIFT_0855_anchored_opening_gap",
+      "issue_sha256": "383d3fbef358d511115610fe41e5cfebdb4ecf0d970e342876a672759007f2d6",
+      "law": "forward/laws/V17_GIFT_0855_anchored_opening_gap.npz",
+      "law_sha256": "fd3e9dc69e699371a31f237179888ebfd2a62453508d487d055296e91eaa8a2c"
+    }
+  ],
+  "settlements": [
+    {
+      "model": "V17_GIFT_0855_anchored_opening_gap",
+      "classification": "genuine original 08:55 forecast; opening outcome only",
+      "issued_at": "2026-11-26T08:55:00.155337+05:30",
+      "decision_cutoff": "2026-11-26T08:55:00+05:30",
+      "target_sessions": [
+        "2026-11-26"
+      ],
+      "reference_close": 25819.25,
+      "realized_open": 25873.2,
+      "realized_gap": 0.002089526225587557,
+      "verified_source": {
+        "day": "2026-11-26",
+        "open": 25873.2,
+        "source_timestamp": "2026-11-26T10:30:00+05:30",
+        "receipt": {
+          "url": "https://www.nseindia.com/api/allIndices",
+          "sent_at_utc": "2026-11-26T05:01:02.894083+00:00",
+          "status": 200,
+          "received_at_utc": "2026-11-26T05:01:02.944937+00:00",
+          "server_date": "Thu, 26 Nov 2026 05:01:03 GMT",
+          "file": "forward\\raw\\nse-all-indices-050102944959.json",
+          "sha256": "84fc03d50eab3f5df34c3d131e619045f09c2bef1c28561f2247da648866d420"
+        }
+      },
+      "recorded_at_utc": "2026-11-26T05:01:03.340821+00:00",
+      "original_law_sha256": "fd3e9dc69e699371a31f237179888ebfd2a62453508d487d055296e91eaa8a2c",
+      "actual": 0.002089526225587557,
+      "p": 0.921875,
+      "mean": 0.003427850596729593,
+      "median": 0.0037280400065214454,
+      "var": 5.637838739309603e-06,
+      "brier": 0.006103515625,
+      "crps": 0.0009712628329822301,
+      "log_loss": 0.0813456394539524,
+      "correct": 1,
+      "mae": 0.001338324371142036,
+      "squared_error": 1.7911121223927262e-06,
+      "width80": 0.0058764355494732535,
+      "cover80": 1,
+      "interval80": 0.0058764355494732535,
+      "miss_low80": 0,
+      "miss_high80": 0,
+      "pinball": 0.00027285085649193786,
+      "quantile_low_loss": 0.00016770983366645406,
+      "quantile_high_loss": 0.0002241383796918306,
+      "p_tail_down": 0.0,
+      "p_tail_up": 0.0,
+      "tail_down_brier": 0.0,
+      "tail_up_brier": 0.0,
+      "tail_miss": 0,
+      "pit": 0.21875,
+      "pit_left": 0.21875,
+      "pit_right": 0.21875,
+      "lower_tail_mass": 0.09302325581395349,
+      "upper_tail_mass": 0.09302325581395349,
+      "q1": -0.003137902648874342,
+      "q2p5": -0.002697732486858746,
+      "q5": -0.0012646704477415238,
+      "q10": 0.0002720334534947371,
+      "q25": 0.0022502017404938328,
+      "q50": 0.0037280400065214454,
+      "q75": 0.004909815027040373,
+      "q90": 0.006148469002967991,
+      "q95": 0.006572293819424165,
+      "q97p5": 0.007728216068625358,
+      "q99": 0.008500418572000526,
+      "magnitude_mae": 0.001632947672054812
+    }
+  ],
+  "new_issues": [],
+  "native_missed_cutoff": [
+    {
+      "model": "exact_v14",
+      "horizon": 5,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    },
+    {
+      "model": "v18_corporate_native",
+      "horizon": 5,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    },
+    {
+      "model": "omit_latest_21_training_origins",
+      "horizon": 5,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    },
+    {
+      "model": "anchor_asymmetry",
+      "horizon": 5,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    },
+    {
+      "model": "exact_v14",
+      "horizon": 21,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    },
+    {
+      "model": "v19_position_native",
+      "horizon": 21,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    },
+    {
+      "model": "smooth5",
+      "horizon": 21,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    },
+    {
+      "model": "anchor_aggregate_position",
+      "horizon": 21,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    },
+    {
+      "model": "V22 domestic correction",
+      "horizon": 5,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    },
+    {
+      "model": "V22 foreign-tail mixture",
+      "horizon": 21,
+      "cutoff": "2026-11-26T09:10:00+05:30",
+      "status": "missed before V24 research began; no backdated forecast"
+    }
+  ],
+  "legacy_november26": "Pending close and original 18:00 IST outcome guard; opening settlement does not mature V5 weekly forecasts.",
+  "opening_settlement_status": "resolved from official current-session opening mark",
+  "maximum_authorized_target": "2026-12-31",
+  "orders_used": 0
+}

@@ -1,0 +1,119 @@
+{
+  "checked_at_utc": "2026-11-26T04:55:56.248385+00:00",
+  "historical_checks": [
+    {
+      "source_day": "2026-11-17",
+      "expiry": "2026-11-23",
+      "atm_iv_difference": 8.326672684688674e-17
+    },
+    {
+      "source_day": "2026-11-17",
+      "expiry": "2026-12-01",
+      "atm_iv_difference": 8.326672684688674e-17
+    },
+    {
+      "source_day": "2026-11-17",
+      "expiry": "2026-12-08",
+      "atm_iv_difference": 5.551115123125783e-17
+    },
+    {
+      "source_day": "2026-11-17",
+      "expiry": "2026-12-15",
+      "atm_iv_difference": 8.326672684688674e-17
+    },
+    {
+      "source_day": "2026-11-17",
+      "expiry": "2026-12-29",
+      "atm_iv_difference": 0.0
+    }
+  ],
+  "source_day": "2026-11-23",
+  "reference_close_day": "2026-11-25",
+  "hypothetical_issue": "2026-11-26T09:10:00+05:30",
+  "target_session": "2026-12-02",
+  "target_dte_at_source": 9,
+  "iv_nearest": 0.16889580392435888,
+  "selected_expiry": "2026-12-01",
+  "iv_bracket": 0.16827805224025616,
+  "lower_expiry": "2026-12-01",
+  "upper_expiry": "2026-12-08",
+  "alignment_status": "interpolated",
+  "historical_alignment_checks": [
+    {
+      "horizon": 5,
+      "origin": "2025-04-02",
+      "nearest_error": 0.0,
+      "bracket_error": 0.0
+    },
+    {
+      "horizon": 5,
+      "origin": "2025-07-22",
+      "nearest_error": 0.0,
+      "bracket_error": -1.176836406102666e-14
+    },
+    {
+      "horizon": 5,
+      "origin": "2025-11-11",
+      "nearest_error": 0.0,
+      "bracket_error": 0.0
+    },
+    {
+      "horizon": 5,
+      "origin": "2026-02-26",
+      "nearest_error": 0.0,
+      "bracket_error": -5.648259637780484e-15
+    },
+    {
+      "horizon": 5,
+      "origin": "2026-06-22",
+      "nearest_error": 0.0,
+      "bracket_error": 0.0
+    },
+    {
+      "horizon": 5,
+      "origin": "2026-10-08",
+      "nearest_error": 0.0,
+      "bracket_error": -1.4516166046973922e-14
+    },
+    {
+      "horizon": 21,
+      "origin": "2025-04-02",
+      "nearest_error": 0.0,
+      "bracket_error": -2.0539125955565396e-15
+    },
+    {
+      "horizon": 21,
+      "origin": "2025-07-22",
+      "nearest_error": 0.0,
+      "bracket_error": 0.0
+    },
+    {
+      "horizon": 21,
+      "origin": "2025-11-11",
+      "nearest_error": 0.0,
+      "bracket_error": -2.373101715136272e-15
+    },
+    {
+      "horizon": 21,
+      "origin": "2026-02-26",
+      "nearest_error": 0.0,
+      "bracket_error": -2.1649348980190553e-15
+    },
+    {
+      "horizon": 21,
+      "origin": "2026-06-22",
+      "nearest_error": 0.0,
+      "bracket_error": -3.552713678800501e-15
+    },
+    {
+      "horizon": 21,
+      "origin": "2026-10-08",
+      "nearest_error": 0.0,
+      "bracket_error": -2.4702462297909733e-15
+    }
+  ],
+  "source_file": "artifacts\\nifty_forecast_v23\\2026-11-26\\run-001\\forward\\native-inputs\\NIFTY-FO-2026-11-23.csv.gz",
+  "source_sha256": "4e3b6ecc31119d3f7703f7a6abe7a1cd60d2c44192c142413af868f826a358ce",
+  "policy": "Exact inherited TRADE curve, lag ONE source session before reference-close day. Weekly iv_nearest is nearest expiry ATM; monthly iv_bracket interpolates total variance. Acquired source time is not backdated.",
+  "new_issues": 0
+}

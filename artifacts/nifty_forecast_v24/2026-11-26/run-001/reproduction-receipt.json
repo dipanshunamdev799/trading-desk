@@ -1,0 +1,26 @@
+{
+  "replayed_v23_laws": 49062,
+  "replayed_matched_expert_laws": 27911,
+  "maximum_differences": {
+    "mass": 8.881784197001252e-16,
+    "p": 1.1102230246251565e-16,
+    "mean": 1.1102230246251565e-16,
+    "crps": 1.942890293094024e-16,
+    "brier": 1.1102230246251565e-16
+  },
+  "matched_maximum_differences": {
+    "mass": 8.881784197001252e-16,
+    "p": 1.1102230246251565e-16,
+    "mean": 1.0408340855860843e-16,
+    "crps": 1.942890293094024e-16,
+    "brier": 1.1102230246251565e-16
+  },
+  "source_hashes": 480,
+  "checkout_line_ending_conversions": 52,
+  "complete_benchmark_laws": 5832,
+  "attribution_formula": "For error e=p-y and change d=p_new-p: gain=-2 E[e] E[d]-(E[d])^2 -2 Cov(e,d)-Var(d), ddof=0.",
+  "coefficient": "No evaluation-sample base rate enters any earlier forecast. This decomposition is hindsight attribution only.",
+  "prior_source_scripts": 20,
+  "prior_reports": 18,
+  "all_predecessor_writers_invoked": false
+}

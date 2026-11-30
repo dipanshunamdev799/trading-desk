@@ -1,0 +1,27 @@
+{
+  "registered_at_utc": "2026-11-26T04:51:44.770438+00:00",
+  "hypothesis": "H10",
+  "horizon": 21,
+  "replicates": 39,
+  "family": [
+    "expanding",
+    "rolling126",
+    "symmetric",
+    "volatility_state"
+  ],
+  "representations": "Each selected shape probability is imposed by exact sign I-projection on the fixed original parent atoms; shape and reweighted representations have identical Brier and are not counted as independent trials.",
+  "selection": "At each origin select among four shape laws by mean Brier on at most126 earlier fully matured forecasts; minimum30; otherwise expanding shape.",
+  "null": "Permute contiguous21-session blocks of the observed 2025+ domestic one-day log-return series, without replacement; recompute every overlapping21-session label and donor return. Keep original dates, maturation schedule and parent laws fixed. Refit four shapes and two causal calibrators, then repeat past-only selection in each synthetic world.",
+  "statistics": [
+    "maximum full-panel shape Brier gain versus causal intercept",
+    "past-only selected shape/sign Brier gain versus causal intercept"
+  ],
+  "limitations": "Bounded counterfactual stationary-block reference, not exact randomization under market nonstationarity. Inherited parent fits are held fixed. Does not redo V1-V23 feature/model search, does not cover the full24 mapping variants, and cannot establish independent significance.",
+  "seed": 242166,
+  "training_episode_deletions": [
+    "2026-01",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+  ]
+}

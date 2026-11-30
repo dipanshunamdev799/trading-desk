@@ -1,0 +1,19 @@
+{
+  "classification": "current-data dry-run",
+  "requested_native_cutoff": "2026-11-26T09:10:00+05:30",
+  "checked_at_utc": "2026-11-26T04:39:39.228290+00:00",
+  "existing_verified_option_books": 5,
+  "source_credential_present": false,
+  "fresh_nse_opening": "Captured separately after the forecast cutoff and strictly excluded from its inputs",
+  "available_nodes": [
+    "prior official option books",
+    "V23 verified cached GJR continuation"
+  ],
+  "missing_exact_dependencies": [
+    "Fresh verified V12 native feature matrix / phase mixture and neutral grids",
+    "Current exact domestic and constituent forecast proxies",
+    "Complete dated corporate and smoothed positioning inputs"
+  ],
+  "status": "blocked; no approximate native law emitted",
+  "new_issues": 0
+}

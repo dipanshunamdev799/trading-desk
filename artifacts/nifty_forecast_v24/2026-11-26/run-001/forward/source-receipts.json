@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-11-26T05:01:03.341126+00:00",
+  "has_readonly_market_credential": true,
+  "receipts": [
+    {
+      "url": "https://www.nseindia.com/api/allIndices",
+      "sent_at_utc": "2026-11-26T05:01:02.894083+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:01:02.944937+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:01:03 GMT",
+      "file": "forward\\raw\\nse-all-indices-050102944959.json",
+      "sha256": "84fc03d50eab3f5df34c3d131e619045f09c2bef1c28561f2247da648866d420"
+    },
+    {
+      "url": "https://api.upstox.com/v2/market-quote/quotes?instrument_key=NSE_INDEX%7CNifty%2050",
+      "sent_at_utc": "2026-11-26T05:01:02.952455+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:01:03.337058+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:01:03 GMT",
+      "file": "forward\\raw\\upstox-nifty-quote-050103337080.json",
+      "sha256": "d31f73f2a53c227639fbf0a5f9b0c1dd13841e300553140b5f325b0ca0845a1e"
+    }
+  ],
+  "official_open": {
+    "day": "2026-11-26",
+    "open": 25873.2,
+    "source_timestamp": "2026-11-26T10:30:00+05:30",
+    "receipt": {
+      "url": "https://www.nseindia.com/api/allIndices",
+      "sent_at_utc": "2026-11-26T05:01:02.894083+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:01:02.944937+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:01:03 GMT",
+      "file": "forward\\raw\\nse-all-indices-050102944959.json",
+      "sha256": "84fc03d50eab3f5df34c3d131e619045f09c2bef1c28561f2247da648866d420"
+    }
+  },
+  "broker_open": {
+    "open": 25873.2,
+    "timestamp": "2026-11-26T10:31:03.466+05:30",
+    "receipt": {
+      "url": "https://api.upstox.com/v2/market-quote/quotes?instrument_key=NSE_INDEX%7CNifty%2050",
+      "sent_at_utc": "2026-11-26T05:01:02.952455+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:01:03.337058+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:01:03 GMT",
+      "file": "forward\\raw\\upstox-nifty-quote-050103337080.json",
+      "sha256": "d31f73f2a53c227639fbf0a5f9b0c1dd13841e300553140b5f325b0ca0845a1e"
+    }
+  }
+}
