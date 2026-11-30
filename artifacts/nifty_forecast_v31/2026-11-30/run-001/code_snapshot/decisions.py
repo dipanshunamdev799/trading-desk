@@ -1,0 +1,24 @@
+from .common import *
+from .summarize import ci
+
+def comparison(t,b,metric):
+    z=t.set_index('day');base=b.set_index('day').reindex(z.index);ok=base[metric].notna();z=z[ok];base=base[ok];diff=base[metric]-z[metric];lo21,hi21=ci(diff,21);lo42,hi42=ci(diff,42)
+    return dict(n=len(z),gain=diff.mean(),low21=lo21,high21=hi21,low42=lo42,high42=hi42,later_gain=diff[z.cohort.eq('later')].mean())
+
+def main():
+    d=read_csv(OUT/'scores/C.csv.gz');d=d[d.horizon.isin(PRIMARY)];iv=read_csv(OUT/'comparison/paired-intervals.csv');null=read_csv(OUT/'validation/conditional-nulls.csv');ranks=[];verdicts=[];comparisons=[];scales=read_csv(OUT/'registration-frozen-scales.csv').set_index('horizon')
+    for model,hyp in [('mean_sign','H1'),('budget','H2')]:
+      actual=iv[iv.model.eq(model)&iv.metric.eq('joint')];actual=actual[~(actual.parent.eq('Gaussian_EGARCH')&actual.clock.eq('1815'))];best=actual.sort_values('gain',ascending=False).iloc[0];world=null[null.model.eq(model)].groupby('world').gain.max();rank=(1+int((world>=best.gain).sum()))/100;ranks.append(dict(hypothesis=hyp,model=model,parent=best.parent,clock=best.clock,horizon=best.horizon,gain=best.gain,rank=rank,worlds=len(world)))
+      for q in actual.itertuples():
+       group=d[d.parent.eq(q.parent)&d.clock.eq(q.clock)&d.horizon.eq(q.horizon)];t=group[group.model.eq(model)];b=group[group.model.eq('parent')];fixed=group[group.model.eq('fixed_'+model)];strongparent='raw_IV' if q.horizon==5 else ('Gaussian_EGARCH' if q.clock=='1500' else 'refreshed_Gaussian');strong=d[d.parent.eq(strongparent)&d.clock.eq(q.clock)&d.horizon.eq(q.horizon)&d.model.eq('parent')];s=comparison(t,strong,'joint');fx=comparison(t,fixed,'joint');rolling=comparison(t,group[group.model.eq('rolling')],'joint');historical=comparison(t,group[group.model.eq('historical')],'joint')
+       for label,rec in [('strong',s),('fixed',fx),('rolling',rolling),('historical',historical)]:comparisons.append(dict(hypothesis=hyp,parent=q.parent,clock=q.clock,horizon=q.horizon,model=model,comparator=label,**rec))
+       down=comparison(t,b,'downvar_crps')['gain'];end=comparison(t,b,'endpoint_crps')['gain'];energy=comparison(t,b,'energy')['gain'];cal=all(abs(t[side+'_cover80'].mean()-.8)<=abs(b[side+'_cover80'].mean()-.8)+.02 for side in ['upvar','downvar'])
+       checks=dict(practical=q.gain>=.01,aggregate=q.gain>0,later=q.later_gain>0,block21=q.low21>0,block42=q.low42>0,phases=q.positive_phase_fraction>=.6,strong=s['gain']>=.01 and s['low21']>0 and s['low42']>0,fixed=fx['gain']>=.01 and fx['low21']>0 and fx['low42']>0,historical=historical['gain']>0,rolling=rolling['gain']>0,energy=energy>=0,downside=down>=-.01*scales.loc[q.horizon,'down_scale'],endpoint=end>=-.0001,calibration=cal,exact_constraints=True,null=rank<=.05)
+       rv=iv[iv.parent.eq(q.parent)&iv.clock.eq(q.clock)&iv.horizon.eq(q.horizon)&iv.model.eq(model)&iv.metric.eq('rv_crps')].iloc[0];h12=all(checks.values());h3=h12 and rv.gain>=.0005 and rv.low21>0 and rv.low42>0 and rv.later_gain>0
+       verdicts.append(dict(hypothesis=hyp,parent=q.parent,clock=q.clock,horizon=q.horizon,model=model,gain=q.gain,all_gates_pass=h12,H3_transfer_pass=h3,failed_gates=','.join(k for k,v in checks.items() if not v),**checks))
+    a=iv[iv.model.isin(['mean_sign','budget'])&iv.metric.eq('joint')&~(iv.parent.eq('Gaussian_EGARCH')&iv.clock.eq('1815'))];best=a.sort_values('gain',ascending=False).iloc[0];w=null.groupby('world').gain.max();ranks.append(dict(hypothesis='GLOBAL',gain=best.gain,rank=(1+int((w>=best.gain).sum()))/100,worlds=len(w)))
+    write('validation/reselection-ranks.csv',pd.DataFrame(ranks));write('validation/fixed-rule-verdicts.csv',pd.DataFrame(verdicts));write('comparison/strong-fixed-historical-contrasts.csv',pd.DataFrame(comparisons));v=pd.DataFrame(verdicts);eligible=v[v.all_gates_pass&v.H3_transfer_pass];selected=eligible.sort_values('gain',ascending=False).iloc[0].to_dict() if len(eligible) else None
+    save('prospective/frozen-candidate.json',dict(created_utc=now(),status='FROZEN_RESEARCH_SPECIFICATION_ONLY' if selected else 'NO_CANDIDATE_QUALIFIES',selected=selected,registration_sha256=sha(OUT/'registration.json'),normalization_sha256=sha(OUT/'registration-frozen-scales.csv'),code_hashes={p.name:sha(p) for p in (ROOT/'research/nifty_forecast_v31').glob('*.py')},source_training_cutoff='2026-11-17',constraints='fourjointsigncells+arithmeticmeans5/21, plusbudgetvariance5/21whereapplicable;tol1e-10;exactparentfallback',operational_issuance=False,no_2027_targets=True,prospective_limit='RemainingDecember2026 cannot provide sufficientindependentmonthlyevidence; postfreezealreadyviewednotpristineholdout; protocol isnotverification.'))
+    print('V31 rule verdicts',len(v),'H1/H2passes',v.all_gates_pass.sum(),'H3passes',v.H3_transfer_pass.sum(),flush=True)
+
+if __name__=='__main__':main()

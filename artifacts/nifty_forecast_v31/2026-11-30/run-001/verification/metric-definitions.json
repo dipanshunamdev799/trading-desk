@@ -1,0 +1,15 @@
+{
+  "daily_return": "Log(close_t/close_t-1); primaryCusesnext5or21fullsessions, excludesorigin",
+  "raw_semivariance": "U=sum(max(r,0)^2), D=sum(min(r,0)^2), V=U+D; scoredannualizedunit252/h times rawsum; rawsumcolumnsalsosaved",
+  "RV": "sqrt(252/h*sum(r^2)), distinctfromtotalvariance",
+  "endpoint": "exp(sumdailylogreturns)-1; exactarithmeticmeanconstraintsat5/21",
+  "share": "D/(U+D); nozero-total-varianceobservedtargetsinevaluationscope; numericaldenominatorfloor1e-15",
+  "range": "exp(maxfutureloghigh-minfutureloglow)-1, high/lowratio",
+  "upward": "exp(maxfutureloghigh)-1 relativeinitialreference. Signedmaximumfuturehighreturn; canbenegativeifallfuturehighsbelowinitial. Nottrough-to-peakrunup.",
+  "drawdown": "OHLCupperenvelope max(1-exp(low_t-runningmaxhigh_t)); withinbarhigh-before-lowunknown. SeparateclosegridDDincludesinitialreferenceandisexactlowerbound.",
+  "probability": "Jointscenario probabilities; primarypreservationat5/21only, notallsecondaryhorizons",
+  "quantiles": "WeightedleftinverseCDF;5/95pinball;80%interval10/90. PITisrightCDF, includesdiscretemasses; noIIDuniformitytest",
+  "energy": "ExactweightedempiricalE||X-y||-.5E||X-Xprime||, normalizedbyfrozentrainingsidescales",
+  "A_B": "Retainedconceptuallyonly; noV31leaderboardcombinescurrentobservedoutcomeswithC",
+  "no_intrabar_order_invented": true
+}

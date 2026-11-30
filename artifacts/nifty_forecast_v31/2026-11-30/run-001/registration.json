@@ -1,0 +1,70 @@
+{
+  "registered_utc": "2026-11-30T11:32:38.648947+00:00",
+  "primary_hypotheses": [
+    {
+      "id": "H1",
+      "prior": "V24\u201326 shape/sign constraints; V30 H5 changes paths with sign masses fixed but arithmetic means unconstrained; V30 H6 tail tilt is not semivariance allocation",
+      "new": "One affine probability tilt toward downside share, orthogonal to joint sign-cell masses and arithmetic means at5/21; compare same signal under nested constraints"
+    },
+    {
+      "id": "H2",
+      "prior": "V30 sign/mean-preserving tail weights did not fix expected variance; flat/historical term controls fixed time allocation budget",
+      "new": "Additional exact expected variance constraints at5/21 isolate upside/downside allocation, not total risk level"
+    },
+    {
+      "id": "H3",
+      "prior": "V30 upside lead trades against downside, no qualified candidate; completed Gaussian stronger monthly control",
+      "new": "Conditional transfer gate after H1/H2 only; total RV practical gain .0005, endpoint/downside/calibration protected; secondary tails cannot select candidate"
+    }
+  ],
+  "scope": [
+    "2025-01-01",
+    "2026-11-17"
+  ],
+  "population": "Original265weekly/217monthly; originalearly/later;15:00eligible263/217;18:15265/217. PrimaryCnextfullsessionsi+1..i+h. No2027.",
+  "construction": "Single primary bounded affine scenario reweighting. stat=down21/(down21+up21)-.5. Orthogonally residualize onto four joint5/21 sign indicators and standardized arithmetic endpoint returns5/21; budget version adds expected annualized variance5/21. Normalize residual by maxabs. w=(1+gamma*t)/N, |gamma|<=.5. Rank-deficient SVD projection allowed, no relaxed moments; residual infeasible or tolerance failure -> exactparentfallback. Support/OHLC unchanged.",
+  "constraints": {
+    "sign_cells": 1e-10,
+    "arithmetic_means": 1e-10,
+    "expected_variance": 1e-10,
+    "minimum_weight_ratio": 0.5
+  },
+  "features": [
+    "past21 daily downside variance share minus .5, excludes current session at both clocks",
+    "signed known_move squared / trailing_sigma squared, clipped[-4,4], snapshot cutoff14:59 at15 or current completed18:00 eligible at18:15",
+    "inherited asof08:55 iv_skew; no fresh intraday optionquotes"
+  ],
+  "head": "One shared C21 downside-share residual head per parent/clock. Ridge125 incl intercept regularization as inherited V29; training-only robust transform, halfshrink. Min40 matured originalparent forecastcases, max252. gamma=.5*tanh(.5*predictedshare_residual/max(direction_share_slope,.01)). No hyperparameter/feature search. Same prediction used in signonly,mean/sign,budget controls. Fallback parent until40. Fit labels mature18:00; origin<decisionday.",
+  "normalization": "Before any scoring, freeze per-horizon up/down scales as median annualized semivariance of all full2025 windows ending by2025-09-30, floor1e-6; every evaluation origin starts after this. Same scales across parent/clock/model. Primary joint=.5*(upCRPS/upscale+downCRPS/downscale). Energy uses Euclidean distance on same normalized pair.",
+  "practical": {
+    "joint_score": 0.01,
+    "energy": 0.01,
+    "marginal_semivariance": "1% of frozen side scale; rawthreshold saved before fit",
+    "rv_crps": 0.0005,
+    "endpoint_crps": 0.0001
+  },
+  "parents": "15:00 exactV30Gaussian and rawIVCpaths;18:15 exactordinaryrefreshedGaussian plusrawIV. StaleGaussian18 retained exploratory. Each candidate must also beat strongest eligible alternative parent on same dates (rawIVweekly;Gaussianmonthly,refreshedat18).",
+  "arms": [
+    "parent",
+    "V30_sign_asymmetry_replay",
+    "V30_unconstrained_transform_engineering",
+    "sign_only",
+    "mean_sign",
+    "budget",
+    "fixed_mean_sign_gamma+.25",
+    "fixed_budget_gamma+.25",
+    "historical_mean_sign_allmatured",
+    "rolling_mean_sign_last60matured",
+    "random_timing_mean_sign_frommaturedpast",
+    "symmetric_mirror_secondary",
+    "shareonly_symmetric/historical/rolling_secondary"
+  ],
+  "acceptance": "ForH1mean_sign/H2budget: jointgain>=.01,aggregate/laterpositive,both21/42circularblock95%lowerbounds>0,>=60%phasespositive; beat strongesteligibleotherparent and fixedownconstraintgamma+.25 with practicaljointgain and positive21/42lowerbounds; beat historicalrollingallocation on jointpointscore; energy nonworse; downsideCRPSdeterioration<=1%frozenscale;endpointCRPSdeterioration<=.0001;80%sidecoverageabsoluteerror mayworsen<=.02; sign/mean exact andbudgetexactwhereapplicable; conditionalreselectionrank<=.05. H3onlyafterH1/H2pass:RVgain>=.0005,bothblocklowerbounds>0,later>0,endpoint/downside/calibrationguardrails. Atmostonecandidate maxjointgain amongpassingH1/H2 plusH3; elseNO_CANDIDATE_QUALIFIES.",
+  "uncertainty": "999circularblockreplicates length21and42,paired,seed313011; originalsessionpositionmodhphases; matchedcohorts.",
+  "null": "99common21/42alternating-dateblockconditionalresidualpermutationworlds; upstreamscenariolaws/constraintdirections/calibrationscalesfixed. Refit actualridgehead andnormalizers withmaturitymask, repeatchoicesoverall4eligibleparentclockcells\u00d72horizons\u00d72primaryconstraintarms; no featurechoice exists. Recomputehistorical/rolling/randomcontrols fromnullmaturedlabels whereused. Rankmaxjointgain perhypothesis andglobal, notprobabilityofvalidity.",
+  "secondary": "C1/2/3/10; bands1,2\u20133,4\u20135,6\u201310,11\u201321; tailsendpoint\u00b12%weekly\u00b15%monthly;touch\u00b11.5%weekly\u00b14%monthly. CloseDDlowerbound,OHLCenvelopeupperbound. Preserve support and varianceidentity. Energy diagnostic does not create second selector.",
+  "convergence": "Predeclared every50thoriginalorigin; nested512/1024/2048draws. Keep trainedheadfixed, reconstructconstraintdirection perpanel; exactrefreshedsimulator process/donors fixed.",
+  "attribution": "ReplayV30 pathtransform andsignweights exactly; quantifymean5/21,jointsign,variance/up/down,skew/tails/quantiles. Compare nestedconstraints and diagnostic mean shifts; no causal fraction inferredfromobservational correlation.",
+  "prospective": "Protocolonly, no operationalissue. Postfreezealreadyexposed notpristineholdout. Remaining2026 insufficient independentmonthlyevidence; no2027targets.",
+  "no_operations": true
+}

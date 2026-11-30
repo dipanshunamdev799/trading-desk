@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-11-30T12:08:57.953849+00:00",
+  "status": "NO_CANDIDATE_QUALIFIES",
+  "selected": null,
+  "registration_sha256": "3f14460aabb7825d0b34ad0f1158e62d5fa1901454d7169be5564f4544ffa898",
+  "normalization_sha256": "adcb175f573a704fdadca916cba24eef7f90406eb7c118cb8f97669d9d2352c6",
+  "code_hashes": {
+    "common.py": "f93ed9b08c663d402a0ff2e188ef6cea286baf458e1813ee9ebb3aabfec9bf33",
+    "decisions.py": "fea3778cb92afd21e95d500394f3bb3c0f7a52c659c503c3d09ec916f2dc9af6",
+    "diagnostics.py": "18ed40f5e03fbcd4c542048ff254d7e8e0706f5b3ef31fe6433a92b4d0054e5b",
+    "evaluate.py": "2be8b25bbcce4defdafd72d8941ab931f547c4a05a44cdde175361003ba6684a",
+    "fit.py": "4e472921bd204ca5f6831a249f33c3757d9ae925d39a142a0486c855706c5c48",
+    "maths.py": "eaa129e447acb0d0e735fd80f32ea2cf261212a13ae831ae25d9bf2932e1af9f",
+    "nulls.py": "41c9939e4eef5de1eb307bf76eff28f2cdb70e188dde0f2dee5df6ce6001ba3c",
+    "null_states.py": "da2a20556d243ea5fdf1fc19c17ec61dbeb9ee1e9a76a81b3cb4d399bd63dbbc",
+    "operations.py": "1953fdcd95a69ed1c24b3e107cde5aed35921e0592dc2a4cf0337be7b6281e6c",
+    "parents_replay.py": "dbeba384046624f62f519297b5637bb73e9ffa82917ebfa064aba0afa3d0b109",
+    "protocol.py": "f6b06f6eb550e6370f9cf0d0360420e072b6089e21bd4699c451a0c89b38b7ba",
+    "reflection.py": "cd5704500907b65c44e1c33d627e9f444386e417ac306a006d8d16cb53d71de9",
+    "reports.py": "7bee8529d30b4332da1ac1f1e5d2f69caa75629e79fd528d4b527006d7f8426f",
+    "seal.py": "dbe2bf0d8d8c711949040f25c6101e3d54a6684aac87ab200f93ea8886d9d34e",
+    "summarize.py": "5b8d77dd96e887e9d7a2e377d38a9e5bda72b52e87727adb8c770e7a9aa80a6a",
+    "verify.py": "b66cb612db40d78c12d22440362786ebd23f988734376716fc704bed3b22c1d5",
+    "__init__.py": "43d853c2536301bc3164815c7602560b7e029f10a8929545d5515544b0bde04e"
+  },
+  "source_training_cutoff": "2026-11-17",
+  "constraints": "fourjointsigncells+arithmeticmeans5/21, plusbudgetvariance5/21whereapplicable;tol1e-10;exactparentfallback",
+  "operational_issuance": false,
+  "no_2027_targets": true,
+  "prospective_limit": "RemainingDecember2026 cannot provide sufficientindependentmonthlyevidence; postfreezealreadyviewednotpristineholdout; protocol isnotverification."
+}
