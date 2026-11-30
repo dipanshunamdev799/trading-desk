@@ -1,0 +1,16 @@
+{
+  "endpoint_laws": 23535,
+  "risk_laws": 4322,
+  "max_endpoint_score_error": 2.8727020762175925e-15,
+  "max_clock_rebasing_error": 2.8449465006019636e-15,
+  "max_risk_score_error": 3.552713678800501e-15,
+  "max_official_endpoint_error": 1.589142229266316e-15,
+  "revision_brier_identity_max_error": 2.9845375303094723e-16,
+  "cohorts": {
+    "(5, 'early')": 173,
+    "(5, 'later')": 92,
+    "(21, 'early')": 141,
+    "(21, 'later')": 76
+  },
+  "method": "IndependentweightedCDFintegrals pluscashendpoint reconstruction; notjustsame scoringhelperreplay"
+}

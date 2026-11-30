@@ -1,0 +1,17 @@
+{
+  "origins": 265,
+  "exact_gaussian_path_hashes": 265,
+  "draws": 1024,
+  "clocks": [
+    "08:55",
+    "09:25",
+    "10:20",
+    "12:30",
+    "15:00"
+  ],
+  "paths": 1317,
+  "bridge": "Firstclose=observedmark+sqrt(1-pastmedianRVfraction)*oldfirstclose; suffix high/low union with knownprefix; futuredailyincrements unchanged. Sameweights/scenarioIDsallhorizons.",
+  "limitation": "FixedGaussianbridgeprototype, not exact EGARCHposterior. Intradaymicrostructure/jointfuturemacro notestimated. ExistingV17suffixconditioning isknownprior.",
+  "coherence": "Commonjointscenario law forAonly. AuxiliaryDesignBindependentmarginalregressions are nevercombinedintothisjointlaw.",
+  "current_data": "Onlyhistorical frozen minute archive used; no forecastissued"
+}

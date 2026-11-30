@@ -1,0 +1,37 @@
+{
+  "completed_at_utc": "2026-11-30T09:18:19.764166+00:00",
+  "state": "VERIFIED",
+  "source": {
+    "file": "research/nifty_forecast_v29/operations.py",
+    "sha256": "0812670c6d319395cb848536c969362828816b48242b010888503a49ac51874a",
+    "snapshot": "artifacts/nifty_forecast_v29/2026-11-30/run-001/operations/source_snapshot/operations.py"
+  },
+  "reports": {
+    "V29_OPERATIONAL_STATUS.md": "f8bf6074a3aee7ef5aa628300f47249785c405f90ec66a0398de83cf5b218430",
+    "V29_FORWARD_LEDGER.md": "5d5d4233a3dd863d864fc84537ef2751941897f32913ddf2c082e0a8141242d5"
+  },
+  "checks_passed": 36,
+  "runtime_files_unchanged": 310,
+  "runtime_bytes_unchanged": 117709643,
+  "v28_sealed_files_unchanged": 180,
+  "v28_manifest_sha256": "78f0eb2783362f56e13bb4b8ecaaef092470ebe5b0f780569fe05b8ccce61e5f",
+  "wrapper_sha256": "1809831bc41ba3a3fbdaafdeb3dff799c5e52276ddda422bec63ce5f79aa5c23",
+  "scheduler_before_after_sha256": "374c00f256dabcce093657de1f7dbb3fe3c6a164a9615b4aff8a12203cff6b4f",
+  "original_issues": 17,
+  "original_v5_settlement_records": 2,
+  "shared_market_windows": 1,
+  "pending_original_records": 13,
+  "new_forecasts": 0,
+  "new_settlements": 0,
+  "new_schedulers": 0,
+  "scheduler_changed": false,
+  "task_invocations": 0,
+  "repairs": 0,
+  "panel_changes": 0,
+  "promotions": 0,
+  "credential_reads": 0,
+  "market_data_calls": 0,
+  "orders": 0,
+  "old_runtime_writes": 0,
+  "source_frozen_for_parent_manifest": true
+}

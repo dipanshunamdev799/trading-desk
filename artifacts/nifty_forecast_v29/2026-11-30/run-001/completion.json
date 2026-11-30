@@ -1,0 +1,72 @@
+{
+  "completed_utc": "2026-11-30T10:03:29.516467+00:00",
+  "research_only": true,
+  "hypotheses": 8,
+  "primary_bounds": [
+    "2025-01-01",
+    "2026-11-17"
+  ],
+  "postfreeze_limit": "2026-11-27",
+  "primary_original_origins": {
+    "weekly": 265,
+    "monthly": 217
+  },
+  "matched_cash_clocks": {
+    "weekly": 263,
+    "monthly": 217
+  },
+  "matched_six_clocks": {
+    "weekly": 261,
+    "monthly": 216
+  },
+  "null_families": {
+    "clock-refit-nulls.csv": {
+      "worlds": 99,
+      "rows": 6336
+    },
+    "reliability-refit-nulls.csv": {
+      "worlds": 99,
+      "rows": 990
+    },
+    "selective-refit-nulls.csv": {
+      "worlds": 99,
+      "rows": 4950
+    },
+    "pooling-refit-nulls.csv": {
+      "worlds": 99,
+      "rows": 594
+    },
+    "risk-conditional-nulls.csv": {
+      "worlds": 99,
+      "rows": 792
+    },
+    "lifetime-refit-nulls.csv": {
+      "worlds": 99,
+      "rows": 5544
+    },
+    "opening-refit-nulls.csv": {
+      "worlds": 99,
+      "rows": 5049
+    }
+  },
+  "case_rows": {
+    "endpoints/cases.csv.gz": 23535,
+    "risk/cases.csv.gz": 4322,
+    "lifetimes/cases.csv.gz": 110164,
+    "opening/continuation-cases.csv.gz": 13413,
+    "remaining/cases.csv.gz": 17840,
+    "reliability/cases.csv.gz": 3764,
+    "selective/cases.csv.gz": 24020
+  },
+  "predecessor_entries_unchanged": 3544,
+  "code_files_snapshotted": 118,
+  "source_entries": 137,
+  "primary_models_and_forecasts_changed_by_parser_repair": false,
+  "new_operational_forecasts": 0,
+  "scheduler_changes": 0,
+  "panel_replacements": 0,
+  "promotions": 0,
+  "orders": 0,
+  "all_gates_pass": 0,
+  "status": "COMPLETE \u2014 EXPLORATORY RESEARCH ONLY"
+}

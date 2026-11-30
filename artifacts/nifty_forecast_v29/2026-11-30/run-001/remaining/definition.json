@@ -1,0 +1,16 @@
+{
+  "horizons": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    15,
+    21
+  ],
+  "full": "Close(current-session)\u2192close(sessioni+h); future referenceclose is notknownyet and markedunknown. Forecast return randomvariable can still be forecastbefore reference isrealized.",
+  "mark": "Current bufferedmark\u2192close(sessioni+h), includes unknownrestofcurrentdayplushexactfullfuture sessions.",
+  "clockA": "Previous17:00 exactoriginal5/21replayonly; notfabricated fornew1/2/3/10/15horizonlaws.",
+  "joint": "These separately fitted Gaussianmarginals are not a commonjointpathlaw; no claimofhorizoncoherence forB. H08 coherentcommon pathsapplyAonly.",
+  "threshold": "No selectionorhyperparametersweep; auxiliarychronologicalpricecontrolreplay"
+}

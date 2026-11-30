@@ -1,0 +1,30 @@
+{
+  "raw_rows": 110164,
+  "corrected_group_counts_match_raw_csv": true,
+  "corrected_clock_equality_mask_matches_raw_rows": true,
+  "default_parser_comparison_mismatches": [
+    {
+      "column": "clock",
+      "value": "1020",
+      "count": 44628,
+      "first_row": 65536
+    },
+    {
+      "column": "kind",
+      "value": "excluding_first",
+      "count": 0,
+      "first_row": null
+    },
+    {
+      "column": "signal",
+      "value": "gap",
+      "count": 0,
+      "first_row": null
+    }
+  ],
+  "fix": "Explicitdtypeclock=str/cutoff=str inV29read_csv; infer_string=False. Somechunksheldint1020andothersstr1020. DisablingArrowinferencealonewasinsufficient.",
+  "forecasts_changed": false,
+  "fits_changed": false,
+  "affected": "Lifetimegroupedmetrics/intervals; lifetime nullgainbaselinejoins. NewfitsandrawCSVforecastrowsunchanged.",
+  "rebuild": "summarize,figures,reports,verdicts runafterfix; recalculatelifetime nullgainfromsavedworldlosses andcorrectmatchedbaseline"
+}

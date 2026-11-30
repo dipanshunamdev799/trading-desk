@@ -1,0 +1,54 @@
+{
+  "CheckedAtUtc": "2026-11-30T09:14:14.2193171Z",
+  "TaskName": "Codex_NIFTY_V26_Forecast_Only_2026",
+  "State": "Ready",
+  "NextRunTimeUtc": "2026-11-30T12:35:00.0000000Z",
+  "LastRunTimeUtc": "2026-11-30T06:34:42.0000000Z",
+  "LastTaskResult": 2147946720,
+  "NumberOfMissedRuns": 0,
+  "LogonType": "Interactive",
+  "RunLevel": "Limited",
+  "StartWhenAvailable": false,
+  "MultipleInstances": "IgnoreNew",
+  "ExecutionTimeLimit": "PT1H30M",
+  "WakeToRun": false,
+  "HostTimezoneId": "India Standard Time",
+  "HostBaseUtcOffset": "05:30:00",
+  "Actions": [
+    {
+      "Execute": "C:\\Python3\\pythonw.exe",
+      "Arguments": "-X utf8 -W ignore -m research.nifty_forecast_v27.operational_review_20261130 scheduled",
+      "WorkingDirectory": "C:\\Users\\dipanshu.namdev\\Desktop\\my_space\\trading-desk"
+    }
+  ],
+  "Triggers": [
+    {
+      "StartBoundary": "2026-11-27T08:15:00+05:30",
+      "EndBoundary": "2026-12-31T23:59:59+05:30",
+      "Enabled": true
+    },
+    {
+      "StartBoundary": "2026-11-26T18:05:00+05:30",
+      "EndBoundary": "2026-12-31T23:59:59+05:30",
+      "Enabled": true
+    }
+  ],
+  "TaskXmlSha256": "374c00f256dabcce093657de1f7dbb3fe3c6a164a9615b4aff8a12203cff6b4f",
+  "RelatedTaskInventory": [
+    {
+      "TaskName": "Codex_NIFTY_V26_Forecast_Only_2026",
+      "TaskPath": "\\",
+      "State": "Ready",
+      "Actions": [
+        {
+          "Execute": "C:\\Python3\\pythonw.exe",
+          "Arguments": "-X utf8 -W ignore -m research.nifty_forecast_v27.operational_review_20261130 scheduled",
+          "WorkingDirectory": "C:\\Users\\dipanshu.namdev\\Desktop\\my_space\\trading-desk"
+        }
+      ]
+    }
+  ],
+  "SchedulerChanged": false,
+  "NewSchedulers": 0,
+  "Orders": 0
+}

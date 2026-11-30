@@ -1,0 +1,74 @@
+{
+  "checked_at_utc": "2026-11-30T09:16:10.943666+00:00",
+  "task": {
+    "CheckedAtUtc": "2026-11-30T09:14:14.2193171Z",
+    "TaskName": "Codex_NIFTY_V26_Forecast_Only_2026",
+    "State": "Ready",
+    "NextRunTimeUtc": "2026-11-30T12:35:00.0000000Z",
+    "LastRunTimeUtc": "2026-11-30T06:34:42.0000000Z",
+    "LastTaskResult": 2147946720,
+    "NumberOfMissedRuns": 0,
+    "LogonType": "Interactive",
+    "RunLevel": "Limited",
+    "StartWhenAvailable": false,
+    "MultipleInstances": "IgnoreNew",
+    "ExecutionTimeLimit": "PT1H30M",
+    "WakeToRun": false,
+    "HostTimezoneId": "India Standard Time",
+    "HostBaseUtcOffset": "05:30:00",
+    "Actions": [
+      {
+        "Execute": "C:\\Python3\\pythonw.exe",
+        "Arguments": "-X utf8 -W ignore -m research.nifty_forecast_v27.operational_review_20261130 scheduled",
+        "WorkingDirectory": "C:\\Users\\dipanshu.namdev\\Desktop\\my_space\\trading-desk"
+      }
+    ],
+    "Triggers": [
+      {
+        "StartBoundary": "2026-11-27T08:15:00+05:30",
+        "EndBoundary": "2026-12-31T23:59:59+05:30",
+        "Enabled": true
+      },
+      {
+        "StartBoundary": "2026-11-26T18:05:00+05:30",
+        "EndBoundary": "2026-12-31T23:59:59+05:30",
+        "Enabled": true
+      }
+    ],
+    "TaskXmlSha256": "374c00f256dabcce093657de1f7dbb3fe3c6a164a9615b4aff8a12203cff6b4f",
+    "RelatedTaskInventory": [
+      {
+        "TaskName": "Codex_NIFTY_V26_Forecast_Only_2026",
+        "TaskPath": "\\",
+        "State": "Ready",
+        "Actions": [
+          {
+            "Execute": "C:\\Python3\\pythonw.exe",
+            "Arguments": "-X utf8 -W ignore -m research.nifty_forecast_v27.operational_review_20261130 scheduled",
+            "WorkingDirectory": "C:\\Users\\dipanshu.namdev\\Desktop\\my_space\\trading-desk"
+          }
+        ]
+      }
+    ],
+    "SchedulerChanged": false,
+    "NewSchedulers": 0,
+    "Orders": 0
+  },
+  "preserved_original_issues": 17,
+  "unchanged_v5_settlement_records": 2,
+  "shared_v5_market_windows": 1,
+  "pending_original_records": 13,
+  "new_issues": 0,
+  "new_settlements": 0,
+  "new_schedulers": 0,
+  "repairs": 0,
+  "promotions": 0,
+  "orders": 0,
+  "market_data_requests": 0,
+  "credential_reads": 0,
+  "task_invocations": 0,
+  "old_runtime_writes": 0,
+  "operational_panel": "V26-panel001",
+  "gaussian": "Staged only; no panel change",
+  "reused_pure_verifier_sha256": "e9c858fe8d54856b186e7a5e38b36d6359732f9da8f7992d5e5aad91e5d15e7c"
+}

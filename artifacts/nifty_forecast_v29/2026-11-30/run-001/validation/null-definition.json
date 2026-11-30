@@ -1,0 +1,20 @@
+{
+  "worlds_per_family": 99,
+  "blocks": "Alternating21/42sessionblocks; sameworld/datepermutationacrossrelatedclocks/horizons",
+  "refit": [
+    "clockheads",
+    "adjacentincrementalheads",
+    "reliabilityerrorheads",
+    "selectionthresholds",
+    "constrainedpoolweights",
+    "openingregressions",
+    "primarylifetimeheads"
+  ],
+  "fixed_upstream": "Archivedparents, originalavailability/maturity, Gaussianfit/commoninnovations; riskprototypehasnofittednewparameters",
+  "shorter_horizons": "1/2/3/10/15 andmanyincrementalbandsareexploratorycurves; primary lifetime reselectionnullcovers5/21 cumulative/excludingfirst only",
+  "limitations": "Conditionalnonstationarynull ranks, notexactrandomizationpvalues. Missingmonthlydonor datesretainselfresidual. DoesnotcorrectcumulativeV1\u2013V29exposure.",
+  "global_max": "Standardizedbyregisteredpracticaleffectthreshold;conditionalcross-trackdiagnostic,notaprovenuniversalFWERtest",
+  "rules": "Noall-gatespassmeansnopromotion. Userforbidsdeploymentevenifanexposedresearchcandidatepasses.",
+  "calibration_gate": "Nonworsening logloss/ECEforendpoint; expansionBrier and80%coverageerrorforRV; strongsimpleerrorcontrolforreliability",
+  "engineering": "ExtraalgebraicBriercontroladdsafalsificationbaselineonly; itdoesnotmodifyregisteredforecastsorparameters"
+}

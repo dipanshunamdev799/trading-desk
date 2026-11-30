@@ -1,0 +1,7 @@
+{
+  "common": "Arithmetic return from original prior official close; eventP_target>P_previous_close; exactsame endpoint acrossclocks",
+  "clock": "Rebase everyatom by (1+atom)*previousclose/clockmark-1, unchangedweights; actualrebasedidentically. No-updateprice-lawremainsidentical.",
+  "score_note": "Comparingclock-relativep acrossclocks changes the event. Mainclockcomparison usescommon-eventBrierandcommon-numeraireCRPS.",
+  "fallback": "Exactparent for<40 maturedparentforecasts",
+  "pool_note": "Pooling is prior-work audit, not new independent families; quantilemedian is a valid marginal law, not a fulljointscenario model"
+}
