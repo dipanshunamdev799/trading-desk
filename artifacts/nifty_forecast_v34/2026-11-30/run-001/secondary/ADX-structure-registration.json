@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-30T16:12:30.945446+00:00",
+  "scope": "Two additional explicitly exploratory heads, not in the frozen primary416cells and not eligible for primary ranks",
+  "features": {
+    "ADX_candles": [
+      "adx1",
+      "adx5",
+      "adx15",
+      "adx30",
+      "adx60",
+      "adx_slope_interaction5",
+      "adx_slope_interaction15",
+      "body5",
+      "body15",
+      "upper_wick5",
+      "lower_wick5",
+      "declining_variation"
+    ],
+    "structure_dwell_retest": [
+      "dwell_prev_high",
+      "dwell_prev_low",
+      "retest_prev_high",
+      "retest_prev_low",
+      "compression_near_high",
+      "distance_open_ATR",
+      "break_OR15_high",
+      "reject_OR15_high",
+      "dist_OR15_high",
+      "dist_OR15_low"
+    ]
+  },
+  "ADX": "Wilder-style14period EWM TR and directional movement, followed by14period EWM DX; completed guarded bars only",
+  "dwell": "Fraction of available last30prefix minute closes within0.1pastATR of the fixed known prior-day high/low; min15observed closes",
+  "retest": "A prefix close crosses outward through known level, at least5minutes have elapsed since its first crossing, and current bufferedmark is within0.1pastATR",
+  "declining_variation": "Last15known close-incrementQV below preceding15, min30fullyobserved increments",
+  "new_primary_candidates": 0
+}

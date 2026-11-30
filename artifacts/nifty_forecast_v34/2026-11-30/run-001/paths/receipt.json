@@ -1,0 +1,9 @@
+{
+  "scenarios_per_law": 128,
+  "case_count": 3456,
+  "total_laws": 10368,
+  "source": "Paired prior-date same-clock/H/duration donor minute OHLC and close profiles. Monthly frozen training. No observed future starting price enters inputs.",
+  "risk": "QV1 from strictly future cash minute close increments. Official reconciliation return tail is separate and excluded from QV1/QV5. Five-offset QV5 rescales each valid truncated offset by H/(5*Nincrements); not the V27 total-QV target.",
+  "known_levels": "Known-level future events start at forecast issue. Survived prefix is only observable to buffered mark; one unobserved elapsed minute is explicitly marginalized. No claim of true-issue-time survival. Touch ordering within a minute is unavailable.",
+  "primary_status": "Secondary coherent-law diagnostics, not extra primary significance candidates"
+}

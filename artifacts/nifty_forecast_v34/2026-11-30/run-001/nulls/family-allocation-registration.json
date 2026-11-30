@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-30T15:32:49.294694+00:00",
+  "before_any_null_pvalue": true,
+  "reason": "Two different conditional null generators cannot be presented as one coherent raw-market joint null. Use a conservative union bound instead of pairing world indices into a fictitious joint distribution.",
+  "intraday_family": "416-cell maximum,99 conditional block worlds; require raw maximum rank p<=0.025",
+  "daily_family": "One new A7 candidate against A4,99 conditional gap/RTH residual worlds; require p<=0.025 plus all strong-controls",
+  "adjusted_reported_p": "min(1,2*within-family selection-adjusted p)",
+  "significance": 0.05,
+  "secondary_status": "Exploratory only; no primary p-values inherited"
+}

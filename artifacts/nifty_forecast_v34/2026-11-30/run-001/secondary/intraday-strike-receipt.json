@@ -1,0 +1,7 @@
+{
+  "prior_EOD_only": true,
+  "intraday_chain_or_flow": false,
+  "random_strikes": "Actual archived next-live chain strikes, selected by the sealed V33 source recipe, never simulated price levels",
+  "target": "Future issue-to-end touch, including uncertainty in the one-minute unreported bridge from mark to issue. Outward from bufferedmark. Retests allowed; not represented as never-before-hit survival.",
+  "model": "Fixed date-weighted penalty85logistic, monthly past252dates; exploratory, cannot inherit primary significance ranks."
+}

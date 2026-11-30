@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-30T15:14:57.681572+00:00",
+  "sessions": 466,
+  "clock_rows": 5108,
+  "cases": 32914,
+  "primary_rows": 7414,
+  "confirmation_dates": 217,
+  "minute_volume_available": false,
+  "authentic_intraday_FO": false,
+  "pre2025_used": false,
+  "source_clock_rows": 126287,
+  "special_cases": 16,
+  "target": "Fixedinterval strictlyafterdecision; buffered andelapsedlag distinct; officialclose only remaining.",
+  "limitations": [
+    "Calendar/receipt assumptions inherited where old actual deliveryreceipt unavailable.",
+    "Missingprefix may leave selectedfeaturesunavailable; no interpolation. Futuretarget must be complete.",
+    "Native25minuteindices are not5minuteleads; last5/15 only ifgenuine5minute.",
+    "NoSensex or originalintradayoptions/position-sideflow invented."
+  ]
+}

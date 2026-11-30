@@ -1,0 +1,718 @@
+path,title,chars,excerpt
+artifacts/nifty_forecast_v33/2026-11-30/run-001/MISSION.md,"# NIFTY V33 — COMPREHENSIVE DAILY MARKET PREDICTION, MULTI-FACTOR INTELLIGENCE & INTRADAY DISTRIBUTION FORECASTING",39890,"# NIFTY V33 — COMPREHENSIVE DAILY MARKET PREDICTION, MULTI-FACTOR INTELLIGENCE & INTRADAY DISTRIBUTION FORECASTING
+
+## 1. MISSION
+
+Expand our existing NIFTY forecasting research to include comprehensive **daily NIFTY prediction** as a third primary objective alongside weekly and monthly forecasting.
+
+We have completed 32 research versions and accumulated an extensive market dataset, forecasting infrastructure, mathematical models and research findings.
+
+V33 must leverage everything we have collected and learned.
+
+The objective is to investigate whether daily NIFTY movements can be predicted using combinations of:
+
+- Technical indicators.
+- Moving-average slopes.
+- GIFT NIFTY.
+- Previous-session behavior.
+- Domestic market indices.
+- Futures and options data.
+- Open interest and contract volume.
+- Global markets.
+- Commodities.
+- Currencies.
+- Market breadth.
+- Institutional positioning.
+- Corporate information.
+- High-frequency market behavior.
+- Cross-market relationships.
+- Statistical and machine-learning approaches.
+
+Do not restrict research to the user's suggested factors.
+
+You are encouraged to develop creative, mathematically justified approaches using any authentic information available within the authorized dataset.
+
+The ultimate objective is a comprehensive probabilistic forecasting system capable of describing the upcoming NIFTY trading session.
+
+Do not merely produce another indicator leaderboard.
+
+Investigate which information is useful, when it becomes useful, how signals interact, how long they remain useful, and whether they genuinely improve predictions of unknown outcomes.
+
+---
+
+# 2. HISTORICAL SCOPE AND RESEARCH SAFETY
+
+Use exclusively market observations from 2025–2026.
+
+Primary frozen historical scope:
+
+- January 1, 2025 through November 17, 2026.
+
+"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/README.md,# NIFTY V33 — comprehensive daily market research,3297,"# NIFTY V33 — comprehensive daily market research
+
+**NO NEW CANDIDATE QUALIFIES.** Opening information is useful; forecasting the unknown regular session remains difficult. All results are exposed historical research.
+
+1. [Daily NIFTY research findings](V33_EXECUTIVE.md)
+2. [V1–V32 inventory and V33 novelty](V33_PRIOR_NOVELTY.md)
+3. [Daily source and feature database](V33_DATABASE.md)
+4. [Availability, latency and clock integrity](V33_AVAILABILITY.md)
+5. [Moving averages and technical indicators](V33_TECHNICAL.md)
+6. [Seven-session GIFT weighting](V33_GIFT_SEVEN.md)
+7. [Previous-session closing behavior](V33_PREVIOUS_SESSION.md)
+8. [Domestic residual leadership](V33_DOMESTIC.md)
+9. [Futures OI and contract volume](V33_FUTURES.md)
+10. [Strike-level options intelligence](V33_OPTIONS.md)
+11. [International equity information](V33_GLOBAL.md)
+12. [Commodities and currencies](V33_COMMODITIES.md)
+13. [Dated constituent weights and market breadth](V33_BREADTH.md)
+14. [Participant and institutional positioning](V33_PARTICIPANTS.md)
+15. [Corporate and event intelligence](V33_CORPORATE.md)
+16. [Complementarity and multi-factor models](V33_MULTIFACTOR.md)
+17. [D1 opening-gap prediction](V33_OPENING.md)
+18. [D2 regular-session direction](V33_REGULAR.md)
+19. [D3 full daily direction](V33_DAILY.md)
+20. [Return magnitude and probability distributions](V33_DISTRIBUTIONS.md)
+21. [D4 unknown remaining session and next full session](V33_REMAINING.md)
+22. [D6 volatility and range](V33_RISK.md)
+23. [D5 high/low and D7 barriers](V33_BARRIERS.md)
+24. [Feature removal, redundancy and falsification](V33_ABLATION.md)
+25. [Forecast-clock comparison](V33_CLOCKS.md)
+26. [Conditional market states and D8 behavior](V33_STATES.md)
+27. [Coherent joint daily scenarios](V33_COHERENCE.md)
+28. [Complete mod"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_ABLATION.md,"# NIFTY V33 — Feature removal, redundancy and falsification",7015,"# NIFTY V33 — Feature removal, redundancy and falsification
+
+Useful-looking combinations weaken when compared with removals, timing controls and strong parents.
+
+Development-only group nominations are fixed. The 2026 ablation family removes each nominated group, delays only added group inputs 5 sessions, replaces only added inputs with seeded earlier rows, and changes the historical fit window from 252 to 126. Baseline price/GIFT/prefix information stays contemporaneous. Randomized timing uses only previously available rows, not future data. Complete-case-origin flags preserve missing-data sensitivity without silently changing the main population.
+
+| target | model | n | gain | crps_gain | lower21 | upper21 | lower42 | upper42 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| daily | delay5 | 217 | 0.001523 | 0.000073 | -0.006670 | 0.009399 | -0.006493 | 0.008267 |
+| daily | history126 | 217 | -0.004075 | -0.000028 | -0.014983 | 0.006607 | -0.015590 | 0.005646 |
+| daily | remove_technical | 217 | 0.008150 | 0.000188 | -0.000020 | 0.016017 | 0.001708 | 0.016462 |
+| daily | timing_randomized | 217 | 0.006328 | 0.000143 | -0.004654 | 0.017410 | -0.003442 | 0.017607 |
+| gap | delay5 | 217 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000 |
+| gap | history126 | 217 | -0.014357 | -0.000181 | -0.029000 | -0.002929 | -0.031837 | -0.003069 |
+| gap | timing_randomized | 217 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000 | 0.000000 |
+| logrange | delay5 | 217 | -0.014231 | -0.000071 | -0.036232 | 0.006140 | -0.033679 | 0.006071 |
+| logrange | history126 | 217 | 0.001319 | 9.41997e-06 | -0.011585 | 0.013717 | -0.011049 | 0.013315 |
+| logrange | remove_global | 217 | -0.000640 | 0.000015 | -0.013406 | 0.010529 | -0.014326 | 0.012117 |
+| logrange | r"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_AVAILABILITY.md,"# NIFTY V33 — Availability, latency and clock integrity",3176,"# NIFTY V33 — Availability, latency and clock integrity
+
+A source contributes only after its own completion/publication rule; native 09:10 is never relabeled 08:55.
+
+Fourteen clocks are retained:previous 17:00/18:15;07:00/08:30/08:45/08:55/native 09:10;09:25/10:05/10:20/11:30/12:30/14:00/15:00 IST. The four main candidate clocks are 08:55,10:20,15:00,previous 18:15.
+
+Cash EOD and completed HF summaries use a conservative 16:30 availability. Training labels mature 18:00. Unit-aware FO and exchange-wide participant reports use next-trading-session 08:15. Corporate/IV/exchange breadth snapshots retain their archived decision timestamp and can be stale at an earlier clock; no later 08:55 snapshot is borrowed at 07:00. Foreign market calendars and V22/V28 availability timestamps preserve timezone/DST/holiday rules; foreign closes older than 10 days are unavailable, archived contextual snapshots older than 5 days are unavailable.
+
+NIFTY minuteclose is available after 60 seconds. At 09:25 the last eligible close is 09:24; at 10:05 it is 10:04, and so on. Current opening is supplied only at eligible intraday clocks. GIFT bars carry 5 minutes completion plus 5 minutes publication; new V33 freshness tests permit 20 minutes since eligible publication, equivalent to up to 25 minutes since bar end. Prior-close clocks allow 75 minutes since publication. These differ from the exact old V16 recipe; the exact protected result is replayed independently. The matched prior 15:30 anchor must lie on the previous cash session and within 25 minutes. The vendor alias has no dated expiry map.
+
+Every selected block has available_ns/decision_ns, source day, age eligibility, and a feature-to-source map. Composite GIFT history uses only prior sessions; reliability uses past matured gap errors. Long "
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_BARRIERS.md,# NIFTY V33 — D5 high/low and D7 barriers,22063,"# NIFTY V33 — D5 high/low and D7 barriers
+
+High, low, range and barrier forecasts are evaluated as uncertainty distributions, with touched levels separated from survivors.
+
+D5 targets official H/Lrelative to previous close/open; suffix H/Luses only buffered-mark-to-future highs/lows plus the officialclose. D7 thresholds are fixed±0.25/0.50/0.75/1.00% of previous close. A reach/cross event is H/Cprev−1≥b or L/Cprev−1≤−b; it does not imply an executable exact-price fill through an opening jump.
+
+| clock | target | model | n | crps | mae | cover80 | width80 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0855 | drawdown | control_joint | 216 | 0.002413 | 0.003309 | 0.824074 | 0.010662 |
+| 0855 | drawdown | historical_joint | 216 | 0.002507 | 0.003463 | 0.773148 | 0.009196 |
+| 0855 | drawdown | selected_joint | 216 | 0.002425 | 0.003274 | 0.833333 | 0.010971 |
+| 0855 | high_open | control_joint | 216 | 0.002088 | 0.002863 | 0.824074 | 0.010848 |
+| 0855 | high_open | historical_joint | 216 | 0.002208 | 0.003154 | 0.787037 | 0.009003 |
+| 0855 | high_open | selected_joint | 216 | 0.002071 | 0.002793 | 0.833333 | 0.011129 |
+| 0855 | high_prev | control_joint | 216 | 0.002455 | 0.003339 | 0.800926 | 0.010955 |
+| 0855 | high_prev | historical_joint | 216 | 0.004122 | 0.005539 | 0.666667 | 0.012898 |
+| 0855 | high_prev | selected_joint | 216 | 0.002414 | 0.003283 | 0.805556 | 0.011565 |
+| 0855 | low_open | control_joint | 216 | 0.002570 | 0.003522 | 0.800926 | 0.010969 |
+| 0855 | low_open | historical_joint | 216 | 0.002626 | 0.003641 | 0.750000 | 0.009640 |
+| 0855 | low_open | selected_joint | 216 | 0.002586 | 0.003503 | 0.796296 | 0.011327 |
+| 0855 | low_prev | control_joint | 216 | 0.002774 | 0.003839 | 0.740741 | 0.011627 |
+| 0855 | low_prev | historical_joint | 216 | 0."
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_BREADTH.md,# NIFTY V33 — Dated constituent weights and market breadth,3412,"# NIFTY V33 — Dated constituent weights and market breadth
+
+Broad exchange participation and dated NIFTY contribution proxies are distinct research inputs.
+
+## Fixed feature head
+
+The primary head uses authentic exchange advance/dispersion/concentration/activity and equal-weight information where present. A separate secondary head aggregates 21,999 dated constituent rows using 22 official snapshots applied only after the archived guarded lag. Weighted advance, dispersion, contribution concentration and equal-minus-weighted returns use completed prior sessions and next 08:15 availability. Future membership is not borrowed.
+
+The exact tested inputs are `allEQ_advance, allEQ_dispersion, eq500_spread5, stock_equal, seed300_advance`. The training median/scaler, active columns, coefficients, penalty and residual inflation are archived for each fitted law.
+
+## Daily increments beyond price and current GIFT
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | -0.001663 | -0.005283 | 0.002816 | -0.000038 | 0.728111 |
+| gap | 217 | -0.000196 | 0.004279 | -0.005733 | 0.000014 | 0.889401 |
+| logrange | 217 | -0.000587 | 0.002232 | -0.004075 | 2.91019e-06 | 1.000000 |
+| logrv | 217 | 0.023172 | 0.037945 | 0.004896 | 1.8268e-07 | 1.000000 |
+| regular | 217 | -0.000738 | -0.001441 | 0.000131 | -0.000017 | 0.548387 |
+
+Positive gain favors the added group. Gap, regular and daily use Brier; log RV/log Range use squared log point error. CRPS is separately scored in the natural target units. Both comparison laws use identical dates and past-only fitting. The complete confirmation period is 2026-01-01 through 2026-11-17; earlier/later divide at July 1.
+
+These individual-group 2026 rows are descriptive, with the re"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_CANDIDATES.md,# NIFTY V33 — Candidate decision and specifications,14441,"# NIFTY V33 — Candidate decision and specifications
+
+**NO_CANDIDATE_QUALIFIES.** 0/72 primary cells qualify.
+
+No primary cell passes every eligible strong-parent comparison with the required practical, later-cohort, block, calibration and width gates. Null evidence cannot rescue a failed strong-parent comparison.
+
+| clock | target | model | gain_vs_control | practical_threshold | later_gain | lower21 | lower42 | paired_parent_count | beat_every_eligible_parent_with_basic_gates | proper_law_confirmation | family_max_p | status | qualifies |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0855 | daily | best_single | -0.008150 | 0.002500 | -0.000203 | -0.016017 | -0.016462 | 11 | False | True | 1.000000 | Failed hypothesis | False |
+| 0855 | daily | equal_pool | -0.002947 | 0.002500 | 0.000594 | -0.006895 | -0.007245 | 11 | False | True | 1.000000 | Failed hypothesis | False |
+| 0855 | daily | selected_ridge | -0.008150 | 0.002500 | -0.000203 | -0.016017 | -0.016462 | 11 | False | True | 1.000000 | Failed hypothesis | False |
+| 0855 | daily | selected_tree | -0.008998 | 0.002500 | -0.012546 | -0.018305 | -0.016673 | 11 | False | True | 1.000000 | Failed hypothesis | False |
+| 0855 | gap | best_single | 0.000000 | 0.002500 | 0.000000 | 0.000000 | 0.000000 | 13 | False | True | 1.000000 | Failed hypothesis | False |
+| 0855 | gap | equal_pool | 0.000000 | 0.002500 | 0.000000 | 0.000000 | 0.000000 | 13 | False | True | 1.000000 | Failed hypothesis | False |
+| 0855 | gap | selected_ridge | 0.000000 | 0.002500 | 0.000000 | 0.000000 | 0.000000 | 13 | False | True | 1.000000 | Failed hypothesis | False |
+| 0855 | gap | selected_tree | -0.016269 | 0.002500 | -0.027858 | -0.028090 | -0.029413 | 13 | False | True | 1.000000 | Failed hypothesis"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_CLOCKS.md,# NIFTY V33 — Forecast-clock comparison,5816,"# NIFTY V33 — Forecast-clock comparison
+
+Earlier clocks answer an information-arrival question; later clocks also incorporate already observed cash outcomes.
+
+| clock | target | n | brier | correct | crps | cover80 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0700 | daily | 217 | 0.194887 | 0.728111 | 0.004020 | 0.774194 |
+| 0700 | gap | 217 | 0.121023 | 0.829493 | 0.001703 | 0.820276 |
+| 0700 | logrange | 217 | 0.000000 | 1.000000 | 0.002428 | 0.788018 |
+| 0700 | logrv | 217 | 0.000000 | 1.000000 | 0.000016 | 0.778802 |
+| 0700 | regular | 217 | 0.251079 | 0.543779 | 0.003892 | 0.751152 |
+| 0830 | daily | 217 | 0.188300 | 0.737327 | 0.004004 | 0.751152 |
+| 0830 | gap | 217 | 0.088266 | 0.880184 | 0.001529 | 0.857143 |
+| 0830 | logrange | 217 | 0.000000 | 1.000000 | 0.002419 | 0.774194 |
+| 0830 | logrv | 217 | 0.000000 | 1.000000 | 0.000016 | 0.792627 |
+| 0830 | regular | 217 | 0.251049 | 0.511521 | 0.003893 | 0.755760 |
+| 0845 | daily | 217 | 0.186978 | 0.751152 | 0.003963 | 0.746544 |
+| 0845 | gap | 217 | 0.086414 | 0.894009 | 0.001518 | 0.852535 |
+| 0845 | logrange | 217 | 0.000000 | 1.000000 | 0.002436 | 0.778802 |
+| 0845 | logrv | 217 | 0.000000 | 1.000000 | 0.000016 | 0.797235 |
+| 0845 | regular | 217 | 0.250817 | 0.557604 | 0.003888 | 0.760369 |
+| 0855 | daily | 217 | 0.188501 | 0.737327 | 0.003978 | 0.755760 |
+| 0855 | gap | 217 | 0.085639 | 0.903226 | 0.001514 | 0.843318 |
+| 0855 | logrange | 217 | 0.000000 | 1.000000 | 0.002432 | 0.778802 |
+| 0855 | logrv | 217 | 0.000000 | 1.000000 | 0.000016 | 0.811060 |
+| 0855 | regular | 217 | 0.252205 | 0.511521 | 0.003904 | 0.755760 |
+| 0910 | daily | 217 | 0.186187 | 0.732719 | 0.003931 | 0.755760 |
+| 0910 | gap | 217 | 0.075415 | 0.921659 | 0.001339 | 0.820276 |
+| 0910 | logrange | 217 | 0.000000 | 1.000000 | 0.00243"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_COHERENCE.md,# NIFTY V33 — Coherent joint daily scenarios,31415,"# NIFTY V33 — Coherent joint daily scenarios
+
+Each joint scenario is one internally consistent daily candle with a shared historical shape and risk path.
+
+The coherent library uses 256 deterministic stratified past donor indices perissue, with historical_joint/prefix_only, control_joint and selected_joint. Gap and regular errors come from the same matured donor date. The selected model uses the frozen ridge group nominations; it is a secondary coherent replication, not a postselected replacement for independent primitive heads.
+
+Premarket Ois simulated. Historical minuteclose shapes are detrended by their own endpoint and warped with the new endpoint and a conditional risk scale clipped[0.5,2]. Nonnegative donor upper/lower excursions form geometric envelopes that contain all warped closes. H≥max(O,C), L≤min(O,C), and `(1+daily)=(1+gap)*(1+regular)` hold scenario byscenario. Intraday keeps the exact eligible observed prefix, fixes known O, and warps only the suffix. RV5 is computed from warped cash minutecloses and excludes the separate officialclose reconciliation. Close-grid drawdown includes the official opening/closing anchors. No within-minute order is asserted for envelope extrema.
+
+| clock | target | model | parent | n | metric | gain | later_gain | lower21 | upper21 | lower42 | upper42 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0855 | absolute_daily | control_joint | historical_joint | 216 | crps | 0.000592 | 0.000169 | 0.000111 | 0.001230 | 0.000108 | 0.001343 |
+| 0855 | absolute_daily | selected_joint | historical_joint | 216 | crps | 0.000514 | 0.000118 | 0.000026 | 0.001158 | 0.000024 | 0.001288 |
+| 0855 | daily | control_joint | historical_joint | 216 | crps | 0.001362 | 0.000709 | 0.000684 | 0.002197 | 0.000643 | 0.002417"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_COMMODITIES.md,# NIFTY V33 — Commodities and currencies,2295,"# NIFTY V33 — Commodities and currencies
+
+The tested oil, metal and FX block does not establish a daily directional increment.
+
+## Fixed feature head
+
+Brent, gold, copper, silver, USD/INR, DXY, USD/JPY and EUR/USD form the compact head; WTI and 1/5 day changes are stored. V28 raw availability clocks, contract-chain limitations and source vintages are retained. No revised macro series or consensus surprise is manufactured. Contract-chain changes are observed price proxies when dated rolls cannot be identified. Oil/FX and global covariance prevent causal interpretation of a coefficient.
+
+The exact tested inputs are `cross_brent_front_r1, cross_gold_front_r1, cross_copper_front_r1, cross_silver_front_r1, cross_usdinr_r1, cross_dxy_r1, cross_usdjpy_r1, cross_eurusd_r1`. The training median/scaler, active columns, coefficients, penalty and residual inflation are archived for each fitted law.
+
+## Daily increments beyond price and current GIFT
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | -0.009868 | -0.008683 | -0.011334 | -0.000138 | 0.686636 |
+| gap | 217 | -0.014576 | -0.018197 | -0.010097 | -0.000075 | 0.884793 |
+| logrange | 217 | -0.001058 | -0.004582 | 0.003302 | 0.000011 | 1.000000 |
+| logrv | 217 | 0.002151 | -0.009253 | 0.016259 | -2.348e-07 | 1.000000 |
+| regular | 217 | -0.004562 | -0.003784 | -0.005526 | -0.000061 | 0.483871 |
+
+Positive gain favors the added group. Gap, regular and daily use Brier; log RV/log Range use squared log point error. CRPS is separately scored in the natural target units. Both comparison laws use identical dates and past-only fitting. The complete confirmation period is 2026-01-01 through 2026-11-17; earlier/later divide at July 1.
+
+These individual-grou"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_CONCLUSIONS.md,# NIFTY V33 — Answers to all 23 research questions,11232,"# NIFTY V33 — Answers to all 23 research questions
+
+The useful distinction is opening information versus a new ability to predict the unknown regular session. All numbers below describe exposed historical research.
+
+## 1. How accurately can we forecast daily direction?
+
+The 08:55 price/GIFT control scores **73.73% accuracy, 0.188501 Brier and 0.003978 CRPS** on 217 dates in 2026. Positive days account for 50.23% of that sample. The selected technical addition falls to 69.59% accuracy and 0.196651 Brier. This is useful exposed historical discrimination, consistent with substantial opening information. It is not a new qualified V33 edge.
+
+## 2. How accurately can we forecast the opening gap?
+
+The exact V16 result reproduces **88.709677% accuracy, 0.100841452503 Brier and 0.001458802494 CRPS on 248 mornings**. In the new 2026 population, the 08:55 control scores 90.32% and 0.085639 on 217 dates. The current-GIFT-required baseline scores 90.95% and 0.086147 on 210 dates. Different samples and recipes prevent treating these figures as a prospective improvement. [Exact replay](replay/opening.json).
+
+## 3. Can we predict what happens after the market opens?
+
+No dependable new general direction result is established. Before the open, the simple price model predicts the regular-session sign with **52.53% accuracy and 0.249407 Brier** on 217 dates. Neutral Brier is 0.25. After opening, forecasts of the still-unknown suffix remain difficult. Updating a full-day outcome after observing part of it is legitimate nowcasting, but it answers a different question.
+
+## 4. Which forecast clock is most useful?
+
+The evening-to-morning offshore update is useful for the imminent open. The protected 08:55 reference is before the auction; native 09:10 remains separately labeled. Later cash clock"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_CORPORATE.md,# NIFTY V33 — Corporate and event intelligence,2275,"# NIFTY V33 — Corporate and event intelligence
+
+Publications and already known reactions are timestamped context; small daily point changes remain uncertain.
+
+## Fixed feature head
+
+Only archived as-of announcement/report/reaction aggregates enter. The compact head includes publication/earnings counts, financial surprise proxy, fixed lexical/sector weighting and known reaction summaries where supported. Missing historical consensus is not replaced with hindsight. This is an aggregate event head, not a new full text language-model search. V18 publication identities, report vintages and publication clocks remain authoritative.
+
+The exact tested inputs are `count9, earnings9, fund_surprise, weighted_sign, reaction_mean, reaction_dispersion`. The training median/scaler, active columns, coefficients, penalty and residual inflation are archived for each fitted law.
+
+## Daily increments beyond price and current GIFT
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | 0.000198 | -0.007269 | 0.009435 | 7.09068e-06 | 0.700461 |
+| gap | 217 | -0.000119 | -0.001143 | 0.001147 | -6.55292e-06 | 0.903226 |
+| logrange | 217 | 0.004768 | -0.004866 | 0.016687 | 9.33274e-06 | 1.000000 |
+| logrv | 217 | 0.005476 | -0.007096 | 0.021030 | 3.04229e-07 | 1.000000 |
+| regular | 217 | -0.001124 | -0.000584 | -0.001792 | -9.42778e-06 | 0.562212 |
+
+Positive gain favors the added group. Gap, regular and daily use Brier; log RV/log Range use squared log point error. CRPS is separately scored in the natural target units. Both comparison laws use identical dates and past-only fitting. The complete confirmation period is 2026-01-01 through 2026-11-17; earlier/later divide at July 1.
+
+These individual-group 2026 rows are desc"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_DAILY.md,# NIFTY V33 — D3 full daily direction,3818,"# NIFTY V33 — D3 full daily direction
+
+At 08:55 the full daily control has useful historical discrimination, while the selected technical addition worsens it.
+
+D3 is C/Cprev−1. The arithmetic identity is `(1+D3)=(1+D1)*(1+D2)`. Premarket GIFT can anticipate the opening component even when the subsequent regular-session sign remains difficult.
+
+| model | n | brier | log_loss | correct | balanced_accuracy | auc | base_positive_rate | crps | mae | rmse | cover80 | width80 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| control | 217 | 0.188501 | 0.556827 | 0.737327 | 0.737385 | 0.785211 | 0.502304 | 0.003978 | 0.005389 | 0.007204 | 0.755760 | 0.015906 |
+| equal_pool | 217 | 0.191448 | 0.563681 | 0.709677 | 0.709735 | 0.780071 | 0.502304 | 0.004046 | 0.005476 | 0.007330 | 0.751152 | 0.016651 |
+| best_single | 217 | 0.196651 | 0.575280 | 0.695853 | 0.695719 | 0.766862 | 0.502304 | 0.004166 | 0.005671 | 0.007523 | 0.751152 | 0.016807 |
+| selected_ridge | 217 | 0.196651 | 0.575280 | 0.695853 | 0.695719 | 0.766862 | 0.502304 | 0.004166 | 0.005671 | 0.007523 | 0.751152 | 0.016807 |
+| selected_tree | 217 | 0.197499 | 0.581474 | 0.686636 | 0.686799 | 0.764568 | 0.502304 | 0.004240 | 0.005791 | 0.007625 | 0.709677 | 0.016471 |
+| price | 217 | 0.249146 | 0.691261 | 0.511521 | 0.509981 | 0.533682 | 0.502304 | 0.005306 | 0.007245 | 0.009703 | 0.764977 | 0.021048 |
+| neutral | 217 | 0.250000 | 0.693147 | 0.502304 | 0.500000 | 0.500000 | 0.502304 | 0.005273 | 0.007204 | 0.009529 | 0.709677 | 0.018238 |
+| Student | 217 | 0.250703 | 0.694554 | 0.474654 | 0.474898 | 0.480377 | 0.502304 | 0.005283 | 0.007217 | 0.009578 | 0.714286 | 0.018971 |
+| Gaussian | 217 | 0.250726 | 0.694601 | 0.470046 | 0.470226 | 0.470396 | 0.502304 | 0.005269 | 0.007217 | 0.00957"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_DATABASE.md,# NIFTY V33 — Daily source and feature database,5559,"# NIFTY V33 — Daily source and feature database
+
+466 official sessions support a larger daily research population than the protected weekly/monthly origin sets.
+
+Frozen observations:2025-01-01–2026-11-17. There are 465 in-scope close-to-close/opening-gap outcomes and 466 open-to-close/risk labels. An in-scope previous close is required; no 2024 close or warm-up enters.
+
+The main database has 6,524 clock rows and 294 columns, including identifiers and labels. Only explicitly whitelisted feature heads enter fitting. Long indicators remain missing until their own 5/9/10/20/21/50/100/200 post 2025 observations exist. A missing 200 day indicator does not discard an otherwise eligible daily forecast.
+
+| clock | source_sessions | reference_eligible | gift_observed | iv_observed | breadth_observed | ema200_observed | technical_head_complete | daily_evaluated | daily_confirmatory | gap_evaluated | gap_confirmatory | logrange_evaluated | logrange_confirmatory | logrv_evaluated | logrv_confirmatory | regular_evaluated | regular_confirmatory | remaining_evaluated | remaining_confirmatory | suffix_logrv_evaluated | suffix_logrv_confirmatory |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| previous_1700 | 466 | 465 | 395 | 402 | 401 | 265 | 415 | 424 | 217 | 424.000000 | 217.000000 | 425 | 217 | 425.000000 | 217.000000 | 425.000000 | 217.000000 | — | — | — | — |
+| previous_1815 | 466 | 465 | 391 | 402 | 401 | 265 | 415 | 425 | 217 | 425.000000 | 217.000000 | 426 | 217 | 426.000000 | 217.000000 | 426.000000 | 217.000000 | — | — | — | — |
+| 0700 | 466 | 465 | 390 | 402 | 401 | 265 | 415 | 425 | 217 | 425.000000 | 217.000000 | 426 | 217 | 426.000000 | 217.000000 | 426.000000 | 217.000000 | — | — | —"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_DISTRIBUTIONS.md,# NIFTY V33 — Return magnitude and probability distributions,5532,"# NIFTY V33 — Return magnitude and probability distributions
+
+A direction probability, a point return and a full probability law answer different questions.
+
+The primitive laws retain 160 float 64 atoms; the equal pool has 320. Conditional residuals use a training-only ridge location, nested final 20% validation with a one-date gap, penalties 25/125, clipping at±5 training SD and an out-of-sample-to-in-sample residual inflation capped[1,2]. Hyperparameters are selected from past matured data only. Shallow trees have depth 2 and minimumleaf=max(20,n/6), mixed 50/50 withridge; they are a bounded alternative, not an unrestricted forest search. Gaussian and unit-variance t 6, historical and momentum/reversal controls are retained.
+
+| target | model | n | mae | mean_ae | median_absolute_error | rmse | bias | spearman | crps | cover50 | cover80 | cover90 | width80 | is80 | pit_ks_distance |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| daily | Gaussian | 217 | 0.007217 | 0.007217 | 0.005416 | 0.009578 | 0.000089 | -0.156801 | 0.005269 | 0.506912 | 0.751152 | 0.829493 | 0.020716 | 0.035397 | 0.057632 |
+| daily | Student | 217 | 0.007217 | 0.007217 | 0.005416 | 0.009578 | 0.000088 | -0.156771 | 0.005283 | 0.442396 | 0.714286 | 0.820276 | 0.018971 | 0.036013 | 0.063882 |
+| daily | control | 217 | 0.005389 | 0.005415 | 0.003897 | 0.007204 | 0.000338 | 0.602908 | 0.003978 | 0.529954 | 0.755760 | 0.843318 | 0.015906 | 0.027025 | 0.047149 |
+| daily | historical | 217 | 0.007229 | 0.007217 | 0.005372 | 0.009579 | 0.000077 | -0.156531 | 0.005309 | 0.423963 | 0.709677 | 0.811060 | 0.018030 | 0.036527 | 0.063882 |
+| daily | price | 217 | 0.007245 | 0.007234 | 0.005210 | 0.009703 | 0.000554 | -0.032613 | 0.005306 | 0.483871 | 0.764977"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_DOMESTIC.md,# NIFTY V33 — Domestic residual leadership,4236,"# NIFTY V33 — Domestic residual leadership
+
+Sector co-movement is not counted as independent information.
+
+## Fixed feature head
+
+Each prior sector return is residualized against NIFTY using a 60 session beta fit ending before that sector observation. Bank/financial/IT/auto/metal residuals and next 50/midcap/smallcap relative 5 session returns form the head. Twenty-two official domestic close series are inventoried, with unequal coverage. Sensex was not present as an authenticated frozen series and is explicitly unresolved. Native intraday relative sectors use only exact V17 snapshots;10:05 has no fabricated sector snapshot.
+
+The exact tested inputs are `dom_niftybank, dom_niftyfinancialservices, dom_niftyit, dom_niftyauto, dom_niftymetal, dom_niftynext50_r5, dom_niftymidcap150_r5, dom_niftysmallcap250_r5`. The training median/scaler, active columns, coefficients, penalty and residual inflation are archived for each fitted law.
+
+## Daily increments beyond price and current GIFT
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | -0.004514 | -0.002973 | -0.006421 | -0.000140 | 0.728111 |
+| gap | 217 | -0.002211 | -0.002760 | -0.001532 | -0.000058 | 0.894009 |
+| logrange | 217 | 0.001490 | -0.000114 | 0.003476 | 3.17299e-06 | 1.000000 |
+| logrv | 217 | 0.021906 | 0.012786 | 0.033189 | 4.11445e-07 | 1.000000 |
+| regular | 217 | -0.006959 | -0.002129 | -0.012936 | -0.000064 | 0.483871 |
+
+Positive gain favors the added group. Gap, regular and daily use Brier; log RV/log Range use squared log point error. CRPS is separately scored in the natural target units. Both comparison laws use identical dates and past-only fitting. The complete confirmation period is 2026-01-01 through 2026-11-17; earlier/la"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_EXAMPLES.md,# NIFTY V33 — Historical examples and forecast schema,1476,"# NIFTY V33 — Historical examples and forecast schema
+
+Twelve historical replay examples demonstrate the output contract; no new operational forecast is issued.
+
+[JSON schema](examples/forecast-schema.json) and [example receipt](examples/receipt.json) cover previous 18:15,08:55,10:20 and 15:00 at three 2026 historical dates each. Metadata contains issue timestamp, cutoff, reference price, per-source freshness and missing inputs. Opening law, both full/regular sign probabilities, unknown suffix sign, close/high/low quantiles, expected annualized RV5, range, variance, drawdown, fixed barriers and session behavior are generated from one joint law.
+
+Explanation fields report past-known group contributions, agreement/disagreement and source availability. Standardized model contributions are not causal importance. Historical model-performance fields use only earlier replay dates, not the example's own future outcomes. Calibration limits and research-exposed status remain visible. Full first-touch order and unsupported dealer/intraday option information are absent by design.
+
+[08:55example index](scenarios/index.csv) · [all historical JSON files](examples/) · [resolution sensitivity](audit/scenario-resolution.csv). The examples include only the frozen period ending November 17 and carryoperational_issue=false.
+
+All results are exposed historical research. No trade, operational forecast or model promotion is authorized by a score. [Research index](README.md).
+"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_EXECUTIVE.md,# NIFTY V33 — Daily NIFTY research findings,3701,"# NIFTY V33 — Daily NIFTY research findings
+
+**No new candidate qualifies: 0 of 72 primary cells pass every requirement.** The clearest historical information concerns the opening gap. Predicting the market's movement after the open remains much harder.
+
+The frozen dataset contains **466 sessions from January 1, 2025 through November 17, 2026**. The larger daily population provides 425 full-daily forecast origins at 08:55, including 217 confirmation dates in 2026. Intraday confirmation has 216 dates with complete regular-session minute data. All these observations are research-exposed; none is independent prospective validation.
+
+| Task | Model or reference | Cases | Accuracy | Brier |
+| --- | --- | --- | --- | --- |
+| Original opening gap, 08:55 | Exact protected V16 GIFT | 248 | 88.71% | 0.100841 |
+| Opening gap, 08:55 | Price + GIFT control | 217 | 90.32% | 0.085639 |
+| Full daily direction, 08:55 | Price + GIFT control | 217 | 73.73% | 0.188501 |
+| Regular-session direction | Simple price model | 217 | 52.53% | 0.249407 |
+| Full-day direction at 15:00 | Selected ridge | 216 | 94.91% | 0.041739 |
+| Unknown remaining direction at 15:00 | Best single group | 216 | 56.48% | 0.250286 |
+
+The two opening rows use different dates and recipes. They are not a prospective before-and-after comparison. At 15:00, most of the daily return is already observed. The 94.91% full-day accuracy does not apply to the unknown 31-minute buffered suffix; its Brier score remains close to the neutral 0.25 benchmark.
+
+The main findings are:
+
+- **Technical additions did not help daily direction.** The development-selected technical head worsens 2026 daily Brier from 0.188501 to 0.196651 and accuracy from 73.73% to 69.59%.
+- **Seven-session GIFT history has a risk nuance.** On 171 strictly observ"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_FUTURES.md,# NIFTY V33 — Futures OI and contract volume,2875,"# NIFTY V33 — Futures OI and contract volume
+
+Contract OI and volume do not establish trader intent or a qualified daily directional edge.
+
+## Fixed feature head
+
+Underlying-unit OI is divided by the dated lot and checked against integral contracts, using V19 unit reconciliation; traded volume remains contracts. Front basis, front/next curve, roll flag, front volume share, OI-change/volume,5 session ordinary OI, relative contract volume and price/OI sign interaction are tested. Expiry and roll metadata remain attached; zero activity is not a fresh quote. Publication is next session 08:15.
+
+The exact tested inputs are `front_basis, curve_30d, roll_event, front_volume_share, front_oi_change_over_volume, ordinary_oi_5, fut_volume_z, price_oi_interaction`. The training median/scaler, active columns, coefficients, penalty and residual inflation are archived for each fitted law.
+
+## Daily increments beyond price and current GIFT
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | -0.001122 | -0.002308 | 0.000345 | -0.000028 | 0.728111 |
+| gap | 217 | -0.003544 | 0.000778 | -0.008892 | -0.000053 | 0.875576 |
+| logrange | 217 | -0.000366 | -0.006314 | 0.006993 | -6.23226e-06 | 1.000000 |
+| logrv | 217 | -0.009621 | -0.019304 | 0.002358 | -7.67654e-08 | 1.000000 |
+| regular | 217 | -0.002575 | -0.001254 | -0.004209 | -0.000045 | 0.525346 |
+
+Positive gain favors the added group. Gap, regular and daily use Brier; log RV/log Range use squared log point error. CRPS is separately scored in the natural target units. Both comparison laws use identical dates and past-only fitting. The complete confirmation period is 2026-01-01 through 2026-11-17; earlier/later divide at July 1.
+
+These individual-group 2026 ro"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_GIFT_SEVEN.md,# NIFTY V33 — Seven-session GIFT weighting,13911,"# NIFTY V33 — Seven-session GIFT weighting
+
+The five predetermined seven-session weights do not establish a superior replacement for the latest eligible GIFT signal.
+
+Each history uses sessions t−7…t−1 and keeps current eligible GIFT separate. Raw price levels are never averaged. The source signal is the vendor alias log change against the previous matched 15:30 anchor. Equal weights are 1/7; linear weights are 1…7 normalized; exponential weights are 0.5^6…1 normalized. Volatility weights use inverse past 21 session signal SD, minimum 10 valid observations and 0.0005 floor. Reliability weights use inverse mean absolute past 42 session matured opening errors, minimum 10 and 0.0005 floor, estimated before each historical signal. If the seven source observations/weights are incomplete the aggregate is missing and the model falls back through the training-only scaler. Basislevel is diagnostic because dated GIFTcontract mapping is unavailable.
+
+## Exact protected references
+
+V16:248 mornings, Brier 0.100841452503,accuracy 88.70967742%,CRPS 0.001458802494; maximum replay error 8.67 e-19. V17 raw-overnight remains a distinct 0.100795063107 recipe on 248 mornings. Both are 08:55 same-session official opening gaps, not regular-session or monthly forecasts.
+
+## Added historical GIFT head,2026
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy | scheme |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | -0.002890 | -0.003837 | -0.001718 | -0.000059 | 0.737327 | equal |
+| gap | 217 | 0.000724 | 0.000481 | 0.001023 | 0.000026 | 0.894009 | equal |
+| logrange | 217 | 0.000762 | 0.000728 | 0.000805 | -0.000021 | 1.000000 | equal |
+| logrv | 217 | 0.006299 | 0.005132 | 0.007744 | -1.04358e-08 | 1.000000 | equal |
+| regular | 217 | -0.000150 | 0.001965 |"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_GLOBAL.md,# NIFTY V33 — International equity information,3876,"# NIFTY V33 — International equity information
+
+International information often overlaps current GIFT; more countries do not automatically add independent signals.
+
+## Fixed feature head
+
+The primary eight-field head uses latest eligible US/Nasdaq/Russell, Japan/Hong Kong, Germany/UK and VIX daily changes. The source inventory spans 52 valid foreign series, and a secondary regional composite uses all primary market countries. Returns are computed only after filtering 2025–2026; first missing return is never borrowed from 2024. Asian daily closes are previous completed markets at the morning issue, not fabricated same-day partial sessions.
+
+The exact tested inputs are `global_us_r1, global_ndx_r1, global_russell_r1, global_japan_r1, global_hong_kong_r1, global_germany_r1, global_uk_r1, global_vix_r1`. The training median/scaler, active columns, coefficients, penalty and residual inflation are archived for each fitted law.
+
+## Daily increments beyond price and current GIFT
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | -0.006360 | -0.005202 | -0.007793 | -0.000073 | 0.709677 |
+| gap | 217 | -0.006393 | 0.002347 | -0.017205 | -0.000065 | 0.880184 |
+| logrange | 217 | -0.003828 | -0.006646 | -0.000343 | -0.000040 | 1.000000 |
+| logrv | 217 | -0.005137 | -0.003373 | -0.007318 | -3.3636e-07 | 1.000000 |
+| regular | 217 | -0.000777 | 0.000653 | -0.002548 | -0.000034 | 0.539171 |
+
+Positive gain favors the added group. Gap, regular and daily use Brier; log RV/log Range use squared log point error. CRPS is separately scored in the natural target units. Both comparison laws use identical dates and past-only fitting. The complete confirmation period is 2026-01-01 through 2026-11-17; earlier/later di"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_LEADERBOARD.md,# NIFTY V33 — Complete model comparison,95127,"# NIFTY V33 — Complete model comparison
+
+There is no universal winner across opening, regular return, full-day nowcast, risk and path geometry.
+
+## Complete primary and clock leaderboard
+
+| clock | target | model | n | brier | correct | crps | mae | rmse | cover80 | cover90 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0700 | daily | GARCH | 217 | 0.250862 | 0.488479 | 0.005173 | 0.007217 | 0.009575 | 0.774194 | 0.857143 |
+| 0700 | daily | Gaussian | 217 | 0.250726 | 0.470046 | 0.005269 | 0.007217 | 0.009578 | 0.751152 | 0.829493 |
+| 0700 | daily | Gaussian_EGARCH | 217 | 0.250988 | 0.479263 | 0.005131 | 0.007217 | 0.009578 | 0.806452 | 0.880184 |
+| 0700 | daily | Student | 217 | 0.250703 | 0.474654 | 0.005283 | 0.007217 | 0.009578 | 0.714286 | 0.820276 |
+| 0700 | daily | Student_EGARCH | 217 | 0.251155 | 0.483871 | 0.005160 | 0.007217 | 0.009577 | 0.769585 | 0.875576 |
+| 0700 | daily | control | 217 | 0.194887 | 0.728111 | 0.004020 | 0.005549 | 0.007261 | 0.774194 | 0.861751 |
+| 0700 | daily | historical | 217 | 0.251847 | 0.460829 | 0.005309 | 0.007229 | 0.009579 | 0.709677 | 0.811060 |
+| 0700 | daily | momentum | 217 | 0.269910 | 0.483871 | 0.005491 | 0.007465 | 0.009807 | 0.691244 | 0.783410 |
+| 0700 | daily | neutral | 217 | 0.250000 | 0.502304 | 0.005273 | 0.007204 | 0.009529 | 0.709677 | 0.815668 |
+| 0700 | daily | price | 217 | 0.249146 | 0.511521 | 0.005306 | 0.007245 | 0.009703 | 0.764977 | 0.834101 |
+| 0700 | daily | reversal | 217 | 0.255039 | 0.511521 | 0.005357 | 0.007240 | 0.009754 | 0.691244 | 0.811060 |
+| 0700 | daily | selected_ridge | 217 | 0.200151 | 0.677419 | 0.004109 | 0.005668 | 0.007428 | 0.769585 | 0.861751 |
+| 0700 | gap | GARCH | 217 | 0.251132 | 0.497696 | 0.003453 | 0.004487 | 0.007247 | 0.875576 | 0.921659 |
+| 070"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_MULTIFACTOR.md,# NIFTY V33 — Complementarity and multi-factor models,10161,"# NIFTY V33 — Complementarity and multi-factor models
+
+Development-selected combinations do not beat every strong eligible same-clock benchmark.
+
+The development nominations were frozen before 2026 scoring:
+
+| target | groups |
+| --- | --- |
+| gap | None; exact control |
+| regular | technical + global + previous |
+| daily | technical |
+| logrv | iv + hf + global |
+| logrange | global + iv + hf |
+
+Each of 18 source heads was screened at 08:55 on 2025 walk-forward observations for five primitive objectives. At most the top 3 positive groups were retained. Confirmatory candidates areselected_ridge,selected_tree,best_single,and fixed 50/50 selected/control pool at four core clocks; intraday uses unknownremaining in place ofregular and suffix 1 mrisk in place offull RV5. There are 72 candidate target/clock/model cells. Ten other clocks use only frozen control/selected_ridge/historical and strong baseline diagnostics. Eighteen individual-head 2026 screens and all broader mechanisms remain exposed secondary evidence.
+
+| clock | target | model | gain_vs_control | later_gain | paired_parent_count | beat_every_eligible_parent_with_basic_gates | family_max_p | status | qualifies |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0855 | daily | best_single | -0.008150 | -0.000203 | 11 | False | 1.000000 | Failed hypothesis | False |
+| 0855 | daily | equal_pool | -0.002947 | 0.000594 | 11 | False | 1.000000 | Failed hypothesis | False |
+| 0855 | daily | selected_ridge | -0.008150 | -0.000203 | 11 | False | 1.000000 | Failed hypothesis | False |
+| 0855 | daily | selected_tree | -0.008998 | -0.012546 | 11 | False | 1.000000 | Failed hypothesis | False |
+| 0855 | gap | best_single | 0.000000 | 0.000000 | 13 | False | 1.000000 | Failed hypothesis | False |
+| 0855 | gap | "
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_NULLS.md,# NIFTY V33 — Selection nulls and falsification,8564,"# NIFTY V33 — Selection nulls and falsification
+
+The 99 null worlds repeat the registered selection procedure; their conditioning limits remain explicit.
+
+Whole 21/42 session outcome-vector blocks are permuted separately inside development/confirmation and regular-minute-coverage strata; leftover blocks are retained. Raw inputs, availability transforms, frozen archived parents and monthly variance-state references are conditional. These are not 99 new markets or 99 independent sample replications. They are not an upstream raw acquisition/calendar/model-vintage refit.
+
+Each world recomputes target-dependent past GIFT error bias/reliability, all 18 development feature heads for all 5 targets, positive top 3 nomination, nested penalties, training normalization, selected_ridge/tree/best_single/pool confirmation, and development-derived practical scales. Familymaximum ranks account for selection across 72 candidate cells. Individual and family ranks use(1+exceedances)/100.
+
+| clock | target | model | gain | normalized_gain | individual_p | family_max_p |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0855 | gap | selected_ridge | 0.000000 | 0.000000 | 0.190000 | 1.000000 |
+| 0855 | gap | selected_tree | -0.016269 | -6.507488 | 0.950000 | 1.000000 |
+| 0855 | gap | best_single | 0.000000 | 0.000000 | 0.260000 | 1.000000 |
+| 0855 | gap | equal_pool | 0.000000 | 0.000000 | 0.350000 | 1.000000 |
+| 0855 | regular | selected_ridge | -0.005492 | -2.123359 | 0.710000 | 1.000000 |
+| 0855 | regular | selected_tree | -0.010449 | -4.040208 | 0.940000 | 1.000000 |
+| 0855 | regular | best_single | -0.003787 | -1.464364 | 0.830000 | 1.000000 |
+| 0855 | regular | equal_pool | -0.000718 | -0.277592 | 0.470000 | 1.000000 |
+| 0855 | daily | selected_ridge | -0.008150 | -3.259865 | 0.810000 | 1.0"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_OPENING.md,# NIFTY V33 — D1 opening-gap prediction,4217,"# NIFTY V33 — D1 opening-gap prediction
+
+Opening direction is the strongest daily directional relationship, and much of it was already established by V16/V17.
+
+D1 is O/Cprev−1. Current official O is unknown at every premarket clock. The new 08:55 control uses recent completed cash returns/risk and current eligible GIFT/basis/error history. Missing current GIFT is explicitly imputed from training and cannot be called a live fresh GIFT quote.
+
+| model | n | brier | log_loss | correct | balanced_accuracy | auc | base_positive_rate | crps | mae | rmse | cover80 | width80 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| best_single | 217 | 0.085639 | 0.292399 | 0.903226 | 0.903330 | 0.959098 | 0.497696 | 0.001514 | 0.001992 | 0.003484 | 0.843318 | 0.006481 |
+| control | 217 | 0.085639 | 0.292399 | 0.903226 | 0.903330 | 0.959098 | 0.497696 | 0.001514 | 0.001992 | 0.003484 | 0.843318 | 0.006481 |
+| selected_ridge | 217 | 0.085639 | 0.292399 | 0.903226 | 0.903330 | 0.959098 | 0.497696 | 0.001514 | 0.001992 | 0.003484 | 0.843318 | 0.006481 |
+| equal_pool | 217 | 0.085639 | 0.292399 | 0.903226 | 0.903330 | 0.959098 | 0.497696 | 0.001514 | 0.001992 | 0.003484 | 0.843318 | 0.006481 |
+| latestGIFT | 210 | 0.086147 | 0.292091 | 0.909524 | 0.909561 | 0.947433 | 0.495238 | 0.001488 | 0.002024 | 0.002799 | 0.742857 | 0.005572 |
+| basisGIFT | 210 | 0.086595 | 0.293351 | 0.900000 | 0.900127 | 0.947977 | 0.495238 | 0.001482 | 0.002013 | 0.002791 | 0.747619 | 0.005573 |
+| selected_tree | 217 | 0.101908 | 0.337425 | 0.889401 | 0.889696 | 0.956380 | 0.497696 | 0.001825 | 0.002365 | 0.004202 | 0.774194 | 0.006721 |
+| neutral | 217 | 0.250000 | 0.693147 | 0.497696 | 0.500000 | 0.500000 | 0.497696 | 0.003490 | 0.004467 | 0.007229 | 0.682028 | 0.009327 |
+| Gauss"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_OPTIONS.md,# NIFTY V33 — Strike-level options intelligence,8375,"# NIFTY V33 — Strike-level options intelligence
+
+The corrected next-live-expiry OI increment is small and uncertain; no new support/resistance rule qualifies.
+
+## Corrected next-live-expiry evidence
+
+The original source head intentionally represents the last session's front-expiry activity. The final audit found 99 expiry-day source rows, of which 98 precede an in-scope next forecast. These expired contracts cannot be represented as current live OI walls. The original primary scores are retained as lagged-activity tests. A separate corrected reconstruction selects the earliest expiry surviving the next forecast day, from the same prior EOD chain and next 08:15 release. This is exposed source-quality sensitivity, outside the original 99 world selection family; it cannot independently qualify a candidate.
+
+| kind | model | n | brier | mean_distance | event_rate |
+| --- | --- | --- | --- | --- | --- |
+| OI_peak | distance_IV | 423 | 0.081129 | 0.033756 | 0.101655 |
+| OI_peak | distance_IV_OI | 423 | 0.080490 | 0.033756 | 0.101655 |
+| random_strike | distance_IV | 434 | 0.046316 | 0.059003 | 0.050691 |
+| random_strike | distance_IV_OI | 434 | 0.046300 | 0.059003 | 0.050691 |
+| round_number | distance_IV | 432 | 0.230980 | 0.002075 | 0.636574 |
+| round_number | distance_IV_OI | 432 | 0.231091 | 0.002075 | 0.636574 |
+
+| kind | n_events | n_dates | gain | ESS | lower5 | upper5 | lower10 | upper10 | lower21 | upper21 | lower42 | upper42 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OI_peak | 423 | 217 | 0.000672 | 217.000000 | -0.000969 | 0.002330 | -0.000950 | 0.002304 | -0.000752 | 0.002335 | -0.001097 | 0.002713 |
+| random_strike | 434 | 217 | 0.000016 | 194.852357 | -0.000301 | 0.000334 | -0.000251 | 0.000290 | -0.000232 | 0.000230 | -0"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_PARTICIPANTS.md,# NIFTY V33 — Participant and institutional positioning,2351,"# NIFTY V33 — Participant and institutional positioning
+
+Exchange-wide participant positioning is not NIFTY-specific participant identity.
+
+## Fixed feature head
+
+FII/DII/Pro/Client index-futures own-side ratios, FII 1/5 changes, concentration and participant volume activity are delayed until next session 08:15. The source covers exchange-wide index derivatives; it cannot identify NIFTY-only holdings, dealer positions or signed aggressive flow. Gross/net ratios and changes are mechanically distinct from cash net flow; publication allowance is an assumption retained from V19/V20.
+
+The exact tested inputs are `FII_index_futures_own_ratio, FII_index_futures_d1, FII_index_futures_d5, DII_index_futures_own_ratio, Pro_index_futures_own_ratio, Client_index_futures_own_ratio, index_futures_detail_hhi, participant_volume_z`. The training median/scaler, active columns, coefficients, penalty and residual inflation are archived for each fitted law.
+
+## Daily increments beyond price and current GIFT
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | -0.009445 | -0.004235 | -0.015890 | -0.000152 | 0.682028 |
+| gap | 217 | -0.002454 | -0.005122 | 0.000845 | -0.000033 | 0.866359 |
+| logrange | 217 | -0.009012 | -0.013474 | -0.003491 | -0.000058 | 1.000000 |
+| logrv | 217 | -0.026484 | -0.013999 | -0.041930 | -3.11947e-07 | 1.000000 |
+| regular | 217 | -0.003731 | -0.002935 | -0.004715 | -0.000019 | 0.520737 |
+
+Positive gain favors the added group. Gap, regular and daily use Brier; log RV/log Range use squared log point error. CRPS is separately scored in the natural target units. Both comparison laws use identical dates and past-only fitting. The complete confirmation period is 2026-01-01 through 2026-11-17"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_PREVIOUS_SESSION.md,# NIFTY V33 — Previous-session closing behavior,2178,"# NIFTY V33 — Previous-session closing behavior
+
+Previous closing structure has isolated point changes; it does not yield a qualified new forecast.
+
+## Fixed feature head
+
+Close location, upper/lower wicks, signed body/range, prior gap/RTH, last 15/30/60 minute movement, closing acceleration, consecutive closes and range compression use completed prior sessions. Mechanical 5 session high/low and pivots are stored; no retrospectively identified unconfirmed swing is an input.
+
+The exact tested inputs are `close_location, upper_wick, lower_wick, body_range, prior_gap, prior_rth, last15, last30, last60, closing_accel, consecutive_closes, range_compression`. The training median/scaler, active columns, coefficients, penalty and residual inflation are archived for each fitted law.
+
+## Daily increments beyond price and current GIFT
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | -0.002842 | -0.000778 | -0.005395 | -0.000087 | 0.718894 |
+| gap | 217 | 0.005291 | 0.012908 | -0.004132 | -0.000010 | 0.898618 |
+| logrange | 217 | -0.000376 | -0.001453 | 0.000956 | -0.000034 | 1.000000 |
+| logrv | 217 | 0.032931 | 0.029088 | 0.037686 | 4.67519e-07 | 1.000000 |
+| regular | 217 | 0.001771 | 0.002971 | 0.000285 | 4.51336e-06 | 0.548387 |
+
+Positive gain favors the added group. Gap, regular and daily use Brier; log RV/log Range use squared log point error. CRPS is separately scored in the natural target units. Both comparison laws use identical dates and past-only fitting. The complete confirmation period is 2026-01-01 through 2026-11-17; earlier/later divide at July 1.
+
+These individual-group 2026 rows are descriptive, with the registered development choice and its full reselection controls reported separa"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_PRIOR_NOVELTY.md,# NIFTY V33 — V1–V32 inventory and V33 novelty,6996,"# NIFTY V33 — V1–V32 inventory and V33 novelty
+
+V33 extends daily objectives; it does not reset the research history or erase failed daily tests.
+
+| version | review |
+| --- | --- |
+| V1 | Original daily technical/global group experts and source audit; legacy original tree. |
+| V2 | Adaptive group mixtures and horizon extensions in original tree; no distinct numbered V2 folder. |
+| V3 | Monthly nested selector;76origins,4disjoint outcomes, exposed model selection. |
+| V4 | Empirical/regime/Student/residual coherent laws; small fixed family. |
+| V5 | Weekly native internal/ETF signals;92origins,19disjoint; postselected removal gains. |
+| V6 | Monthly weekly-state aggregation; overlap and sample-size limits. |
+| V7 | Cross-sectional synchronization/state transitions and accelerations. |
+| V8 | Duplicate invariance and residualized domestic rotation; weekly point gains. |
+| V9 | Monthly multiscale states, distributed lags and shared horizon estimates. |
+| V10 | Training selection/85-date composition;155configurations/67,514forecasts. |
+| V11 | Official domestic/equal-weight breadth;205configurations/89,145forecasts; uncertainty spans zero. |
+| V12 | 787,100NIFTY EOD derivatives records;19,389risk-neutral expiry laws; IV and price quality. |
+| V13 | Volatility models and coherent OHLC paths; rawIV/GJR/range/barrier baselines. |
+| V14 | HF intraday structure, HAR/jump measures, interval/calibration/path corrections. |
+| V15 | Forecast revision and observed-prefix attribution; unknown residual targets. |
+| V16 | Exact before-auction opening GIFT reference0.100841Brier/88.71%/248; native09:10 timing separated. |
+| V17 | 3,200authentic intraday snapshots/400days, GIFT clocks and native breadth/surprise residual tests. |
+| V18 | 345,226raw announcements;52,121deduplicated timed "
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_REGULAR.md,# NIFTY V33 — D2 regular-session direction,3607,"# NIFTY V33 — D2 regular-session direction
+
+No qualified premarket prediction of the regular-session sign is established.
+
+D2 is C/O−1. At 08:55,realized O is absent from every input; joint scenarios simulate O and C together. Premarket historical gap/GIFT can condition a regular-session law, but the realized same-day gap cannot.
+
+| model | n | brier | log_loss | correct | balanced_accuracy | auc | base_positive_rate | crps | mae | rmse | cover80 | width80 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| price | 217 | 0.249407 | 0.692095 | 0.525346 | 0.524172 | 0.537341 | 0.493088 | 0.003874 | 0.005329 | 0.007045 | 0.764977 | 0.016001 |
+| neutral | 217 | 0.250000 | 0.693147 | 0.493088 | 0.500000 | 0.500000 | 0.493088 | 0.003875 | 0.005306 | 0.006962 | 0.732719 | 0.014425 |
+| gap_conditional | 217 | 0.250091 | 0.693150 | 0.520737 | 0.518352 | 0.515973 | 0.493088 | 0.003873 | 0.005329 | 0.007026 | 0.769585 | 0.015915 |
+| historical | 217 | 0.251042 | 0.695236 | 0.506912 | 0.500000 | 0.442184 | 0.493088 | 0.003894 | 0.005336 | 0.006990 | 0.732719 | 0.014400 |
+| GARCH | 217 | 0.251198 | 0.695547 | 0.465438 | 0.461512 | 0.457519 | 0.493088 | 0.003853 | 0.005332 | 0.006989 | 0.774194 | 0.016774 |
+| Gaussian_EGARCH | 217 | 0.251295 | 0.695741 | 0.474654 | 0.470858 | 0.450807 | 0.493088 | 0.003847 | 0.005332 | 0.006990 | 0.801843 | 0.017515 |
+| Student_EGARCH | 217 | 0.251406 | 0.695965 | 0.470046 | 0.466185 | 0.457944 | 0.493088 | 0.003848 | 0.005332 | 0.006990 | 0.792627 | 0.016597 |
+| Gaussian | 217 | 0.251469 | 0.696088 | 0.479263 | 0.475021 | 0.432795 | 0.493088 | 0.003881 | 0.005332 | 0.006990 | 0.751152 | 0.015611 |
+| Student | 217 | 0.252033 | 0.697220 | 0.470046 | 0.465675 | 0.413551 | 0.493088 | 0.003892 | 0.005332 | 0.006990 | 0.728"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_REMAINING.md,# NIFTY V33 — D4 unknown remaining session and next full session,13942,"# NIFTY V33 — D4 unknown remaining session and next full session
+
+The still-unknown suffix remains difficult even when the final full-day outcome is easy to nowcast.
+
+D4 uses the latest authenticated cash minuteclose whose close+60 seconds is no later than issue. The target is official close / buffered mark−1. Full-day sign/range laws, unknown suffix laws, and next-full-session laws are separate. The jointprefix_onlylaw keeps the exact observed opening/close path/high/low and draws only a historical unknown suffix. It is the relevant observed-prefix baseline.
+
+| clock | model | n | brier | correct | balanced_accuracy | crps | cover80 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1020 | neutral | 216 | 0.250000 | 0.490741 | 0.500000 | 0.003094 | 0.736111 |
+| 1020 | historical | 216 | 0.251157 | 0.449074 | 0.445712 | 0.003105 | 0.731481 |
+| 1020 | Gaussian | 216 | 0.251502 | 0.490741 | 0.487822 | 0.003099 | 0.759259 |
+| 1020 | Gaussian_EGARCH | 216 | 0.251737 | 0.467593 | 0.465094 | 0.003065 | 0.833333 |
+| 1020 | Student_EGARCH | 216 | 0.251768 | 0.476852 | 0.474185 | 0.003054 | 0.814815 |
+| 1020 | GARCH | 216 | 0.252180 | 0.476852 | 0.474185 | 0.003088 | 0.787037 |
+| 1020 | Student | 216 | 0.252315 | 0.490741 | 0.487822 | 0.003101 | 0.731481 |
+| 1020 | gap_conditional | 216 | 0.254412 | 0.472222 | 0.472041 | 0.003103 | 0.800926 |
+| 1020 | price | 216 | 0.260871 | 0.481481 | 0.481818 | 0.003150 | 0.796296 |
+| 1020 | control | 216 | 0.262126 | 0.462963 | 0.463293 | 0.003149 | 0.791667 |
+| 1020 | equal_pool | 216 | 0.266837 | 0.462963 | 0.463808 | 0.003208 | 0.810185 |
+| 1020 | best_single | 216 | 0.270003 | 0.453704 | 0.455232 | 0.003199 | 0.791667 |
+| 1020 | selected_tree | 216 | 0.270650 | 0.481481 | 0.482504 | 0.003229 | 0.791667 |
+| 1020 | reversal | 216 | 0.27"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_RISK.md,# NIFTY V33 — D6 volatility and range,10283,"# NIFTY V33 — D6 volatility and range
+
+Risk information is more useful than new directional indicators, but no tested risk candidate clears every benchmark and uncertainty gate.
+
+Keep daily close squared return, absolute arithmetic daily return, overnight loggap², regular-session RV5, minute-suffix RV1, high-low logrange and close-grid drawdown separate. Regular RV5 averages five edge-completed 5 minute grids. Annualized realized volatility is√(252*RV5). Official close reconciliation is outside regular RV5 and enters the V27 total quadratic variation proxy separately.
+
+| clock | target | model | n | primary_loss | crps | qlike | cover80 | cover90 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0855 | logrange | GARCH | 217 | 0.337904 | 0.003536 | — | 0.691244 | 0.751152 |
+| 0855 | logrange | Gaussian_EGARCH | 217 | 0.519668 | 0.004258 | — | 0.686636 | 0.778802 |
+| 0855 | logrange | HAR | 217 | 0.170130 | 0.002408 | — | 0.788018 | 0.880184 |
+| 0855 | logrange | Student_EGARCH | 217 | 0.621184 | 0.004015 | — | 0.672811 | 0.778802 |
+| 0855 | logrange | control | 217 | 0.179120 | 0.002432 | — | 0.778802 | 0.898618 |
+| 0855 | logrange | historical | 217 | 0.222212 | 0.002838 | — | 0.760369 | 0.861751 |
+| 0855 | logrange | raw_IV_mapped | 217 | 0.428241 | 0.004730 | — | 0.746544 | 0.889401 |
+| 0855 | logrange | selected_ridge | 217 | 0.162767 | 0.002357 | — | 0.783410 | 0.880184 |
+| 0855 | logrange | selected_tree | 217 | 0.170255 | 0.002381 | — | 0.783410 | 0.889401 |
+| 0855 | logrv | GARCH | 217 | 0.453008 | 0.000018 | 0.274884 | 0.834101 | 0.926267 |
+| 0855 | logrv | Gaussian_EGARCH | 217 | 0.619147 | 0.000018 | 0.518430 | 0.847926 | 0.912442 |
+| 0855 | logrv | HAR | 217 | 0.336319 | 0.000016 | 0.178833 | 0.801843 | 0.866359 |
+| 0855 | logrv | Student_EGARCH | "
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_STATES.md,# NIFTY V33 — Conditional market states and D8 behavior,9691,"# NIFTY V33 — Conditional market states and D8 behavior
+
+Past-known states define diagnostics; future-defined session classes are labels only.
+
+State cuts use development-period prior cash volatility and past momentum; expiry proximity is known contract metadata. No state is defined from the same future outcome and then fed into its forecast. The high/low known volatility split is the 2025 median prior log SD, fixed for 2026.
+
+| target | model | state | n | brier | correct | crps |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | control | known_high_vol | 167 | 0.183039 | 0.742515 | 0.004184 |
+| daily | control | known_low_vol | 50 | 0.206743 | 0.720000 | 0.003287 |
+| daily | selected_ridge | known_high_vol | 167 | 0.188009 | 0.736527 | 0.004386 |
+| daily | selected_ridge | known_low_vol | 50 | 0.225515 | 0.560000 | 0.003431 |
+| daily | selected_tree | known_high_vol | 167 | 0.185764 | 0.724551 | 0.004433 |
+| daily | selected_tree | known_low_vol | 50 | 0.236694 | 0.560000 | 0.003599 |
+| gap | control | known_high_vol | 167 | 0.078122 | 0.922156 | 0.001565 |
+| gap | control | known_low_vol | 50 | 0.110746 | 0.840000 | 0.001342 |
+| gap | selected_ridge | known_high_vol | 167 | 0.078122 | 0.922156 | 0.001565 |
+| gap | selected_ridge | known_low_vol | 50 | 0.110746 | 0.840000 | 0.001342 |
+| gap | selected_tree | known_high_vol | 167 | 0.088357 | 0.922156 | 0.001930 |
+| gap | selected_tree | known_low_vol | 50 | 0.147170 | 0.780000 | 0.001474 |
+| logrange | control | known_high_vol | 167 | 0.000000 | 1.000000 | 0.002465 |
+| logrange | control | known_low_vol | 50 | 0.000000 | 1.000000 | 0.002320 |
+| logrange | selected_ridge | known_high_vol | 167 | 0.000000 | 1.000000 | 0.002394 |
+| logrange | selected_ridge | known_low_vol | 50 | 0.000000 | 1.000000 | 0.002232 |
+| l"
+artifacts/nifty_forecast_v33/2026-11-30/run-001/V33_TECHNICAL.md,# NIFTY V33 — Moving averages and technical indicators,2611,"# NIFTY V33 — Moving averages and technical indicators
+
+The fixed technical head does not establish incremental daily direction beyond recent returns and current GIFT.
+
+## Fixed feature head
+
+The database computes SMA/EMA at 5,9,10,20,21,50,100,200 sessions. Each has one-step and five-step log slopes, ATR/volatility normalization, acceleration and distance; SMA log-linear slope is separately calculated. MACD 12/26, RSI14, ADX14,20 day Bollinger position/width, Donchian distance, ATR14, past return persistence and support extrema are mechanical. The bounded 12 input head uses EMA5/21/50 and SMA21 plus fixed oscillator/trend measures; untested stored periods are not optimized discoveries. Recent 1/5/21 returns, risk and GIFT remain controls.
+
+The exact tested inputs are `ema5_slope, ema21_slope, ema50_slope, sma21_lrslope, ema21_accel, ema21_distance, cross5_21, macd, rsi14, adx14, bbpos20, donchian20`. The training median/scaler, active columns, coefficients, penalty and residual inflation are archived for each fitted law.
+
+## Daily increments beyond price and current GIFT
+
+| target | n | gain | early_gain | late_gain | CRPS_gain | accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| daily | 217 | -0.008150 | -0.014574 | -0.000203 | -0.000188 | 0.695853 |
+| gap | 217 | -0.003113 | -0.004402 | -0.001519 | -0.000031 | 0.894009 |
+| logrange | 217 | 0.002640 | 0.007966 | -0.003949 | 0.000044 | 1.000000 |
+| logrv | 217 | -0.008598 | 0.044875 | -0.074750 | 3.52554e-07 | 1.000000 |
+| regular | 217 | -0.003787 | -0.004705 | -0.002651 | -0.000047 | 0.497696 |
+
+Positive gain favors the added group. Gap, regular and daily use Brier; log RV/log Range use squared log point error. CRPS is separately scored in the natural target units. Both comparison laws use identical dates and p"

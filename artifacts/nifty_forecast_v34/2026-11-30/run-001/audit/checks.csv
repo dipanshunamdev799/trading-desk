@@ -1,0 +1,21 @@
+check,passed,detail
+frozen feature source,True,2026-11-30T15:19:58.665710+00:00
+frozen target source,True,32914
+no pre2025/postfreeze days,True,"['2025-01-01', '2026-11-17']"
+case uniqueness,True,32914
+strict future start,True,0
+buffered quote guard,True,60000000000
+label maturity after target,True,0
+source timestamps,True,126287
+return compounding,True,3.148523108897905e-16
+no target beyond session close,True,0
+fixed horizon duration,True,0
+128 independent raw target rebuilds,True,"{'return_error': 0.0, 'risk_error': 1.3552527156068805e-20, 'range_error': 0.0}"
+future raw minute poisoning,True,0.0
+future training input/label poisoning,True,0
+duplicate feature invariance,True,0.0
+corrected inner training minimum,True,"{'inner_dates': 32, 'validation_dates': 7}"
+independent CDF CRPS,True,4.440892098500626e-16
+native publication buffers,True,160362
+coarse index not five-minute lead,True,64536
+every actual law primary loss reconstruction,True,1.5631940186722204e-13

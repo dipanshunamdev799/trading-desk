@@ -1,0 +1,13 @@
+{
+  "notes": [
+    "Initial data-build attribute collision on a column named isin was corrected before source freeze; unsuccessful attempt did not produce cases.csv.gz.",
+    "The first score run used unary minus on a boolean array; corrected before any completed score table.",
+    "A null batch was interrupted before producing output to optimize a wide-row permutation loop; compact tuple lookup preserves mappings and world0 is compared with the scalar actual implementation.",
+    "The initial simple-score loop was interrupted for equivalent batching by gap sign; completed score recipes and independent numerical validation define the final implementation.",
+    "A4 null controls were corrected to include the first2025RTH donor even when its previous-close/gap label is absent; both A4and A7world0are independently exact before null ranks.",
+    "The first final-QA pass correctly noticed the manifest was not yet present. QA now explicitly marks that one final-seal link as planned; post-seal verification requires it to exist.",
+    "Secondary ADX/candle and dwell/retest heads were added as explicitly exploratory representations to complete the requested mechanisms. They are outside the frozen416primary cells and do not inherit its p-values.",
+    "The first report-generator syntax/formatter attempts were corrected before any final report seal; final links, counts, source hashes and JSON/NPZ parsing are verified."
+  ],
+  "failed_hypotheses": "Retained in all cell, control, null and uncertainty outputs; no failed result was deleted to improve classification."
+}

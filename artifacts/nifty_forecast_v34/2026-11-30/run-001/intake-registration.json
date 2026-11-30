@@ -1,0 +1,77 @@
+{
+  "utc": "2026-11-30T15:04:22.245052+00:00",
+  "scope": [
+    "2025-01-01",
+    "2026-11-17"
+  ],
+  "development_end": "2025-12-31",
+  "exposure": "All historical data research-exposed; chronological2026confirmation is not an independent holdout.",
+  "tracks": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L"
+  ],
+  "A": "Exact original217V33control cases and160atom laws, reproduce original31innerlabel recipe without silentlyrepairing protectedparent. A0neutral;A1pastfrequency;A2GIFTsign conditionalempirical+fallback;A3protectedgap+zero-median symmetricRTH;A4protectedgap+historicalindependentRTH;A5protectedgap+kernel gap-conditionedRTH;A6exactV33daily;A7twoheadjoint pastpairedgap/RTH. Same217dates plus observedGIFTcommonpopulation. ReportproperBrier/logloss/CRPS/calibration/meanreturn/closingpriceerrors, extra-vs-lost correctdates.32switch diagnostic over opening sign/magnitude,RTHlocation,residualdependence,otherprice inA7;Shapleyisrecipe-specific forecast attribution, not causalshareofA6accuracy.",
+  "target_definitions": {
+    "fixed": "Return from unavailable-at-issue minuteclose at decisiontime to minuteclose at decision+H; actualinitialprice is LABELONLY, neverinput. Interval is physicallyfuture. H5/15/30/60/90/120 cannot extendregularclose.",
+    "buffered": "Lasteligibleminuteclose(decision\u221260seconds) to samefutureendpoint; contains oneelapsedbutunreported minute, explicitlydifferent fromfixedfuture.",
+    "next_completed_bar": "Lasteligiblebufferedmark to nextbarclose(decision); elapsedatdecision butnotyetreported, diagnosticonly, neverclaimedfuture.",
+    "remaining": "Fixedfuture decision-close to officialNSEclose; bufferedmark-to-officialclose separate. CashminuteQV excludes officialclosing reconciliation; returntargetincludes it. Labelmature18:00conservatively.",
+    "risk": "StrictfutureminuteQV1,5moffsetsensitivity,high/low/range/closegriddrawdown,barriers\u00b1.25/.5/.75%,absolute/squaredreturn,expansionclasses. No intrabarorder."
+  },
+  "clocks": [
+    "0925",
+    "0940",
+    "1005",
+    "1020",
+    "1100",
+    "1130",
+    "1230",
+    "1330",
+    "1400",
+    "1430",
+    "1500"
+  ],
+  "horizons": [
+    5,
+    15,
+    30,
+    60,
+    90,
+    120,
+    0
+  ],
+  "primary_clocks": [
+    "0925",
+    "1020",
+    "1230",
+    "1400"
+  ],
+  "primary_horizons": [
+    15,
+    30,
+    60,
+    0
+  ],
+  "population": "Maximum authentic bufferedmark and completefutureinterval support, including usablepartialdays. Specialsessions withauthschedule retainedseparately; no inventedregularbars. Primaryregularhoursdatecluster. No per-minute independent-observation assumption.",
+  "source_rules": "V33sealedsourcepanelswithtrueasofearlierclock only, updateactualNIFTYminute+60seconds; rawdomestic/stock5min end+5minutes; rawforeignlast_possible_end/publicationguards; corrected next-liveexpiry priorEODonly next08:15; no intradaychain/Greeks/dealerfabrication. Original17surprise panel replayplusgenuinenewfixedfuturetargets.",
+  "feature_screen": "Atmost12fixedsourceheads: opening_surprise,MTF,price_structure,domestic_residual,F&O,globalinteraction,participant_eventcontext,5sevenmemoryschemes. Comparetorawprice+actualgap+duration+priorrisk+GIFTcontrols. Head<=12inputs;MTFdatabasebroaderthanhead. Memorypreceding7sessionsonly; allperiods2025onward.",
+  "models": "Pooled acrossclock/H with1/sqrt(H/375) deterministicresponse scaling; no futurevolnormalizer. Date-equalweights(sumweights=distinctdates), notrow-equalreplication. Monthlyfrozenridgeheads withnestedpenalties25/125, min40maturedistinctdates,max252;innertrain>=32distinctdates,val>=6,oneWHOLEdategap. Priordatesonly; no same-date labels enter any fit. Date-weightedlogistic and depth2tree secondary diversity. Baseline historicalsameclock/H, momentum/reversal,rawprice,actualgapconditionals,HAR/timeofday/prefixrate/ATR/IVrisk. Exactparentfallbackifnewsourceinsufficient.",
+  "selection": "Developmentonly monthlywalkforwardgroupcomparisons, aggregateequaldate andequalprimarycellweights. Nominate up to2positivegroups perreturn/risk functional. Freezeexactheads/thresholds after2025screen before2026scores. Primaryallfixedgroups+nominatedcombination across16clock/Hcells forreturnBrier andvarianceQLIKE, plusA6/A7vsstronggapbaseline. Maxfamilyrank includesallthesecells; no choosingbestconfirmationclockwithoutcorrection.",
+  "risk_fitting": "PredictlogQV then residualexpectationcorrection; primaryvarianceQLIKEusesEvariance, propervarianceCRPSsecondary. Sameclock/Hpastresidualdonors. CommonpastHARrisknormalizationforreturnlaws toseparatefeaturelocationfromconditionalvolinformation.",
+  "nulls": "99conditionaloutcomeworlds,21/42dateblocks withseededrandomstartingrotation, sameblockmappingacrossallclock/Hwheretargetsupportpermits. Preserveavailabilitystrata anddevelopment/confirmationseparation. Repeatmonthlyinnerselection,allgroupdevelopmentranking,top2nomination,combo refit andcellselection. Sourceavailability/rawmarkettransforms andprotectedV33parentsconditional, explicitlynotafullrawmarketrefit. TrackApairedgap/RTHnullseparateconditionalcomponentworlds. OriginalV33parenttrainingnotchanged.",
+  "thresholds": "Freezeafterdevelopment:directionmax(.0025,1%devbaseBrier);varianceQLIKEmax(.01,2%devHARQLIKE);intradayreturnCRPSmax(.00001,2%devbaseCRPS);dailyCRPSmax(.00005,2%devbase). Needstrongesteligiblematchedbaseline practicalsuccess,later>0,>=60%positivequarters,21/42paired95%lower>0,familymaxp<=.05,80/90coverageerrorincrease<=.02,width<=1.25,parentfallback,numerics/sourceproof. Positiveweakbaselinegainalone cannotqualify.",
+  "uncertainty": "Aggregatewithintradingdate beforeinference, all11clocks/horizons aredependent. Datesasbootstrapunits,5/10/21/42blocks,1000draws,quarter/month/earlylateandESS;intradaywindowsnotnewindependentexperiments.",
+  "falsification": "Addedfeaturesdelayonefullsession andpast-onlyrandomizeddate lead; matchedgap-only,rawreturnderivedindicatorcontrols,randomhistoricalandroundlevels,correctliveexpiry,signneutralizedmovementlaws,sourcefuturepoison,duplicateinvariance,independentCDFscorecheck. No retroactivefutureclassfeatures.",
+  "coherent_laws": "Jointunobservedlagmark-to-issuemovement plus normalizedfutureprofilefrompastpairedsametime/Hdonors;currenttrueissueprice isneverinput. FutureOHLCandpositiveQV/scenariosderivedfromonefuturelaw,returncompoundingholds. No observedprefixriskcredit. Targetsanddonorrecipesretained.",
+  "restrictions": "Researchonly; no orders/trades/capital/operationalforecasts/schedulerchanges/promotions/2027;preserveeverypredecessor andpostfreeze. Noautomaticdaily-to-weekly/monthlycompounding."
+}
