@@ -1,0 +1,228 @@
+{
+  "utc": "2026-11-30T13:16:45.469609+00:00",
+  "before_confirmatory_scoring": true,
+  "development_last": "2025-12-31",
+  "source_panel_sha256": "14323515d6f29b8ce6dbff1051b2e13ba67b8ee4869467797a35411f031db915",
+  "development_sha256": "92fcc54d929a0e3b574d1d162e5c5e21902fc1d2669610a70b04ef53745bb04b",
+  "groups": {
+    "technical": [
+      "ema5_slope",
+      "ema21_slope",
+      "ema50_slope",
+      "sma21_lrslope",
+      "ema21_accel",
+      "ema21_distance",
+      "cross5_21",
+      "macd",
+      "rsi14",
+      "adx14",
+      "bbpos20",
+      "donchian20"
+    ],
+    "previous": [
+      "close_location",
+      "upper_wick",
+      "lower_wick",
+      "body_range",
+      "prior_gap",
+      "prior_rth",
+      "last15",
+      "last30",
+      "last60",
+      "closing_accel",
+      "consecutive_closes",
+      "range_compression"
+    ],
+    "domestic": [
+      "dom_niftybank",
+      "dom_niftyfinancialservices",
+      "dom_niftyit",
+      "dom_niftyauto",
+      "dom_niftymetal",
+      "dom_niftynext50_r5",
+      "dom_niftymidcap150_r5",
+      "dom_niftysmallcap250_r5"
+    ],
+    "futures": [
+      "front_basis",
+      "curve_30d",
+      "roll_event",
+      "front_volume_share",
+      "front_oi_change_over_volume",
+      "ordinary_oi_5",
+      "fut_volume_z",
+      "price_oi_interaction"
+    ],
+    "options": [
+      "oi_pc",
+      "oi_pc_change",
+      "vol_pc",
+      "call_hhi",
+      "put_hhi",
+      "call_peak_moneyness",
+      "put_peak_moneyness",
+      "call_near_share",
+      "put_near_share",
+      "option_dte",
+      "call_vol_oi",
+      "put_vol_oi"
+    ],
+    "global": [
+      "global_us_r1",
+      "global_ndx_r1",
+      "global_russell_r1",
+      "global_japan_r1",
+      "global_hong_kong_r1",
+      "global_germany_r1",
+      "global_uk_r1",
+      "global_vix_r1"
+    ],
+    "commodities": [
+      "cross_brent_front_r1",
+      "cross_gold_front_r1",
+      "cross_copper_front_r1",
+      "cross_silver_front_r1",
+      "cross_usdinr_r1",
+      "cross_dxy_r1",
+      "cross_usdjpy_r1",
+      "cross_eurusd_r1"
+    ],
+    "breadth": [
+      "allEQ_advance",
+      "allEQ_dispersion",
+      "eq500_spread5",
+      "stock_equal",
+      "seed300_advance"
+    ],
+    "participants": [
+      "FII_index_futures_own_ratio",
+      "FII_index_futures_d1",
+      "FII_index_futures_d5",
+      "DII_index_futures_own_ratio",
+      "Pro_index_futures_own_ratio",
+      "Client_index_futures_own_ratio",
+      "index_futures_detail_hhi",
+      "participant_volume_z"
+    ],
+    "corporate": [
+      "count9",
+      "earnings9",
+      "fund_surprise",
+      "weighted_sign",
+      "reaction_mean",
+      "reaction_dispersion"
+    ],
+    "hf": [
+      "hf_logrv",
+      "hf_logrv5",
+      "hf_logrv21",
+      "prior_range",
+      "range_compression",
+      "last60"
+    ],
+    "iv": [
+      "iv_prev",
+      "iv_skew",
+      "iv_term",
+      "vix_level",
+      "iv_gap"
+    ],
+    "gift_detail": [
+      "gift_overnight_rv",
+      "gift_past_divergence",
+      "gift_cash_basis"
+    ],
+    "gift7_equal": [
+      "gift7_equal"
+    ],
+    "gift7_linear": [
+      "gift7_linear"
+    ],
+    "gift7_exponential": [
+      "gift7_exponential"
+    ],
+    "gift7_volnorm": [
+      "gift7_volnorm"
+    ],
+    "gift7_reliability": [
+      "gift7_reliability"
+    ]
+  },
+  "nominated": {
+    "gap": [],
+    "regular": [
+      "technical",
+      "global",
+      "previous"
+    ],
+    "daily": [
+      "technical"
+    ],
+    "logrv": [
+      "iv",
+      "hf",
+      "global"
+    ],
+    "logrange": [
+      "global",
+      "iv",
+      "hf"
+    ]
+  },
+  "primary_clocks": [
+    "0855",
+    "1020",
+    "1500",
+    "previous_1815"
+  ],
+  "primitive_targets": [
+    "gap",
+    "regular",
+    "daily",
+    "logrv",
+    "logrange"
+  ],
+  "models": [
+    "selected_ridge",
+    "selected_tree",
+    "equal_pool",
+    "best_single"
+  ],
+  "primary": "Brier gap/regular/daily; squared log expected RV5 or range error forrisk primitive. Direction-dependent risk jointlaw secondary proper RV/range CRPS andQLIKE mandatory confirmation. Intraday remaining replacesregular; gap is observed and excluded from candidate direction claim.",
+  "thresholds": {
+    "gap": 0.0025,
+    "regular": 0.0025862851375598084,
+    "daily": 0.0025,
+    "logrv": 0.009685849789511446,
+    "logrange": 0.0038183015904214293
+  },
+  "crps_return_floor": 5e-05,
+  "crps_relative": 0.02,
+  "penalties": [
+    25.0,
+    125.0
+  ],
+  "model_selection": "Nominated group set fixed fromdevelopment. Bestsingle first nominated;selectedall up to3groups;tree depth2/minleaf>=20;equalpool averages selected/control empirical laws. Fit normalization/residual/nestedpenalty eachpastonly origin.",
+  "baseline_models": [
+    "historical",
+    "neutral",
+    "momentum",
+    "reversal",
+    "price",
+    "control",
+    "latestGIFT",
+    "basisGIFT",
+    "Gaussian",
+    "Student",
+    "gap_conditional",
+    "HAR",
+    "raw_IV"
+  ],
+  "all_clock_models": [
+    "historical",
+    "control",
+    "selected_ridge"
+  ],
+  "confirmation": "2026Jan1\u2013Nov17 exposed, min40 maturetrain; report full425ish pool separately; no use of confirmatory losses for nominations; allcomparisonmethod-locked topmodels. Pure selected historical leaderboard remains descriptive.",
+  "nulls": "99full registered development+candidate reselections conditional on upstream rawsource transforms; recompute target-dependent GIFT reliability/bias inworld. Preserve common shuffled vector and dateblocks21/42; refit nested penalties, heads, residuallaws. Tree/equalpool included in familymaximum. Source and oldprotectedreference fitting conditional, explicit."
+}

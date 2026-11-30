@@ -1,0 +1,22 @@
+"""Source-bound static research figures, PNG and standalone PDF."""
+from .evaluate import *
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+def savefig(name):
+    plt.savefig(target('figures/'+name+'.png'),dpi=180,bbox_inches='tight');plt.savefig(target('figures/'+name+'.pdf'),bbox_inches='tight');plt.close()
+def main():
+    plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'axes.spines.top':False,'axes.spines.right':False,'axes.titleweight':'bold','figure.facecolor':'#f8fafc','axes.facecolor':'white','axes.labelcolor':'#24334b'})
+    a=read(OUT/'evaluation/leaderboard-confirmatory.csv');seq=[c for c in CLOCKS if not c.startswith('previous')];daily=a[a.model.eq('control')&a.target.eq('daily')].set_index('clock');rem=a[a.model.eq('control')&a.target.eq('remaining')].set_index('clock');fig,ax=plt.subplots(1,2,figsize=(12,4.6));xx=np.arange(len(seq));ax[0].plot(xx,[daily.correct.get(c,np.nan)*100 for c in seq],'o-',c='#2355ad',label='Final close above previous close');ax[0].plot(xx,[rem.correct.get(c,np.nan)*100 for c in seq],'o-',c='#b45309',label='Unknown mark-to-close direction');ax[0].axhline(50,ls='--',c='#6b7280',lw=1);ax[0].set(xticks=xx,xticklabels=[clock_time(c) for c in seq],ylabel='Accuracy (%)',title='Knowing more of the day raises full-day accuracy');ax[0].tick_params(axis='x',rotation=55);ax[0].legend(fontsize=8,loc='upper left')
+    ax[1].plot(xx,[daily.brier.get(c,np.nan) for c in seq],'o-',c='#2355ad',label='Full-day direction');ax[1].plot(xx,[rem.brier.get(c,np.nan) for c in seq],'o-',c='#b45309',label='Unknown suffix direction');ax[1].axhline(.25,ls='--',c='#6b7280',lw=1,label='Neutral Brier');ax[1].set(xticks=xx,xticklabels=[clock_time(c) for c in seq],ylabel='Brier (lower is better)',title='Unknown direction remains much harder');ax[1].tick_params(axis='x',rotation=55);ax[1].legend(fontsize=8);fig.suptitle('NIFTY V33 · 2026 chronological replay',fontsize=14);fig.text(.02,-.035,'Fixed control model; 217 premarket / 216 intraday sessions. Full-day gains include observed cash returns. Research-exposed data.',fontsize=9);fig.tight_layout();savefig('clock-direction')
+    g=read(OUT/'models/groups-scores.csv.gz');g=g[g.day.gt(DEV_END)];b=g[g.model.eq('control')][['day','target','primary_loss']].rename(columns={'primary_loss':'base'});q=g[~g.model.eq('control')].merge(b,on=['day','target']);q['gain']=q.base-q.primary_loss;h=q.groupby(['model','target']).gain.mean().unstack().reindex(index=list(GROUPS),columns=TARGETS);reg=json.loads((OUT/'candidate-registration.json').read_text());h=h/np.array([reg['thresholds'][k] for k in TARGETS]);write('figures/feature-gain-in-practical-threshold-units.csv',h.reset_index());fig,ax=plt.subplots(figsize=(10,8));im=ax.imshow(h.to_numpy(),aspect='auto',cmap='RdBu',vmin=-5,vmax=5);ax.set(xticks=np.arange(5),xticklabels=['Opening gap','Open to close','Full daily','Regular RV5','High-low range'],yticks=np.arange(len(h)),yticklabels=h.index,title='Added feature groups: 2026 gain over price + GIFT control')
+    for j,key in enumerate(TARGETS):
+      for i,name in enumerate(h.index):
+        val=h.loc[name,key];txt=f'{val:+.1f}'+('*' if name in reg['nominated'][key] else '');ax.text(j,i,txt,ha='center',va='center',fontsize=8,color='white' if abs(val)>2.8 else '#182135')
+    fig.colorbar(im,ax=ax,label='Gain / development practical threshold; color clipped at ±5');fig.text(.02,.005,'* Nominated from development only. Other cells are exposed descriptive screens. Risk columns use squared log point error, not Brier.',fontsize=8);fig.tight_layout();savefig('feature-groups')
+    bins=read(OUT/'evaluation/reliability-bins.csv');fig,axes=plt.subplots(1,2,figsize=(10,4.4))
+    for key,ax in zip(['gap','daily'],axes):
+      r=bins[bins.clock.eq('0855')&bins.target.eq(key)&bins.model.eq('control')&bins.n.ge(5)];ax.plot([0,1],[0,1],ls='--',c='#94a3b8');ax.scatter(r.forecast,r.observed,s=r.n*5,c='#2355ad');ax.plot(r.forecast,r.observed,c='#2355ad');ax.set(xlim=(0,1),ylim=(0,1),xlabel='Forecast probability',ylabel='Observed positive fraction',title='Opening gap' if key=='gap' else 'Full daily return')
+    fig.suptitle('08:55 control · calibration is separate from accuracy',fontsize=14);fig.text(.02,-.015,'217 exposed 2026 sessions; bins with fewer than five cases omitted from this chart and retained in the source table.',fontsize=9);fig.tight_layout();savefig('calibration')
+    print('Static research figures rendered',flush=True)
+if __name__=='__main__':main()

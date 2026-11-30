@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-30T14:26:15.132907+00:00",
+  "research_exposed": true,
+  "items": [
+    {
+      "item": "Minimum inner fit at outer n40/41",
+      "registered": "Inner minimum32",
+      "executed": "cut=max(32,floor(.8n)); one-date embargo leaves31inner-training labels at the first2case sizes, then>=32. The same executed rule is repeated in99worldselection.",
+      "scope": "Development warmup; no pre2025data or future labels; no postresult parameter change."
+    },
+    {
+      "item": "Null block boundaries",
+      "registered": "Circular date-block permutations",
+      "executed": "Whole21/42blocks permuted within development/confirmation and minute-support strata, leftovers retained; no random circular starting rotation.",
+      "scope": "Conditional dependence-preserving permutation, not upstream market simulation."
+    },
+    {
+      "item": "Option expiry interpretation",
+      "registered": "EODstrike concentrations",
+      "executed": "Original primary is priorfront activity, including expired-nextday contracts; nextlive reconstruction is separately registered/scored as exposed source-quality correction.",
+      "scope": "Both retained; correctedsecondary is outside original null family and cannot qualify."
+    },
+    {
+      "item": "CSVclock and nullsupport repairs",
+      "registered": "Categorical clocks and exactactualselectionreplay",
+      "executed": "Clockdtype enforced; nonstandard-minute daily training support restored, allaffected nulls rerun and World0matched.",
+      "scope": "No hypothesis, seed or selection-budget expansion; failedvalidation outputs preserved."
+    }
+  ],
+  "qualification": "No candidate qualifies; this is not a pristine preregistered trial."
+}

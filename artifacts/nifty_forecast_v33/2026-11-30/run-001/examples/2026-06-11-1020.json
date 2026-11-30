@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "forecast_date": "2026-06-11",
+    "issue_timestamp": "2026-06-11T04:50:00+00:00",
+    "information_cutoff": "2026-06-11T04:50:00+00:00",
+    "target": "Same-session daily joint OHLC and component outcomes; remaining suffix where intraday",
+    "model_id": "V33_selected_joint_secondary",
+    "reference_price": 23214.95,
+    "current_reference_price": 23170.8,
+    "historical_replay": true,
+    "operational_issue": false,
+    "source_freshness": [
+      {
+        "source": "cash_eod",
+        "available_timestamp": "2026-06-10T11:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 1070.0
+      },
+      {
+        "source": "futures_eod",
+        "available_timestamp": "2026-06-11T02:45:00+00:00",
+        "eligible": true,
+        "age_minutes": 125.0
+      },
+      {
+        "source": "participants",
+        "available_timestamp": "2026-06-11T02:45:00+00:00",
+        "eligible": true,
+        "age_minutes": 125.0
+      },
+      {
+        "source": "options_eod",
+        "available_timestamp": "2026-06-11T02:45:00+00:00",
+        "eligible": true,
+        "age_minutes": 125.0
+      },
+      {
+        "source": "breadth_archived_asof",
+        "available_timestamp": "2026-06-11T03:25:00+00:00",
+        "eligible": true,
+        "age_minutes": 85.0
+      },
+      {
+        "source": "iv_archived_asof",
+        "available_timestamp": "2026-06-11T03:25:00+00:00",
+        "eligible": true,
+        "age_minutes": 85.0
+      },
+      {
+        "source": "corporate_archived_asof",
+        "available_timestamp": "2026-06-11T04:50:00+00:00",
+        "eligible": true,
+        "age_minutes": 0.0
+      },
+      {
+        "source": "global_us",
+        "available_timestamp": "2026-06-10T21:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 470.0
+      },
+      {
+        "source": "global_ndx",
+        "available_timestamp": "2026-06-10T21:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 470.0
+      },
+      {
+        "source": "global_dow",
+        "available_timestamp": "2026-06-10T21:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 470.0
+      },
+      {
+        "source": "global_russell",
+        "available_timestamp": "2026-06-10T21:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 470.0
+      },
+      {
+        "source": "global_japan",
+        "available_timestamp": "2026-06-10T07:30:00+00:00",
+        "eligible": true,
+        "age_minutes": 1280.0
+      },
+      {
+        "source": "global_hong_kong",
+        "available_timestamp": "2026-06-10T09:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 1190.0
+      },
+      {
+        "source": "global_germany",
+        "available_timestamp": "2026-06-10T16:30:00+00:00",
+        "eligible": true,
+        "age_minutes": 740.0
+      },
+      {
+        "source": "global_uk",
+        "available_timestamp": "2026-06-10T16:30:00+00:00",
+        "eligible": true,
+        "age_minutes": 740.0
+      },
+      {
+        "source": "global_us_equal",
+        "available_timestamp": "2026-06-10T21:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 470.0
+      },
+      {
+        "source": "global_vix",
+        "available_timestamp": "2026-06-10T21:30:00+00:00",
+        "eligible": true,
+        "age_minutes": 440.0
+      },
+      {
+        "source": "cross_brent_front",
+        "available_timestamp": "2026-06-10T22:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 410.0
+      },
+      {
+        "source": "cross_wti_front",
+        "available_timestamp": "2026-06-10T22:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 410.0
+      },
+      {
+        "source": "cross_gold_front",
+        "available_timestamp": "2026-06-10T22:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 410.0
+      },
+      {
+        "source": "cross_silver_front",
+        "available_timestamp": "2026-06-10T22:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 410.0
+      },
+      {
+        "source": "cross_copper_front",
+        "available_timestamp": "2026-06-10T22:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 410.0
+      },
+      {
+        "source": "cross_usdinr",
+        "available_timestamp": "2026-06-11T00:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 290.0
+      },
+      {
+        "source": "cross_dxy",
+        "available_timestamp": "2026-06-10T22:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 410.0
+      },
+      {
+        "source": "cross_usdjpy",
+        "available_timestamp": "2026-06-11T00:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 290.0
+      },
+      {
+        "source": "cross_eurusd",
+        "available_timestamp": "2026-06-11T00:00:00+00:00",
+        "eligible": true,
+        "age_minutes": 290.0
+      },
+      {
+        "source": "GIFT_vendor_alias",
+        "available_timestamp": "2026-06-11T03:35:00+00:00",
+        "eligible": false,
+        "age_minutes": 75.0
+      },
+      {
+        "source": "NIFTY_cash_minute",
+        "available_timestamp": "2026-06-11T04:50:00+00:00",
+        "eligible": true,
+        "age_minutes": 0.0
+      }
+    ],
+    "missing_inputs": [
+      "gift_latest",
+      "gift_cash_basis"
+    ]
+  },
+  "opening": {
+    "expected_gap": -0.00476201757918926,
+    "median_open": 23104.4,
+    "probability_up": 0.0,
+    "probability_down": 1.0,
+    "price_quantiles": {
+      "0.05": 23104.4,
+      "0.1": 23104.4,
+      "0.25": 23104.4,
+      "0.5": 23104.4,
+      "0.75": 23104.4,
+      "0.9": 23104.4,
+      "0.95": 23104.4
+    },
+    "already_observed": true
+  },
+  "direction": {
+    "probability_close_above_previous": 0.37109375,
+    "probability_close_above_open": 0.6875,
+    "probability_positive_remaining": 0.49609375
+  },
+  "prices": {
+    "expected_close": 23167.344332267985,
+    "median_close": 23168.940935317027,
+    "close_quantiles": {
+      "0.05": 22891.77800973075,
+      "0.1": 22954.252815652682,
+      "0.25": 23070.790231610048,
+      "0.5": 23168.940935317027,
+      "0.75": 23268.75175815808,
+      "0.9": 23382.029579106707,
+      "0.95": 23425.59979329926
+    },
+    "high_quantiles": {
+      "0.05": 23176.71844303781,
+      "0.1": 23182.3647848875,
+      "0.25": 23200.765231285237,
+      "0.5": 23246.747647413238,
+      "0.75": 23317.921178905184,
+      "0.9": 23419.72298829422,
+      "0.95": 23474.959741779046
+    },
+    "low_quantiles": {
+      "0.05": 22848.38673006386,
+      "0.1": 22918.415584997278,
+      "0.25": 23017.18080282837,
+      "0.5": 23072.05,
+      "0.75": 23072.05,
+      "0.9": 23072.05,
+      "0.95": 23072.05
+    }
+  },
+  "risk": {
+    "expected_annualized_regular_realized_vol": 0.0962334840690994,
+    "regular_realized_vol_intervals": [
+      0.07175219056047683,
+      0.07397344599592626,
+      0.08846746596956391,
+      0.1308820285821296,
+      0.1456197578844491
+    ],
+    "expected_log_range": 0.01074895203591415,
+    "drawdown_close_grid_quantiles": [
+      0.002659975444022606,
+      0.002659975444022606,
+      0.0027634864828147295,
+      0.004856665687732664,
+      0.007879615014866215,
+      0.010687557228746319,
+      0.014292280821101918
+    ],
+    "overnight_variance_mean": 2.2785272233368365e-05,
+    "barriers": [
+      {
+        "threshold": 0.0025,
+        "up": 0.3671875,
+        "down": 1.0,
+        "already_up": false,
+        "already_down": true
+      },
+      {
+        "threshold": 0.005,
+        "up": 0.203125,
+        "down": 1.0,
+        "already_up": false,
+        "already_down": true
+      },
+      {
+        "threshold": 0.0075,
+        "up": 0.140625,
+        "down": 0.30078125,
+        "already_up": false,
+        "already_down": false
+      },
+      {
+        "threshold": 0.01,
+        "up": 0.0625,
+        "down": 0.20703125,
+        "already_up": false,
+        "already_down": false
+      }
+    ]
+  },
+  "behavior": {
+    "trend": 0.33203125,
+    "range_bound": 0.20703125,
+    "reversal": 0.0,
+    "gap_continuation": 0.3125,
+    "gap_reversal": 0.6875
+  },
+  "research_explanation": {
+    "nominated_group_sets": {
+      "gap": [],
+      "regular": [
+        "technical",
+        "global",
+        "previous"
+      ],
+      "daily": [
+        "technical"
+      ],
+      "logrv": [
+        "iv",
+        "hf",
+        "global"
+      ],
+      "logrange": [
+        "global",
+        "iv",
+        "hf"
+      ]
+    },
+    "most_influential_location_groups_by_absolute_standardized_contribution": {
+      "previous": 0.002747475835413034,
+      "global": 0.001472562299469468,
+      "price/GIFT/prefix_control": 0.001022717574499545,
+      "technical": 0.00046791163212349054,
+      "gift_detail": 4.366232330552403e-06
+    },
+    "importance_is_causal": false,
+    "group_agreement": {
+      "GIFT_signal": null,
+      "prior_cash_momentum": -0.008178842281726162,
+      "observed_prefix": 0.0028697896744185078
+    },
+    "past_only_replay_daily_performance": {
+      "n": 311,
+      "brier": 0.1538059933775874,
+      "crps": 0.002962839104725556
+    },
+    "limitations": [
+      "Research-exposed history, no prospective validation.",
+      "Highlow geometry envelopes do not assert first-touch order.",
+      "Unavailable old delivery receipts replaced with explicit conservative source buffers.",
+      "Probabilities may remain miscalibrated; model not promoted."
+    ]
+  }
+}

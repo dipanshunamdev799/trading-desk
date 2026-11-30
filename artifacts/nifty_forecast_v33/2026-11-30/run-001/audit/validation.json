@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-30T13:40:48.979659+00:00",
+  "availability_rows": 179410,
+  "eligible_source_rows": 174712,
+  "future_source_violations": 0,
+  "score_rebuilds": [
+    {
+      "check": "core_scores",
+      "n": 113450,
+      "max_event_mean_error": 6.938893903907228e-18,
+      "max_independent_CRPS_error": 3.469446951953614e-18,
+      "matured_labels": true
+    },
+    {
+      "check": "clocks_scores",
+      "n": 226429,
+      "max_event_mean_error": 6.979551485375435e-19,
+      "max_independent_CRPS_error": 3.469446951953614e-18,
+      "matured_labels": true
+    },
+    {
+      "check": "groups_scores",
+      "n": 40432,
+      "max_event_mean_error": 0.0,
+      "max_independent_CRPS_error": 2.168404344971009e-18,
+      "matured_labels": true
+    }
+  ],
+  "feature_poison_tests": 25,
+  "source_poison_tests": 9,
+  "duplicate_invariant": true,
+  "source_vintage_limitation": "Availability buffers are audited assumptions where original old delivery receipts do not exist; this check cannot manufacture receipts."
+}

@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-30T13:14:38.045318+00:00",
+  "sessions": 466,
+  "feature_columns": 294,
+  "rows": 6524,
+  "eligible": {
+    "0700": 465,
+    "0830": 465,
+    "0845": 465,
+    "0855": 465,
+    "0910": 465,
+    "0925": 460,
+    "1005": 460,
+    "1020": 460,
+    "1130": 460,
+    "1230": 460,
+    "1400": 460,
+    "1500": 460,
+    "previous_1700": 465,
+    "previous_1815": 465
+  },
+  "minute_complete": 461,
+  "source_clock_rows": 179410,
+  "old_intraday_breadth": "Not yet joined; supplied separately as exact archival snapshots only",
+  "limitations": [
+    "Historical vendor bars are reconstructed with conservative availability, not original delivery receipts.",
+    "GIFT alias has no exact dated expiry map. Cash-basis level is a diagnostic, not an authenticated contract basis.",
+    "EODFO openinterest reconciles underlying units to contracts. OI not orderflow or dealer intent.",
+    "Sensex and original historical intraday option chains unavailable in selected authentic frozen sources.",
+    "Broad allEQ breadth is exchange observation universe; dated membership weights remain proxy where true daily float weights absent."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-30T14:06:28.962185+00:00",
+  "change": "Generic positive-variable score helper also produced multiplicative losses for some positive return/range observations. Canonical QLIKE now restricted to explicitly named variance targets; realizedvol row uses actualRV\u00b2/EforecastRV\u00b2.",
+  "forecast_atoms_fits_selection_and_Brier_CRPS_unchanged": true,
+  "valid_variance_targets": [
+    "logrv",
+    "suffix_logrv",
+    "next_logrv",
+    "rv5",
+    "suffix_rv",
+    "overnight_variance",
+    "squared_daily"
+  ],
+  "predecessors_untouched": true
+}

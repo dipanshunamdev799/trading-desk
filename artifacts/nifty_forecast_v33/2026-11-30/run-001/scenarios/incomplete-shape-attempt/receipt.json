@@ -1,0 +1,6 @@
+{
+  "utc": "2026-11-30T13:42:49.652285+00:00",
+  "reason": "Premarket and intraday have different available suffix fields; variable column counts prevented joint NPZ stacking after scores were produced.",
+  "repair": "One explicit common column schema; premarket suffix fields missing, never zero-filled. Deterministic recipes, fits, hypotheses and scores unchanged.",
+  "status": "Incomplete packing attempt, preserved; canonical run rebuilt."
+}

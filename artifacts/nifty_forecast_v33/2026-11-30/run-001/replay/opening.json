@@ -1,0 +1,17 @@
+{
+  "target": "O/Cprev-1",
+  "clock": "08:55",
+  "V16": {
+    "n": 248,
+    "brier": 0.10084145250270364,
+    "accuracy": 0.8870967741935484,
+    "crps": 0.0014588024936155988,
+    "max_error": 8.673617379884035e-19
+  },
+  "V17": {
+    "n": 248,
+    "brier": 0.10079506310686198,
+    "accuracy": 0.8870967741935484
+  },
+  "note": "V16 and V17 independently guarded vendor/anchor constructions are distinct recipes; do not replace0.100841 with0.100795. Exact V16 double-precision quantile recipe, not float32law rounding, used above."
+}

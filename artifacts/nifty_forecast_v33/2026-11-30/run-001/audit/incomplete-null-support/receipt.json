@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-30T13:50:42.032418+00:00",
+  "failure": "World0 replay exposed intraday daily training-row mismatch: five unavailable minute-prefix dates must retain full daily labels as original fit did.",
+  "repair": "Knownprefix+permutedsuffix only where prefix authentic; full daily labels otherwise. World0 uses exact saved logdaily values to avoid tree response roundoff. Development screens unaffected.",
+  "other_cells": "All other target/clock forecasts matched up to2.3e-15.",
+  "hypotheses_or_selection_budget_changed": false,
+  "uncompleted_batches": "No completed results from99worlds were used; stopped/restarted with exact same worldseeds, block permutations and supported training masks.",
+  "acceleration": "Trainingdesign andXX reused across nested penalties; exact scalar difference<1.5e-14; no statistical approximation."
+}

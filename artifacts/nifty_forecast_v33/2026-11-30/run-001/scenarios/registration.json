@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-30T13:43:09.373337+00:00",
+  "before_joint_scoring": true,
+  "n_scenarios": 256,
+  "models": [
+    "historical_joint_or_prefix_only",
+    "control_joint",
+    "selected_joint"
+  ],
+  "clocks": [
+    "0855",
+    "1020",
+    "1500",
+    "previous_1815"
+  ],
+  "drawdown": "Close-grid drawdown, including official opening and closing reconciliation; bar-extrema bounds in source panel excluded from this metric. No withinminute highloworder assumption.",
+  "variance": "RV5 edge-completed offset average of warped minuteclose grid; official closing reconciliation excluded. Intraday suffixrisk1m separate. Geometric envelopes use official daily/extrema donor data; envelopes not time-ordered.",
+  "qualification": "Joint scenario results secondary confirmations only; cannot qualify a primary failure.",
+  "convergence": "Six deterministic dates at clocks0855/1020/1500 compare128/256/512/1024 donor atoms and exactseeded law moments."
+}

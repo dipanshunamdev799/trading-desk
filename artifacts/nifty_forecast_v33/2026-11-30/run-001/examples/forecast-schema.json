@@ -1,0 +1,565 @@
+{
+  "type": "object",
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "forecast_date": {
+          "type": "string"
+        },
+        "issue_timestamp": {
+          "type": "string"
+        },
+        "information_cutoff": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "model_id": {
+          "type": "string"
+        },
+        "reference_price": {
+          "type": "number"
+        },
+        "current_reference_price": {
+          "type": "number"
+        },
+        "historical_replay": {
+          "type": "boolean"
+        },
+        "operational_issue": {
+          "type": "boolean"
+        },
+        "source_freshness": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "available_timestamp": {
+                "type": "string"
+              },
+              "eligible": {
+                "type": "boolean"
+              },
+              "age_minutes": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "source",
+              "available_timestamp",
+              "eligible",
+              "age_minutes"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "missing_inputs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "forecast_date",
+        "issue_timestamp",
+        "information_cutoff",
+        "target",
+        "model_id",
+        "reference_price",
+        "current_reference_price",
+        "historical_replay",
+        "operational_issue",
+        "source_freshness",
+        "missing_inputs"
+      ],
+      "additionalProperties": false
+    },
+    "opening": {
+      "type": "object",
+      "properties": {
+        "expected_gap": {
+          "type": "number"
+        },
+        "median_open": {
+          "type": "number"
+        },
+        "probability_up": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "probability_down": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "price_quantiles": {
+          "type": "object",
+          "properties": {
+            "0.05": {
+              "type": "number"
+            },
+            "0.1": {
+              "type": "number"
+            },
+            "0.25": {
+              "type": "number"
+            },
+            "0.5": {
+              "type": "number"
+            },
+            "0.75": {
+              "type": "number"
+            },
+            "0.9": {
+              "type": "number"
+            },
+            "0.95": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "0.05",
+            "0.1",
+            "0.25",
+            "0.5",
+            "0.75",
+            "0.9",
+            "0.95"
+          ],
+          "additionalProperties": false
+        },
+        "already_observed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "expected_gap",
+        "median_open",
+        "probability_up",
+        "probability_down",
+        "price_quantiles",
+        "already_observed"
+      ],
+      "additionalProperties": false
+    },
+    "direction": {
+      "type": "object",
+      "properties": {
+        "probability_close_above_previous": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "probability_close_above_open": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "probability_positive_remaining": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "probability_close_above_previous",
+        "probability_close_above_open",
+        "probability_positive_remaining"
+      ],
+      "additionalProperties": false
+    },
+    "prices": {
+      "type": "object",
+      "properties": {
+        "expected_close": {
+          "type": "number"
+        },
+        "median_close": {
+          "type": "number"
+        },
+        "close_quantiles": {
+          "type": "object",
+          "properties": {
+            "0.05": {
+              "type": "number"
+            },
+            "0.1": {
+              "type": "number"
+            },
+            "0.25": {
+              "type": "number"
+            },
+            "0.5": {
+              "type": "number"
+            },
+            "0.75": {
+              "type": "number"
+            },
+            "0.9": {
+              "type": "number"
+            },
+            "0.95": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "0.05",
+            "0.1",
+            "0.25",
+            "0.5",
+            "0.75",
+            "0.9",
+            "0.95"
+          ],
+          "additionalProperties": false
+        },
+        "high_quantiles": {
+          "type": "object",
+          "properties": {
+            "0.05": {
+              "type": "number"
+            },
+            "0.1": {
+              "type": "number"
+            },
+            "0.25": {
+              "type": "number"
+            },
+            "0.5": {
+              "type": "number"
+            },
+            "0.75": {
+              "type": "number"
+            },
+            "0.9": {
+              "type": "number"
+            },
+            "0.95": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "0.05",
+            "0.1",
+            "0.25",
+            "0.5",
+            "0.75",
+            "0.9",
+            "0.95"
+          ],
+          "additionalProperties": false
+        },
+        "low_quantiles": {
+          "type": "object",
+          "properties": {
+            "0.05": {
+              "type": "number"
+            },
+            "0.1": {
+              "type": "number"
+            },
+            "0.25": {
+              "type": "number"
+            },
+            "0.5": {
+              "type": "number"
+            },
+            "0.75": {
+              "type": "number"
+            },
+            "0.9": {
+              "type": "number"
+            },
+            "0.95": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "0.05",
+            "0.1",
+            "0.25",
+            "0.5",
+            "0.75",
+            "0.9",
+            "0.95"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "expected_close",
+        "median_close",
+        "close_quantiles",
+        "high_quantiles",
+        "low_quantiles"
+      ],
+      "additionalProperties": false
+    },
+    "risk": {
+      "type": "object",
+      "properties": {
+        "expected_annualized_regular_realized_vol": {
+          "type": "number"
+        },
+        "regular_realized_vol_intervals": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "expected_log_range": {
+          "type": "number"
+        },
+        "drawdown_close_grid_quantiles": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "overnight_variance_mean": {
+          "type": "number"
+        },
+        "barriers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "threshold": {
+                "type": "number"
+              },
+              "up": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "down": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "already_up": {
+                "type": "boolean"
+              },
+              "already_down": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "threshold",
+              "up",
+              "down",
+              "already_up",
+              "already_down"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "expected_annualized_regular_realized_vol",
+        "regular_realized_vol_intervals",
+        "expected_log_range",
+        "drawdown_close_grid_quantiles",
+        "overnight_variance_mean",
+        "barriers"
+      ],
+      "additionalProperties": false
+    },
+    "behavior": {
+      "type": "object",
+      "properties": {
+        "trend": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "range_bound": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "reversal": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "gap_continuation": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "gap_reversal": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "trend",
+        "range_bound",
+        "reversal",
+        "gap_continuation",
+        "gap_reversal"
+      ],
+      "additionalProperties": false
+    },
+    "research_explanation": {
+      "type": "object",
+      "properties": {
+        "nominated_group_sets": {
+          "type": "object",
+          "properties": {
+            "gap": {
+              "type": "array",
+              "items": {}
+            },
+            "regular": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "daily": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "logrv": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "logrange": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "gap",
+            "regular",
+            "daily",
+            "logrv",
+            "logrange"
+          ],
+          "additionalProperties": false
+        },
+        "most_influential_location_groups_by_absolute_standardized_contribution": {
+          "type": "object",
+          "properties": {
+            "technical": {
+              "type": "number"
+            },
+            "previous": {
+              "type": "number"
+            },
+            "price/GIFT/prefix_control": {
+              "type": "number"
+            },
+            "global": {
+              "type": "number"
+            },
+            "gift_detail": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "technical",
+            "previous",
+            "price/GIFT/prefix_control",
+            "global",
+            "gift_detail"
+          ],
+          "additionalProperties": false
+        },
+        "importance_is_causal": {
+          "type": "boolean"
+        },
+        "group_agreement": {
+          "type": "object",
+          "properties": {
+            "GIFT_signal": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "prior_cash_momentum": {
+              "type": "number"
+            },
+            "observed_prefix": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "GIFT_signal",
+            "prior_cash_momentum",
+            "observed_prefix"
+          ],
+          "additionalProperties": false
+        },
+        "past_only_replay_daily_performance": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "number"
+            },
+            "brier": {
+              "type": "number"
+            },
+            "crps": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "n",
+            "brier",
+            "crps"
+          ],
+          "additionalProperties": false
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "nominated_group_sets",
+        "most_influential_location_groups_by_absolute_standardized_contribution",
+        "importance_is_causal",
+        "group_agreement",
+        "past_only_replay_daily_performance",
+        "limitations"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "metadata",
+    "opening",
+    "direction",
+    "prices",
+    "risk",
+    "behavior",
+    "research_explanation"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V33 historical replay coherent daily forecast",
+  "description": "Research only; no operational issue. Metadata, source freshness, probabilities, prices, risk, behavior and noncausal explanation."
+}

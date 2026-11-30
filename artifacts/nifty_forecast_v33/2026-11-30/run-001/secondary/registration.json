@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-30T13:34:38.405940+00:00",
+  "status": "Secondary/exploratory; never used to nominate primary candidates",
+  "tests": [
+    "native intraday domestic residuals",
+    "native datedbasket breadth",
+    "locked08:55 opening surprise",
+    "same-session unknownsuffix vs nextfullsession",
+    "five-session addedfeature delay",
+    "past-row timing randomization",
+    "selectedgroup removal",
+    "126vs252history",
+    "strike OI beyondIVdistance/roundnumber andrandomizedstrike controls"
+  ],
+  "clocks": [
+    "0925",
+    "1005",
+    "1020",
+    "1130",
+    "1230",
+    "1400",
+    "1500"
+  ],
+  "labels": "Future next-session maturity nextdate18:00; no2027; no current/future label fit",
+  "intraday_1005": "Only NIFTY minute price supports10:05; no invented domestic/breadth snapshot."
+}
