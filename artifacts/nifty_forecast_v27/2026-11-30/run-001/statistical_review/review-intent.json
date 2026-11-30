@@ -1,0 +1,19 @@
+{
+  "recorded_before_new_calculations_utc": "2026-11-30T07:35:22.152822+00:00",
+  "original_manifest_sha256": "b5a45a7503da9d5ee5248a5dfba6e8a575ea0513f86d43a47844a833867aeb3c",
+  "brief_sha256": "7b1cfc9d08ec13ce1630a135c620a678c899b5ad1c79fe432b2def167d6ce55c",
+  "scope": "Verify existing November 26 V27; do not overwrite it or relabel it as a newly executed study.",
+  "existing_hypotheses": [
+    "H02 component decomposition",
+    "H10 fit/state/noise attribution"
+  ],
+  "corrections": [
+    "H02 removes the full-sample mean closing-adjustment variance from historical training labels; use each matured label own future regular RV plus own closing adjustment variance.",
+    "H10 adds the two missing cells Gparams/Sstate/t6 and Sparams/Gstate/normal, completing the 2x2x2 factorial. Existing six cells remain unchanged."
+  ],
+  "no_new_primary_hypotheses": true,
+  "exposed_data": true,
+  "independent_holdout": false,
+  "decisions": "No model promotion, no new prospective panel membership, no 2027 target or pre-2025 observation.",
+  "verification": "Independent CDF-integral CRPS, direct event sums, source hashes, source-level future poisoning, chronological label checks."
+}

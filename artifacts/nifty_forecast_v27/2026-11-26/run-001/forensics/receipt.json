@@ -1,0 +1,24 @@
+{
+  "recorded_at_utc": "2026-11-26T11:17:20.246668+00:00",
+  "origins": 265,
+  "cells": [
+    "F01_Gparams_Gstate_normal [=V26 Gaussian]",
+    "F02_Gparams_Gstate_t6_consistent",
+    "F03_Sparams_Sstate_t6 [=V26 Student6]",
+    "F04_Sparams_Sstate_normal_consistent",
+    "F05_Gparams_Sstate_normal",
+    "F06_Sparams_Gstate_t6",
+    "F07_Gstate_nodynamics_normal",
+    "F08_Sstate_nodynamics_t6",
+    "F09_Gparams_Gstate_empirical_consistent",
+    "F10_Gcapped_beta095_normal",
+    "F11_Gfixed_2025-10_params_normal",
+    "F12_Gdynamics_Slevel_normal",
+    "F13_Gparameter_uncertainty_8boot_normal"
+  ],
+  "F01_v26_hash_matches": 265,
+  "F03_identity_matches": 265,
+  "centering": "mu_sim = mu + alpha*(0.75 - E|z|)/(1-beta)",
+  "fixed_parameter_month": "2025-10",
+  "bootstrap": "8 five-session block-bootstrap Gaussian refits per month; scenario block b uses refit b (128 paths each), same randoms"
+}

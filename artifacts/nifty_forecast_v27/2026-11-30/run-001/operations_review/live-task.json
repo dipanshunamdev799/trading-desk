@@ -1,0 +1,29 @@
+{
+  "CheckedAtUtc": "2026-11-30T07:30:56.8414669Z",
+  "State": "Ready",
+  "LogonType": "Interactive",
+  "RunLevel": "Limited",
+  "NextRunTimeUtc": "2026-11-30T12:35:00.0000000Z",
+  "LastRunTimeUtc": "2026-11-30T06:34:42.0000000Z",
+  "LastTaskResult": 2147946720,
+  "NumberOfMissedRuns": 0,
+  "StartWhenAvailable": false,
+  "HostTimezoneId": "India Standard Time",
+  "Actions": {
+    "Execute": "C:\\Python3\\pythonw.exe",
+    "Arguments": "-X utf8 -W ignore -m research.nifty_forecast_v26.forecast_daemon scheduled",
+    "WorkingDirectory": "C:\\Users\\dipanshu.namdev\\Desktop\\my_space\\trading-desk"
+  },
+  "Triggers": [
+    {
+      "StartBoundary": "2026-11-27T08:15:00+05:30",
+      "EndBoundary": "2026-12-31T23:59:59+05:30",
+      "Enabled": true
+    },
+    {
+      "StartBoundary": "2026-11-26T18:05:00+05:30",
+      "EndBoundary": "2026-12-31T23:59:59+05:30",
+      "Enabled": true
+    }
+  ]
+}

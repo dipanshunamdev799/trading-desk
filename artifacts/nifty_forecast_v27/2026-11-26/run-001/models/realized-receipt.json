@@ -1,0 +1,22 @@
+{
+  "recorded_at_utc": "2026-11-26T11:17:24.210171+00:00",
+  "models": [
+    "RealEGARCH_bv",
+    "RealEGARCH_dailysq",
+    "RealEGARCH_range",
+    "RealEGARCH_rv5",
+    "RealEGARCH_tqv5",
+    "RealGARCH_tqv5"
+  ],
+  "monthly_fits": 20,
+  "optimizer_ok": {
+    "RealEGARCH_tqv5": 20,
+    "RealGARCH_tqv5": 20,
+    "RealEGARCH_rv5": 20,
+    "RealEGARCH_bv": 20,
+    "RealEGARCH_range": 20,
+    "RealEGARCH_dailysq": 19
+  },
+  "innovations": "V25 common_random(i,1024) normals shared with V26 Gaussian EGARCH; measurement shocks seeded SEED+7919*i+17",
+  "laws": "values[k] = (rv, firsthalf_rv, lasthalf_rv) x 1024 equal-weight scenarios for key model|day|h"
+}

@@ -1,0 +1,25 @@
+{
+  "candidate_id": "V27_STAGED_Gaussian_EGARCH_risk_v1",
+  "status": "STAGED RESEARCH-ONLY CANDIDATE - not issued, not wired into Codex_NIFTY_V26_Forecast_Only_2026, not part of the verified prospective panel",
+  "definition": {
+    "fit": "Gaussian quasi-likelihood EGARCH(1,1) on percent daily close-to-close log returns: lv_{t+1}=(1-b)mu+b lv_t+a(|z_t|-sqrt(2/pi))+lam z_t; bounds mu[-4,3], b[.12,.987], a[.012,.55], lam[-.38,.24]; L-BFGS-B 40 iterations; first 12 observations excluded from the objective",
+    "training": "Exactly the V25 monthly training index set for the origin month (expanding to 252 sessions); refit monthly",
+    "state": "Filtered from the first training index through the previous completed session",
+    "simulation": "V25 zero-location simulator, 1024 standard-normal innovations from common_random(i), recursion centre 0.75 with mu_sim = mu + a(0.75 - sqrt(2/pi))/(1 - b) (centering-consistent for Gaussian noise), historical candle excursions",
+    "outputs": "Complete future RV law, expansion/contraction/high-state event probabilities, joint OHLC paths for 5 and 21 sessions"
+  },
+  "reproduction": {
+    "v26_path_hash_matches_in_V27_factorial": 265,
+    "origins": 265,
+    "v26_path_hash_matches_in_V27_paths": 795,
+    "path_hash_checks": 795,
+    "monthly_metrics_reproduced": "RV MAE 0.032533, CRPS 0.021846, QLIKE 0.170057, expand25 Brier 0.151577 recomputed independently from exact laws"
+  },
+  "references_unchanged": [
+    "GJR (protected V13 point)",
+    "Student-t EGARCH (protected V14 point)",
+    "V26 Student6_EGARCH / Student6_GJR path laws"
+  ],
+  "promotion_rule": "Requires explicit authorization to add to the runner, then genuine prospective issues scored after their own 18:00 IST guards. Retrospective exposed scores alone never promote it.",
+  "orders": 0
+}

@@ -1,0 +1,69 @@
+{
+  "state": "VERIFIED",
+  "repaired_at_utc": "2026-11-30T07:33:14.654922+00:00",
+  "reason": "The18:05Nov26HTTP200authenticatedbodycontainedonlyNov18\u201325;unconditionalcache-reusepreventedcompletedNov26retry.",
+  "old_cache_preserved": "artifacts/nifty_forecast_v27/2026-11-30/run-001/operations_review/stale-cache-before-refresh/20261130T073303",
+  "fresh_dual_source_receipt": "artifacts/nifty_forecast_v27/2026-11-30/run-001/operations_review/fresh-sources/20261130T073303/dual-source-verification.json",
+  "changed_mutable_runtime_files": [
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/authenticated-daily.json",
+      "sha256": "d933652823f615c263db34b7516adaefc2cc399e69a395dfa8ed90a0ac6bfbd0"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/authenticated-daily.json.receipt.json",
+      "sha256": "10026f75a624c2242ccaa6278aa1eed0fc34a2c319f0e6cdfde09d1da5cb7585"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-18.csv",
+      "sha256": "b23709e77ecfdff44bc2410304424efbb3a954c9c2578fb52ab36169c0a51232"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-18.csv.receipt.json",
+      "sha256": "482087bd8404a85a989f1f1f70ca7df0f7daebee7180eb665b393cb123011093"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-19.csv",
+      "sha256": "1bf9578c4d0ebf5672db14980a83f7b661ea0c4548bb29f5cd8a466019dfdd62"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-19.csv.receipt.json",
+      "sha256": "a2baca7a0c890b31371eeb59025cead03a73c979306a092fefffd334cf6de9bd"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-20.csv",
+      "sha256": "2fc89d675e654691a26f32c15a6cded2a3cd630ae400a9178b7501aeadd2bdfc"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-20.csv.receipt.json",
+      "sha256": "9e5fa156dadd2149d9a074ffdd15f6e30cc335e3fd16ff31e79da3bdb20e1ed1"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-23.csv",
+      "sha256": "2f82c385d63aed66e5dd8c20417f474485a2acea2b6f35bc62bdd07560d8df88"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-23.csv.receipt.json",
+      "sha256": "6a027816b996923ab3c30fc84318ff2ed77c01a20c994fe6dcd045b39b2e37b7"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-25.csv",
+      "sha256": "482bffb71948058af6c2cf1f8208b2099ff0b89d99026873a3d101c01ce9e1af"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-25.csv.receipt.json",
+      "sha256": "c0201dc4cb75b08a542b3dffde3f43cac40f504ebe32aec72168d03c958be8a4"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-26.csv",
+      "sha256": "3c169b0cf2efe5f5a8fe1198405ebaaf4507b9c673de1761d605b61a8e5ed4a3"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-26.csv.receipt.json",
+      "sha256": "cc2dd00f5538496d17dda37fe6b33e0ac2f082a8d35d521be3346cb5bdfd83f5"
+    }
+  ],
+  "sealed_files_changed": 0,
+  "code_changed": 0,
+  "new_schedulers": 0,
+  "orders": 0
+}

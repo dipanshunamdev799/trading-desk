@@ -1,0 +1,36 @@
+{
+  "state": "VERIFIED",
+  "amendment": {
+    "file": "artifacts/nifty_forecast_v26/forward_runtime/forward/settlement-custody/2026-11-26-V5-receipt-resolution.json",
+    "sha256": "3edef8994ff8f706cf7be88f0074d207f80688ad2bad54dfb307085d9432b64e"
+  },
+  "resolutions": [
+    {
+      "settlement_file": "artifacts/nifty_forecast_v26/forward_runtime/forward/settlements/2026-11-26-V5-h5-I03_nosize.json",
+      "settlement_sha256": "6df2acd96bd1b42f69de44797485d150267c81b429d87c00e0d0d3847345731b",
+      "original_receipt": {
+        "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/verified.json",
+        "sha256": "673f655e7a3fe4f45e5a372a54be253730009fc605fd1970aa0e8ab45df5ef10"
+      },
+      "immutable_receipt": {
+        "file": "artifacts/nifty_forecast_v26/forward_runtime/forward/settlement-custody/objects/673f655e7a3fe4f45e5a372a54be253730009fc605fd1970aa0e8ab45df5ef10.json",
+        "sha256": "673f655e7a3fe4f45e5a372a54be253730009fc605fd1970aa0e8ab45df5ef10"
+      },
+      "recovery_method": "Existing exact receipt body"
+    },
+    {
+      "settlement_file": "artifacts/nifty_forecast_v26/forward_runtime/forward/settlements/2026-11-26-V5-h5-L01.json",
+      "settlement_sha256": "07843c8e7953c7595a8c91a482caec96c8abfcd9eee7308bca30e8985b4167eb",
+      "original_receipt": {
+        "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/verified.json",
+        "sha256": "b5c25af2d66138fb1ae34e47d9bd5dd59b5fefba0fe54e89f03280a9cafa34f3"
+      },
+      "immutable_receipt": {
+        "file": "artifacts/nifty_forecast_v26/forward_runtime/forward/settlement-custody/objects/b5c25af2d66138fb1ae34e47d9bd5dd59b5fefba0fe54e89f03280a9cafa34f3.json",
+        "sha256": "b5c25af2d66138fb1ae34e47d9bd5dd59b5fefba0fe54e89f03280a9cafa34f3"
+      },
+      "recovery_method": "Recovered checked_at_utc by bounded timestamp search; full original SHA256 matched"
+    }
+  ],
+  "settlement_bytes_changed": 0
+}

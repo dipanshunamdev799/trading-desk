@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-11-30T07:53:00.328615+00:00",
+  "source_hashes": {
+    "research/nifty_forecast_v27/operational_review_20261130.py": "1809831bc41ba3a3fbdaafdeb3dff799c5e52276ddda422bec63ce5f79aa5c23",
+    "research/nifty_forecast_v27/model_feasibility_20261130.py": "b14e4aba32325eb34336c640ae0777b44b43547f027dc0899e163ac20a029a7b"
+  },
+  "task_action_readback": {
+    "CheckedAtUtc": "2026-11-30T07:47:53.7858777Z",
+    "TaskName": "Codex_NIFTY_V26_Forecast_Only_2026",
+    "TaskState": "Ready",
+    "NewSchedulersCreated": 0,
+    "TaskStartedManually": false,
+    "ActionOnlyChanged": true,
+    "TriggersByteEquivalent": true,
+    "SettingsByteEquivalent": true,
+    "PrincipalsByteEquivalent": true,
+    "BeforeXmlSha256": "3a183ec944c7cba5883120968093f8e811557aafb2db8ee7d55f481d93d98154",
+    "AfterXmlSha256": "374c00f256dabcce093657de1f7dbb3fe3c6a164a9615b4aff8a12203cff6b4f",
+    "WrapperSha256": "1809831bc41ba3a3fbdaafdeb3dff799c5e52276ddda422bec63ce5f79aa5c23",
+    "Execute": "C:\\Python3\\pythonw.exe",
+    "Arguments": "-X utf8 -W ignore -m research.nifty_forecast_v27.operational_review_20261130 scheduled",
+    "WorkingDirectory": "C:\\Users\\dipanshu.namdev\\Desktop\\my_space\\trading-desk",
+    "NextRunTimeUtc": "2026-11-30T12:35:00.0000000Z",
+    "LastRunTimeUtc": "2026-11-30T06:34:42.0000000Z",
+    "LastTaskResult": 2147946720,
+    "LogonType": "Interactive",
+    "RunLevel": "Limited",
+    "StartWhenAvailable": false,
+    "HostTimezoneId": "India Standard Time",
+    "Triggers": [
+      {
+        "StartBoundary": "2026-11-27T08:15:00+05:30",
+        "EndBoundary": "2026-12-31T23:59:59+05:30",
+        "Enabled": true
+      },
+      {
+        "StartBoundary": "2026-11-26T18:05:00+05:30",
+        "EndBoundary": "2026-12-31T23:59:59+05:30",
+        "Enabled": true
+      }
+    ],
+    "Orders": 0
+  },
+  "checks_passed": 16,
+  "new_schedulers": 0,
+  "new_issues": 0,
+  "orders": 0,
+  "preserved_original_issues": 17,
+  "pending_original_records": 13,
+  "new_settlement_records": 2,
+  "settled_v5_market_windows": 1,
+  "november26_close": 25884.5,
+  "reference_close": 25227.95,
+  "actual_return": 0.02602470672408974,
+  "original_issue_rows_unchanged": true,
+  "original_opening_settlements_unchanged": true,
+  "credential_material_matches": 0,
+  "frozen_panel": "V26-panel001",
+  "gaussian_promotion": false,
+  "future_mutable_output": "artifacts/nifty_forecast_v26/forward_runtime",
+  "manual_command": "C:\\Python3\\python.exe -X utf8 -W ignore -m research.nifty_forecast_v27.operational_review_20261130 settle",
+  "november30_issue_state": "MISSED CUTOFF",
+  "current_date_preparation": "No genuine pre-cutoff Nov30 preparation; Nov26 late11-panel rehearsal only"
+}

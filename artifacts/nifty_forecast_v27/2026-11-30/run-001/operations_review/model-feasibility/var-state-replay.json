@@ -1,0 +1,100 @@
+{
+  "state": "HISTORICAL TRANSITION REPLAY VERIFIED; CURRENT PRODUCTION BLOCKED BY REPLAY",
+  "checked_at_utc": "2026-11-30T07:45:25.765061+00:00",
+  "checks": [
+    {
+      "day": "2026-11-13",
+      "origin_index": 463,
+      "eligible_pairs": 251,
+      "residual_shape": [
+        251,
+        5
+      ],
+      "max_abs_error": {
+        "center": 0.0,
+        "scale": 0.0,
+        "A": 0.0,
+        "residuals": 2.225997164373439e-14,
+        "training": 0.0
+      },
+      "spectral_radius": 0.937857209970321
+    },
+    {
+      "day": "2026-11-16",
+      "origin_index": 464,
+      "eligible_pairs": 251,
+      "residual_shape": [
+        251,
+        5
+      ],
+      "max_abs_error": {
+        "center": 0.0,
+        "scale": 0.0,
+        "A": 0.0,
+        "residuals": 2.220446049250313e-14,
+        "training": 0.0
+      },
+      "spectral_radius": 0.9389611954544068
+    },
+    {
+      "day": "2026-11-17",
+      "origin_index": 465,
+      "eligible_pairs": 251,
+      "residual_shape": [
+        251,
+        5
+      ],
+      "max_abs_error": {
+        "center": 0.0,
+        "scale": 0.0,
+        "A": 0.0,
+        "residuals": 2.2370993946196904e-14,
+        "training": 0.0
+      },
+      "spectral_radius": 0.8925526253387324
+    }
+  ],
+  "fields": [
+    "domestic_rotation_finance",
+    "eq500_spread5",
+    "FII_index_futures_d21",
+    "count9",
+    "prior_daily_return",
+    "log_trailing_sigma"
+  ],
+  "units": "Daily returns and ridge baseline are log returns; trailing sampleSD is in daily log units; transition residual is standardized log-return error plus4 jointly paired standardized state errors. Percent returns belong only to GARCH filtering and variance must divide10000.",
+  "database_rows": 466,
+  "last_observed": "2026-11-17",
+  "last_fitted_state": "2026-11-17",
+  "transition_recipe": "Training-only median/SD/clips; Ridge25 toward0.8I; radius cap0.98; both next-state and return mature before cutoff; prequential mu_log, never arithmetic innovation substituted.",
+  "production_gap": "native_v25.py implements zero-drift fixed-November GJR control only, not fitted VAR. Need exact dated six-feature extension (4external+lagdaily+log21sampleSD), sequential past-only daily ridge baseline for every new date, joint return/next-state residual pool, current fit/filter/month boundary and source-bound fullOHLC replay before this candidate can be issued.",
+  "source_bindings": [
+    {
+      "file": "artifacts/nifty_forecast_v25/2026-11-26/run-001/models/preparation.joblib",
+      "sha256": "6e3a8b47e45b33871cc3fa0c504ee0027fa0c382158fa8cdd7b19b4c23f0786e"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v25/2026-11-26/run-001/database/daily-observations.csv",
+      "sha256": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v25/2026-11-26/run-001/database/prequential-innovations.csv",
+      "sha256": "31ff5b5a0329bab6997414850f3344670b522ba41469d165c66c3aa33efd493a"
+    },
+    {
+      "file": "research/nifty_forecast_v25/models.py",
+      "sha256": "d85ba69c58ed93d201e5077c51c4c811b17e21309c6426b436ff823a799565bc"
+    },
+    {
+      "file": "research/nifty_forecast_v25/generate.py",
+      "sha256": "854c9fec504f62426a16853f63a77f63ca41234fd42163ddfaf0bfa9e2e3efd1"
+    },
+    {
+      "file": "research/nifty_forecast_v25/native_v25.py",
+      "sha256": "9b24c450115235792fdc4956867ffe9661dfbf09e71e62abfda96eb5919fe84a"
+    }
+  ],
+  "promotion": false,
+  "new_issues": 0,
+  "orders": 0
+}

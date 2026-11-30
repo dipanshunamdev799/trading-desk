@@ -1,0 +1,154 @@
+{
+  "checked_at_utc": "2026-11-26T11:44:42.029781+00:00",
+  "checked_at_ist": "2026-11-26T17:14:42.029781+05:30",
+  "configuration": {
+    "task_name": "Codex_NIFTY_V26_Forecast_Only_2026",
+    "command": "C:\\Python3\\pythonw.exe",
+    "arguments": "-X utf8 -W ignore -m research.nifty_forecast_v26.forecast_daemon scheduled",
+    "working_directory": "C:\\Users\\dipanshu.namdev\\Desktop\\my_space\\trading-desk",
+    "starts": [
+      "2026-11-27T08:15:00+05:30",
+      "2026-11-26T18:05:00+05:30"
+    ],
+    "ends": [
+      "2026-12-31T23:59:59+05:30",
+      "2026-12-31T23:59:59+05:30"
+    ],
+    "logon": "InteractiveToken",
+    "multiple_instances": "IgnoreNew",
+    "execution_limit": "PT1H30M",
+    "start_when_available": "absent (false)"
+  },
+  "task_xml_sha256": "72ff861e73ccb413bdb75d0c825ee07eed121b0e4c34396662416d00c464b2d8",
+  "checks": [
+    {
+      "check": "explicit IST offsets on every trigger boundary",
+      "passed": true,
+      "detail": "2026-11-27T08:15:00+05:30;2026-11-26T18:05:00+05:30;2026-12-31T23:59:59+05:30;2026-12-31T23:59:59+05:30"
+    },
+    {
+      "check": "settlement trigger 2026-11-26 18:05 IST",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "morning preparation 2026-11-27 08:15 IST",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "end boundary inside 2026",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no catch-up StartWhenAvailable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "IgnoreNew prevents concurrent duplicate runs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "interactive least-privilege principal, no stored password",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "task runs only the forecast-only daemon module",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "recorded task XML hash unchanged since V26 registration",
+      "passed": true,
+      "detail": "72ff861e73ccb413bdb75d0c825ee07eed121b0e4c34396662416d00c464b2d8"
+    },
+    {
+      "check": "daemon routes all output to forward_runtime",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no order-placement / mutating HTTP call in runner code (static scan)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "runner source copies unchanged since bootstrap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "seeded runtime state files unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "total orders across runtime execution receipts is zero",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "execution_receipts": [
+    {
+      "state": "MISSED CUTOFF",
+      "mode": "scheduled",
+      "started_at_utc": "2026-11-26T10:07:53.195443+00:00",
+      "failed_at_utc": "2026-11-26T10:08:50.249610+00:00",
+      "reason": "MorningtaskbeginsNov27;theNov26nativecutoffwasmissed",
+      "exception": "PipelineFailure",
+      "orders": 0,
+      "new_issues": 0,
+      "file": "20261126T100850267201.json"
+    }
+  ],
+  "runtime_issue_files": [],
+  "runtime_settlement_files": [],
+  "evening_settlement_trigger": "NOT YET DUE at check time",
+  "live_scheduler_readback": "NOT PERFORMED IN V27: the session permission policy declined the read-only Get-ScheduledTask query. Configuration is verified from the V26-recorded task XML (hash-pinned) only; live registration/next-run state is unverified here.",
+  "pending_settlements": [
+    {
+      "record": "V5 h5-L01",
+      "target": "2026-11-26 close",
+      "reference": 25227.95,
+      "original_issue": "2026-11-18T22:51:50.449640+05:30",
+      "original_p_positive": 0.790079365079,
+      "guard": "2026-11-26T18:00:00+05:30"
+    },
+    {
+      "record": "V5 h5-I03_nosize",
+      "target": "2026-11-26 close",
+      "reference": 25227.95,
+      "original_issue": "2026-11-18T22:51:50.449640+05:30",
+      "original_p_positive": 0.681746031746,
+      "guard": "2026-11-26T18:00:00+05:30"
+    }
+  ],
+  "settlement_action": "None by V27. The original 18:00 IST guard had not elapsed when V27 checked; settlement belongs to the V26 runner (18:05 IST trigger) using dual authoritative sources.",
+  "v27_input_hashes": [
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\transitions\\cases.csv.gz",
+      "sha256": "6d0430e93c26ea39ca0c349e77e8f6b11ea4a80b11d4564dfc8300a59c939ae1"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\transitions\\gaussian-monthly-fits.json",
+      "sha256": "999134b9daea980eac6c82191197c84c48e8311de4686a0e213e487a1b99924c"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\database\\daily-observations.csv",
+      "sha256": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\database\\intraday-minute-quotes.npz",
+      "sha256": "78520ab30343995c5a9f48b50a149c5d25f3510abaa9bf307f42695609e6ca2d"
+    }
+  ],
+  "new_schedulers_created": 0,
+  "new_issues": 0,
+  "orders": 0
+}

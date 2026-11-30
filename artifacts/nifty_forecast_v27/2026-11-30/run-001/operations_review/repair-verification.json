@@ -1,0 +1,144 @@
+{
+  "state": "VERIFIED",
+  "checked_at_utc": "2026-11-30T07:46:20.472117+00:00",
+  "tests": [
+    {
+      "test": "Two repeated settlements leave all existing record bytes unchanged",
+      "passed": true,
+      "count": 2
+    },
+    {
+      "test": "Both V5 original laws resolved with zero blocked eligible laws",
+      "passed": true
+    },
+    {
+      "test": "Successive verified outcomes each retain immutable content-addressed receipts",
+      "passed": true,
+      "receipts": [
+        {
+          "file": "artifacts/nifty_forecast_v26/forward_runtime/forward/settlement-custody/objects/4748f77d886b2859b09d705dcade5d2db8ecbef953d741aaa593acf56a9a847a.json",
+          "sha256": "4748f77d886b2859b09d705dcade5d2db8ecbef953d741aaa593acf56a9a847a"
+        },
+        {
+          "file": "artifacts/nifty_forecast_v26/forward_runtime/forward/settlement-custody/objects/3897f0566e427e8254be5491994eefae5a8f6261d66a358738d1a156088c75a6.json",
+          "sha256": "3897f0566e427e8254be5491994eefae5a8f6261d66a358738d1a156088c75a6"
+        }
+      ]
+    },
+    {
+      "test": "All nested source bodies and sidecars have immutable hash-valid copies",
+      "passed": true,
+      "source_bindings": 14
+    },
+    {
+      "test": "Nonempty blocked settlement result fails status and preserves partial success",
+      "passed": true
+    },
+    {
+      "test": "Outcome authenticated and official close still25884.50",
+      "passed": true
+    },
+    {
+      "test": "Cached HTTP200 without mature Nov26 is rejected",
+      "passed": true
+    },
+    {
+      "test": "Refreshed complete dual-source runtime cache accepted",
+      "passed": true
+    },
+    {
+      "test": "Versioned snapshot retains exact frozen11-model panel",
+      "passed": true,
+      "panel": [
+        [
+          "anchor_aggregate_position",
+          21
+        ],
+        [
+          "component_location_only",
+          5
+        ],
+        [
+          "exact_v14",
+          5
+        ],
+        [
+          "historical_symmetric252",
+          5
+        ],
+        [
+          "historical_symmetric252",
+          21
+        ],
+        [
+          "risk_GJR",
+          21
+        ],
+        [
+          "risk_fixed_iv_rv",
+          5
+        ],
+        [
+          "risk_raw_iv",
+          5
+        ],
+        [
+          "risk_student_EGARCH",
+          21
+        ],
+        [
+          "v18_corporate_native",
+          5
+        ],
+        [
+          "v23_sign_reweighted",
+          21
+        ]
+      ],
+      "snapshot": {
+        "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/v27-maintenance/bound-snapshots/2026-11-26/a8e5b8b44eb7d4b634b12f59/snapshot.json",
+        "sha256": "d26928e46f4a883aabca6df89d887a22ec18dd1c35e813dbc378dc42c241cdee"
+      }
+    },
+    {
+      "test": "Wrapper code hash is in prepared source binding",
+      "passed": true
+    },
+    {
+      "test": "Repeated versioned stage validates and is idempotent",
+      "passed": true
+    },
+    {
+      "test": "Actual midday issue attempt fails MISSED CUTOFF",
+      "passed": true,
+      "state": "MISSED CUTOFF"
+    },
+    {
+      "test": "Actual midday scheduled guard rejects before acquisition",
+      "passed": true,
+      "state": "MISSED CUTOFF"
+    },
+    {
+      "test": "2027 decision refused by original calendar guard",
+      "passed": true,
+      "state": "BLOCKED BY CALENDAR"
+    },
+    {
+      "test": "Future close fails actual18:00 guard before source use",
+      "passed": true
+    },
+    {
+      "test": "No new issues and no original settlement mutation after all tests",
+      "passed": true,
+      "new_issues": 0,
+      "orders": 0
+    }
+  ],
+  "passed": 16,
+  "failed": 0,
+  "source": {
+    "file": "research/nifty_forecast_v27/operational_review_20261130.py",
+    "sha256": "1809831bc41ba3a3fbdaafdeb3dff799c5e52276ddda422bec63ce5f79aa5c23"
+  },
+  "orders": 0
+}

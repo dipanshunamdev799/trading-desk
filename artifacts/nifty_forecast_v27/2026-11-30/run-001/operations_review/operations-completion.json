@@ -1,0 +1,25 @@
+{
+  "completed_at_utc": "2026-11-30T07:53:50.120849+00:00",
+  "state": "VERIFIED",
+  "source_hashes": {
+    "research/nifty_forecast_v27/operational_review_20261130.py": "1809831bc41ba3a3fbdaafdeb3dff799c5e52276ddda422bec63ce5f79aa5c23",
+    "research/nifty_forecast_v27/model_feasibility_20261130.py": "b14e4aba32325eb34336c640ae0777b44b43547f027dc0899e163ac20a029a7b"
+  },
+  "report_hashes": {
+    "V27_OPERATIONAL_STATUS.md": "08661d0615ef1c42b8a4696dacc565dc6c223aa60fa062fb52a37fdb98804994",
+    "V27_FORWARD_RESEARCH_LEDGER.md": "652b7270f87df244a5e026c7c71515ff82336f0a464ebab1ad0ff8fcc3b7835b"
+  },
+  "wrapper_checks_passed": 16,
+  "audit_snapshot_files_verified": 37,
+  "original_issues_preserved": 17,
+  "new_issues": 0,
+  "original_v5_settlements": 2,
+  "pending_original_records": 13,
+  "new_schedulers": 0,
+  "orders": 0,
+  "future_mutable_path": "artifacts/nifty_forecast_v26/forward_runtime",
+  "task_xml_sha256": "374c00f256dabcce093657de1f7dbb3fe3c6a164a9615b4aff8a12203cff6b4f",
+  "source_frozen_for_parent_manifest": true,
+  "parent_editorial_check_at_utc": "2026-11-30T07:54:49.791271+00:00",
+  "parent_editorial_corrections": "Restored exact model identifiers and escaped embedded ledger-table pipes; no numeric values, source code, task or ledger records changed."
+}

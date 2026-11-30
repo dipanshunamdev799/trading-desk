@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-11-30T07:36:12.580918+00:00",
+  "law_counts": {
+    "simulated": 2892,
+    "lognormal": 17352,
+    "v26_simulated": 2410
+  },
+  "score_errors": {
+    "rv_mean": 1.942890293094024e-16,
+    "rv_mae": 1.942890293094024e-16,
+    "rv_crps": 2.220446049250313e-16,
+    "variance_qlike": 4.884981308350689e-15,
+    "expand25_p": 0.0,
+    "expand25_brier": 1.1102230246251565e-16,
+    "high_state_p": 0.0
+  },
+  "minute_days": 466,
+  "raw_minute_rows": 174137,
+  "minute_estimates_checked": 2330,
+  "maximum_minute_estimator_error": 1.171751497913709e-16,
+  "missing_minutes": 3,
+  "maximum_daily_variance_identity_error": 1.999810907149513e-16,
+  "first_day": "2025-01-01",
+  "last_day": "2026-11-17",
+  "limitations": "Scores checked against archived laws; this is arithmetic/custody verification, not independent predictive validation. Gamma, empirical HAR and full joint paths are separately reconstructible; not all are independently reconstructed in this law-score sweep."
+}

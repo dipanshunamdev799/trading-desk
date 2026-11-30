@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-11-26T11:24:11.035570+00:00",
+  "origins": 265,
+  "arms": [
+    "P01_Gaussian_EGARCH [V26]",
+    "P02_Student6_EGARCH [V26]",
+    "P03_Student6_GJR [V26]",
+    "P04_GaussEGARCH_RealEGARCH_state",
+    "P05_GaussEGARCH_geomean_G_RE_state",
+    "P06_GaussEGARCH_HFHAR_state",
+    "P07_GaussEGARCH_HFHAR_GIFT_state",
+    "P08_GaussEGARCH_no_leverage"
+  ],
+  "v26_path_hash_matches": 795,
+  "v26_path_hash_checks": 795,
+  "draws": 1024,
+  "note": "Same V25 panel for every arm; P04-P07 change only the origin variance; P08 only leverage. First passage is session-level only."
+}

@@ -1,0 +1,49 @@
+{
+  "recorded_at_utc": "2026-11-26T10:58:50.027026+00:00",
+  "sessions": 466,
+  "regular_sessions": 464,
+  "special_sessions": [
+    "2025-10-21",
+    "2026-11-08"
+  ],
+  "sessions_with_missing_minutes": [
+    "2025-03-25",
+    "2025-04-04",
+    "2025-04-23"
+  ],
+  "total_missing_minutes": 3,
+  "opening_auction_nonzero_sessions": 1,
+  "max_abs_opening_auction_bp": 4.121792655700266,
+  "final_discrepancy_bp": {
+    "mean": -0.012123280828522983,
+    "sd": 7.838545950912209,
+    "max_abs": 49.434414362420235,
+    "zero_sessions": 74
+  },
+  "max_abs_reconciliation_error": 3.3436794999452957e-16,
+  "mean_variance_shares_regular": {
+    "overnight_sq": 0.5378540696783612,
+    "rv_5m_ss": 0.5587279367211124,
+    "regular_sq": 0.5775051813643091,
+    "cross_term": -0.11601586726475085,
+    "final_sq": 0.008476222802235193
+  },
+  "mean_acf1_1m": 0.018923296662374505,
+  "mean_acf1_5m": -0.01796240120947872,
+  "mean_zero_frac_1m": 0.00964942528735632,
+  "sources": [
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\database\\intraday-minute-quotes.npz",
+      "sha256": "78520ab30343995c5a9f48b50a149c5d25f3510abaa9bf307f42695609e6ca2d"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\database\\intraday-day-coverage.csv",
+      "sha256": "df5b0d3a8abb80329419648b516a5ece530323c101c57f35acb575ddb313b56b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\database\\daily-observations.csv",
+      "sha256": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5"
+    }
+  ],
+  "availability": "A session's minute measures are complete at 15:30 IST and the official close at ~15:31; used only for origins on LATER sessions (09:10 native clock)."
+}

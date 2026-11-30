@@ -1,0 +1,30 @@
+{
+  "classification": "Read-only Nov26 research certificates copied to mutable runtime for late rehearsal; no new fit/forecast",
+  "files": [
+    {
+      "source": "artifacts/nifty_forecast_v26/2026-11-26/run-001/operations/verification/2026-11-26/historical-benchmark.json",
+      "copy": "artifacts/nifty_forecast_v26/forward_runtime/operations/verification/2026-11-26/historical-benchmark.json",
+      "sha256": "1d156bd18b126d5fed97f01cb5b6350729ebd81d1d52f8ec091a0f3ab46dcf68"
+    },
+    {
+      "source": "artifacts/nifty_forecast_v26/2026-11-26/run-001/operations/risk/2026-11-26/blocked.json",
+      "copy": "artifacts/nifty_forecast_v26/forward_runtime/operations/risk/2026-11-26/blocked.json",
+      "sha256": "8d157e4cf7f65300a4710ab35108223a0e3bb0bc4cf0584cf41ce7ac97c95920"
+    },
+    {
+      "source": "artifacts/nifty_forecast_v26/2026-11-26/run-001/operations/risk/2026-11-26/event-laws.npz",
+      "copy": "artifacts/nifty_forecast_v26/forward_runtime/operations/risk/2026-11-26/event-laws.npz",
+      "sha256": "764e85a0e12440d2d4e1cb111806b07a8996ecf7c5569b09b1ed1dcce093bcb6"
+    },
+    {
+      "source": "artifacts/nifty_forecast_v26/2026-11-26/run-001/operations/risk/2026-11-26/GJR-new-month-fit.json",
+      "copy": "artifacts/nifty_forecast_v26/forward_runtime/operations/risk/2026-11-26/GJR-new-month-fit.json",
+      "sha256": "76896b75a33d17756fda5f56a1bedd22b991e033232641601f91f5f5d5b20085"
+    },
+    {
+      "source": "artifacts/nifty_forecast_v26/2026-11-26/run-001/operations/risk/2026-11-26/receipt.json",
+      "copy": "artifacts/nifty_forecast_v26/forward_runtime/operations/risk/2026-11-26/receipt.json",
+      "sha256": "43e28f96f872eb9e5367ca5b212a8e9c52b99a04137826c46da3440707abe0cb"
+    }
+  ]
+}

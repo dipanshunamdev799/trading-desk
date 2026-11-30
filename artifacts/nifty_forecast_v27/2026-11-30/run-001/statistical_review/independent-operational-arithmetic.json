@@ -1,0 +1,32 @@
+{
+  "official_authenticated_ohlc_days": 6,
+  "original_issue_hashes_passed": true,
+  "settlement_rows": [
+    {
+      "key": "h5-I03_nosize",
+      "actual_return": 0.02602470672408974,
+      "independent_scores": {
+        "p": 0.6817460317460318,
+        "predicted_mean": 0.011057757228632599,
+        "brier": 0.10128558830939782,
+        "log_loss": 0.38309807796126827,
+        "crps": 0.011474996204307641
+      },
+      "settlement_sha256": "6df2acd96bd1b42f69de44797485d150267c81b429d87c00e0d0d3847345731b"
+    },
+    {
+      "key": "h5-L01",
+      "actual_return": 0.02602470672408974,
+      "independent_scores": {
+        "p": 0.7900793650793649,
+        "predicted_mean": 0.01911010111752311,
+        "brier": 0.04406667296548255,
+        "log_loss": 0.2356218764412729,
+        "crps": 0.0065813106037704485
+      },
+      "settlement_sha256": "07843c8e7953c7595a8c91a482caec96c8abfcd9eee7308bca30e8985b4167eb"
+    }
+  ],
+  "shared_target_window": true,
+  "source_proof_sha256": "81f398295b4e1c1c3cd9f1781f56ff51c7421f04b757cb6b4f9f1cbf55440e6c"
+}
