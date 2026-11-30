@@ -1,0 +1,9 @@
+{
+  "RV": "sqrt(252/h*sum daily logreturn\u00b2); C excludescurrent; B firstreturn=mark\u2192close, normalizesbyoriginalh, notfullsessionduration.",
+  "down_up": "Dailyclose-to-close semivariances:252/h*sum(min(r,0)\u00b2) andpositivecounterpart; notHFsemivariances.",
+  "range": "Savedmainrange=exp(maxloghigh-minloglow)-1, high/lowratio. Differentfrompreviousclose-normalizedhighminuslow; cross-versionrangelevelsnotdirectlycompared.",
+  "drawdown": "Main drawdown isOHLCupperenvelope: eachsessionhighmayprecedelow. Intrabarorderingunknown; notclaimedtrueintradaymaximum. Supplementaryclose_drawdownisexactonclosegridandlowerboundontrueintradayDD.",
+  "barriers": "Touchat1.5%forh5and4%forh21; endpointtailsuse2%/5%. Bsurvivalbarriersusegenuineminutesuffixhighlowanddropalreadyresolvedevents.",
+  "convergence": "512/1024/2048nestedcommonpanels, parent/H1/H5/H6 onpredeclared dates; fixedfittedheads, notextraindependentmarketepisodes.",
+  "source_vintage": "Retrospective frozenreconstruction.18:15availabilityusesconservative18:00completionassumption, notproofofoldvendorreceipt. No freshintradayIV/BidAsk/depth data invented."
+}

@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-30T10:25:48.637504+00:00",
+  "shared_path_training_targets": {
+    "H1": "C5 amplitude",
+    "H2": "C21 log(front5meanvariance/back16meanvariance) residual plusH1amplitude",
+    "H3": "H1C5amplitudewithfixed/past-onlydecay",
+    "H4": "C5amplitude",
+    "H5": "C21down/up semivariance ratio",
+    "H6": "H1amplitude determinesgamma"
+  },
+  "reason": "One jointpath law at eachorigin/clock/parent, not independently fitted incompatible5/21 corrections",
+  "fitting_started": false
+}

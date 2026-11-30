@@ -1,0 +1,49 @@
+{
+  "completed_utc": "2026-11-30T11:23:22.084373+00:00",
+  "state": "COMPLETE \u2014 EXPLORATORY RESEARCH ONLY",
+  "hypotheses": 6,
+  "original_origins": {
+    "weekly": 265,
+    "monthly": 217
+  },
+  "C_matched_1500": {
+    "weekly": 263,
+    "monthly": 217
+  },
+  "C_completed_1815": {
+    "weekly": 265,
+    "monthly": 217
+  },
+  "case_rows": {
+    "scores/future-C.csv.gz": 78628,
+    "scores/term-bands.csv.gz": 80014,
+    "scores/fixed-A-remaining-B.csv.gz": 23088,
+    "scores/direction-neutral.csv.gz": 5772,
+    "scores/completed-filter-control.csv": 482,
+    "scores/term-controls-C.csv.gz": 3848,
+    "scores/exposed-controls-C.csv.gz": 3848,
+    "scores/overnight-regular-components.csv.gz": 7696
+  },
+  "primary_RV_comparisons": 80,
+  "all_gates_pass": 0,
+  "RV_null_worlds": 99,
+  "target_specific_null_worlds": 99,
+  "candidate_status": "NO_CANDIDATE_QUALIFIES",
+  "predecessor_entries_unchanged": 3877,
+  "exact_original_path_prefix_hashes": 1590,
+  "fitted_states": 3384,
+  "code_files_snapshotted": 126,
+  "source_inventory_entries": 140,
+  "new_operational_forecasts": 0,
+  "new_orders": 0,
+  "scheduler_changes": 0,
+  "runtime_files_unchanged": 310,
+  "figures_reviewed": [
+    "future-risk.png",
+    "known-vs-future.png",
+    "term-structure.png",
+    "two-sided-risk.png"
+  ],
+  "band_diagnostic_timing_error_repaired": true,
+  "primary_fitted_parameters_and_continuous_RV_forecasts_changed_by_repair": false
+}

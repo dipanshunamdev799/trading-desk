@@ -1,0 +1,86 @@
+{
+  "fitted_states": 3384,
+  "maturity_all_pass": true,
+  "future_poison": [
+    {
+      "parent": "Gaussian_EGARCH",
+      "clock": "1500",
+      "day": "2026-03-11",
+      "change": 0.0
+    },
+    {
+      "parent": "Gaussian_EGARCH",
+      "clock": "1500",
+      "day": "2026-07-10",
+      "change": 0.0
+    },
+    {
+      "parent": "Gaussian_EGARCH",
+      "clock": "1500",
+      "day": "2026-10-06",
+      "change": 0.0
+    },
+    {
+      "parent": "Gaussian_EGARCH",
+      "clock": "1815",
+      "day": "2026-03-11",
+      "change": 0.0
+    },
+    {
+      "parent": "Gaussian_EGARCH",
+      "clock": "1815",
+      "day": "2026-07-10",
+      "change": 0.0
+    },
+    {
+      "parent": "Gaussian_EGARCH",
+      "clock": "1815",
+      "day": "2026-10-06",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1500",
+      "day": "2026-03-11",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1500",
+      "day": "2026-07-10",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1500",
+      "day": "2026-10-06",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1815",
+      "day": "2026-03-11",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1815",
+      "day": "2026-07-10",
+      "change": 0.0
+    },
+    {
+      "parent": "raw_IV",
+      "clock": "1815",
+      "day": "2026-10-06",
+      "change": 0.0
+    }
+  ],
+  "max_future_poison": 0.0,
+  "exact_duplicate_feature": true,
+  "max_primary_sign_probability_change": 2.903233209394785e-13,
+  "max_shape_arithmetic_mean_change": 7.509010774287006e-14,
+  "max_variance_additivity_error": 1.734723475976807e-18,
+  "H1_fullpath_panels": 1056,
+  "all_OHLC_bounds": true,
+  "convergence_scope": "Predeclared every50thorigin,512/1024/2048nested draws; finiteMonteCarlonoise notanadditionalmarketsample"
+}

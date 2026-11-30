@@ -1,0 +1,103 @@
+def simulate(state,frame,i,name,n=1024,seed=0,random=None):
+    location,scale_kind,shape,transition=SPECS[name]
+    panel=common_random(i,n,seed) if random is None else random
+    tr=np.asarray(state['training'],int);r=frame.daily_log.to_numpy();s=state['sigma'];ridge=state['ridge']
+    empirical=np.asarray(state['empirical']);sym=np.r_[empirical,-empirical]
+    distribution=sym if shape=='symmetric' else empirical
+    shock=panel['normal'] if shape=='normal' else panel['student']
+    if shape in ['empirical','symmetric']:shock=distribution[np.minimum((panel['uniform']*len(distribution)).astype(int),len(distribution)-1)]
+    if shape=='skew_student':
+        pos=empirical[empirical>0];neg=empirical[empirical<0]
+        ratio=np.clip((np.std(pos) if len(pos)>5 else 1)/(np.std(neg) if len(neg)>5 else 1),.7,1.4)
+        factor=1+.5*(ratio-1)
+        raw=panel['student']*np.where(panel['student']>=0,factor,1/factor)
+        reference=stdtrit(6,(np.arange(2049)+.5)/2049)*np.sqrt(4/6)
+        ref=reference*np.where(reference>=0,factor,1/factor)
+        shock=(raw-ref.mean())/ref.std()
+    varspec=state['process'].get(scale_kind,state['process']['gjr']);v=np.full(n,varspec['next_variance'])
+    if scale_kind=='fixed':v[:]=s*s
+    if scale_kind=='iv':v[:]=state['iv_sigma']**2
+    gkey=scale_kind[4:] if scale_kind.startswith('gas_') else None
+    gkey='joint' if gkey=='joint' else gkey
+    gas=state['gas'].get(gkey) if gkey else None
+    if gas is not None:v[:]=gas['next_sigma']**2
+    loc=np.full(n,state['gas']['location' if location=='gas_location' else 'joint']['next_mu']) if location in ['gas_location','gas_joint'] else np.full(n,state['mu'])
+    filtered=0.;variance=s*s/60
+    for value in r[tr]:
+        variance+=s*s/270;gain=variance/(variance+s*s);filtered=.97*(filtered+gain*(value-filtered));variance*=(1-gain)
+    xraw=np.repeat(np.asarray(state['feature_row'])[None,:],n,axis=0)
+    # The Ridge response and feature were defined using trailing sample SD,
+    # not conditional GJR noise SD. Keep that definition inside every scenario.
+    history=np.repeat(r[i-21:i][None,:],n,axis=0)
+    assert history.shape==(n,21) and np.isfinite(history).all()
+    tstate=state['transition'];center=np.asarray(tstate['center']);spread=np.asarray(tstate['scale']);A=np.asarray(tstate['A']);eres=np.asarray(tstate['residuals'])
+    z=np.clip((np.where(np.isfinite(xraw[:,:4]),xraw[:,:4],center)-center)/spread,-4,4)
+    ids=np.minimum((panel['donors']*len(tr)).astype(int),len(tr)-1);donors=tr[ids]
+    close=frame.close.to_numpy();op=frame.open.to_numpy();hi=frame.high.to_numpy();lo=frame.low.to_numpy()
+    sigmas=np.maximum(frame.trailing_sigma.to_numpy(),.002)
+    gaps=frame.overnight_log.to_numpy();cash=frame.regular_log.to_numpy()
+    beta=float(np.clip(np.cov(gaps[tr],r[tr],ddof=0)[0,1]/max(np.var(r[tr]),1e-8),-.5,1.5))
+    gap_resid=(gaps-beta*r)/sigmas
+    upper=np.maximum(0,np.log(hi/op)-np.maximum(cash,0))/sigmas
+    lower=np.maximum(0,np.minimum(cash,0)-np.log(lo/op))/sigmas
+    path=np.empty((n,22,4));returns=np.empty((n,22));level=np.zeros(n);clipped=0;variance_limits=0
+    boot_id=np.arange(n)%16
+    for k in range(22):
+        variance_limits+=int(np.sum((v<.0015**2)|(v>.08**2)))
+        sigma=np.sqrt(v.clip(.0015**2,.08**2))
+        if scale_kind=='iv_gjr':sigma=np.sqrt(.5*v+.5*state['iv_sigma']**2)
+        if location=='zero':mu=np.zeros(n)
+        elif location=='history':mu=np.full(n,.3*np.mean(r[tr[-126:]]))
+        elif location=='filtered':mu=np.full(n,np.clip(filtered,-.004,.004))
+        elif location=='decay':mu=np.full(n,state['mu']*.5**(k/5))
+        elif location in ['gas_location','gas_joint']:mu=loc
+        elif location=='state':
+            if k and transition!='hold':xraw[:,:4]=z*spread+center
+            trailing_sd=np.maximum(history.std(axis=1,ddof=1),.002)
+            xraw[:,4]=history[:,-1];xraw[:,5]=np.log(trailing_sd)
+            mu=np.clip(apply(ridge,xraw)*trailing_sd,-.004,.004)
+            if k==0:assert np.max(abs(mu-state['mu']))<1e-13
+        elif location=='bootstrap':
+            # One sampled unknown coefficient vector remains fixed for all21
+            # sessions of each scenario, not independently redrawn each day.
+            mu=np.empty(n)
+            for b in range(16):mu[boot_id==b]=np.clip(apply(state['bootstrap'][b],state['feature_row'])*s,-.004,.004)
+        elif location=='random':
+            mu=np.full(n,state['mu'])+.00035*np.tanh(z[:,0])
+        else:mu=np.full(n,state['mu'])
+        innovation=shock[:,k]
+        joint_index=np.minimum((panel['uniform'][:,k]*len(eres)).astype(int),len(eres)-1)
+        if shape=='joint':innovation=eres[joint_index,0]
+        unbounded=mu+sigma*innovation;clipped+=int(np.sum(abs(unbounded)>.5))
+        observed=np.clip(unbounded,-.5,.5)
+        gap=beta*observed+sigma*gap_resid[donors[:,k]]
+        opening=level+gap;ending=level+observed
+        path[:,k,0]=opening;path[:,k,3]=ending
+        path[:,k,1]=np.maximum(opening,ending)+sigma*upper[donors[:,k]]
+        path[:,k,2]=np.minimum(opening,ending)-sigma*lower[donors[:,k]]
+        returns[:,k]=observed;level=ending
+        history[:,:-1]=history[:,1:];history[:,-1]=observed
+        # Every update below consumes simulated returns/states only.
+        if scale_kind in ['gjr','garch','iv_gjr']:
+            q=(observed-mu)*100
+            v=(varspec['omega']+(varspec['alpha']+varspec['gamma']*(q<0))*q*q+varspec['beta']*(v*10000))/10000
+        elif scale_kind=='egarch':
+            zz=(observed-mu)/np.sqrt(v.clip(.0015**2));lv=np.log((v*10000).clip(.018,70))
+            lv=(1-varspec['beta'])*varspec['mu']+varspec['beta']*lv+varspec['alpha']*(abs(zz)-.75)+varspec['leverage']*zz
+            v=np.exp(lv.clip(-5,5))/10000
+        elif gas is not None:
+            zz=(observed-mu)/sigma;gains=gas['gains']
+            if location in ['gas_location','gas_joint']:loc=np.clip(.97*loc+gains[0]*sigma*7*zz/(4+zz*zz),-.004,.004)
+            if scale_kind!='gas_location':
+                logsd=.97*np.log(sigma)+.03*np.log(gas['base_sigma'])+gains[1]*(7*zz*zz/(4+zz*zz)-1)
+                v=np.exp(2*logsd.clip(np.log(.0015),np.log(.05)))
+        if location in ['state','random']:
+            if transition=='estimated':z=np.clip(z@A+eres[joint_index,1:],-4,4)
+            elif transition=='reversed':z=np.clip(-z@A+eres[joint_index,1:],-4,4)
+            elif transition=='zero':z*=.5
+            elif transition=='random':z=.85*z+np.sqrt(1-.85**2)*panel['random_states'][:,k,:]
+    saved=path.astype(np.float32)
+    return saved,dict(seed=panel['seed'],draws=n,training_indices=tr.tolist(),latest_training_maturity=state['latest_mature_ns'],
+        gap_beta=beta,endpoint_clip_log=[-.5,.5],clipped_daily_returns=clipped,variance_limit_hits=variance_limits,model=name,location=location,scale=scale_kind,shape=shape,state_transition=transition,
+        path_sha256=hashlib.sha256(saved.tobytes()).hexdigest(),future_information='No actual future data; all exogenous states held,excluded or simulated from past joint residuals.',
+        current_feature_row=np.asarray(state['feature_row']).tolist())

@@ -1,0 +1,12 @@
+hypothesis,metric,selected_parent,selected_clock,selected_horizon,selected_model,gain,worlds,rank_fraction
+H1,rv_crps,Gaussian_EGARCH,1500,5.0,future_scale,-0.0002278644255972,99,0.54
+H2,rv_crps,Gaussian_EGARCH,1500,5.0,term_tilt,-0.0003151514151957,99,0.78
+H3,rv_crps,Gaussian_EGARCH,1500,5.0,fixed_decay,6.707177066787179e-05,99,0.12
+H4,rv_crps,Gaussian_EGARCH,1500,5.0,implied_realized,0.000319435401344,99,0.02
+H5,rv_crps,Gaussian_EGARCH,1500,21.0,asymmetry,0.0001792946224936,99,0.41
+H6,rv_crps,raw_IV,1500,21.0,fixed_shape,0.0002619051847313,99,0.01
+GLOBAL_RV,rv_crps,Gaussian_EGARCH,1500,5.0,implied_realized,0.000319435401344,99,0.04
+H2_target,band_qlike,Gaussian_EGARCH,1500,21.0,term_tilt,-0.01986863855563294,99,0.86
+H5_target,up_semivar_crps,Gaussian_EGARCH,1500,21.0,asymmetry,5.842132245602442e-05,99,0.42
+H6_target,endpoint_crps,Gaussian_EGARCH,1815,21.0,conditional_shape,3.421463544356285e-05,99,0.04
+GLOBAL_CONDITIONAL_SCORE_MAX,practical_standardized_max,,,,,5.842132245602442,99,0.42
