@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-11-26T07:12:06.129397+00:00",
+  "first_stage_source": "models/chronological-geometry-predictions.csv.gz",
+  "first_stage_sha256": "306ed80b73dd47e7171f629543b1ad3b5eed8b082aed0dc6849dee456699e282",
+  "features": {
+    "risk_only": [
+      "rv_mean",
+      "range_mean",
+      "drawdown_mean"
+    ],
+    "geometry": [
+      "efficiency_pred",
+      "normalized_range_pred",
+      "variance_hhi_pred",
+      "excursion_imbalance_pred"
+    ],
+    "geometry_magnitude": [
+      "efficiency_pred",
+      "normalized_range_pred",
+      "variance_hhi_pred",
+      "excursion_imbalance_pred"
+    ]
+  },
+  "second_stage": "Past126fullymaturedprotectedparentforecasts,min34;identitywarmupretainedonfull265/217. Native09:10usingfirststage08:55data. Ridge125,halfshrink,sign\u03b4bounded\u00b1.05,widthfactor.8..1.2. No realizedfuturegeometry everentersfeatures.",
+  "interpretation": "Endpoint-only postprocessing, not a jointpathlaw. Risk-onlystack is the incremental control. H10geometrynull doesnotautomaticallycovertheseendpointstackers; no independent or cumulative-search-adjusted superiorityclaim."
+}

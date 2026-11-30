@@ -1,0 +1,12 @@
+{
+  "recorded_at_utc": "2026-11-26T07:06:07.727337+00:00",
+  "models": [
+    "frequency",
+    "volatility",
+    "momentum",
+    "joint"
+  ],
+  "definitions": "Fixed registrationevents; highstatecutorigin-specific75thpercentileofpreviouslymaturedfutureRV, notfullsamplecut. Entry/persistence scoredonlyinitiallyeligibleoriginriskstates. Trainingeachsuchbinarylabel usesitsownhistoricalcut/eligibility.",
+  "fitting": "Origin-onlyRidge125,half-shrunkconditionalfrequencyoffset,clip.02..98;min34eligiblematuredlabels;Beta1,1frequencyfallback. Same information families across eventmodels; nohyperparametersearch.",
+  "joint": "Marginal probabilities do not bythemselves define a coherentjointOHLC law and are not substituted for jointpath eventprojections."
+}

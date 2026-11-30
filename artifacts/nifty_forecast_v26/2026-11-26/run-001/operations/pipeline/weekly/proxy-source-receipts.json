@@ -1,0 +1,77 @@
+{
+  "decision": "2026-11-26",
+  "receipts": [
+    {
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_18112026.csv",
+      "sent_at_utc": "2026-11-26T05:57:47.753262+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:57:49.572492+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:57:49 GMT",
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\delivery-2026-11-18.csv.gz",
+      "sha256": "76cf7e8022dd103d421ebb0491af6b4a7aa3548a65e45035871ce95a8858a494"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_19112026.csv",
+      "sent_at_utc": "2026-11-26T05:57:47.756122+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:57:49.772871+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:57:49 GMT",
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\delivery-2026-11-19.csv.gz",
+      "sha256": "33c7c3b63294a913928f8ebaaa4e843f4ee929b01533fe0123c379ea991a5e1b"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_20112026.csv",
+      "sent_at_utc": "2026-11-26T05:57:47.757651+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:57:49.489826+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:57:49 GMT",
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\delivery-2026-11-20.csv.gz",
+      "sha256": "59664f4f1f1eebdb038068537ea3987c28124f9fbf8be405ef9f768fd78972a2"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_23112026.csv",
+      "sent_at_utc": "2026-11-26T05:57:47.759134+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:57:49.552141+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:57:49 GMT",
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\delivery-2026-11-23.csv.gz",
+      "sha256": "8bdb8ce344140f53e9183b4c232f9f523649ae0cb45cda570ffd5588e15f1f42"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_25112026.csv",
+      "sent_at_utc": "2026-11-26T05:57:47.760152+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:57:49.641955+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:57:49 GMT",
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\delivery-2026-11-25.csv.gz",
+      "sha256": "c2e53cf1bc8e5d86a8146499be12734df9efda5908a32a427893ea9e9320cfd9"
+    },
+    {
+      "url": "https://www.nseindia.in/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=18-11-2026&to=26-11-2026",
+      "sent_at_utc": "2026-11-26T05:57:49.863776+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:57:51.711951+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:57:51 GMT",
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\bulk_deals.json.gz",
+      "sha256": "0ca750acb99a02009c703e3c5fd47ec87e6148c42ae385fb52e7ba3fc1ff7dc6"
+    },
+    {
+      "url": "https://www.nseindia.in/api/historicalOR/bulk-block-short-deals?optionType=block_deals&from=18-11-2026&to=26-11-2026",
+      "sent_at_utc": "2026-11-26T05:57:49.925833+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:57:51.848907+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:57:51 GMT",
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\block_deals.json.gz",
+      "sha256": "d258da354f096197a9ec38c7f80c5349be98f4ec9d0bdf3f8a266d679a99f9ab"
+    },
+    {
+      "url": "https://www.nseindia.in/api/corporates-corporateActions?index=equities&from_date=18-11-2026&to_date=26-11-2026",
+      "sent_at_utc": "2026-11-26T05:57:49.946164+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-26T05:57:51.752915+00:00",
+      "server_date": "Thu, 26 Nov 2026 05:57:51 GMT",
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\corporate-actions.json.gz",
+      "sha256": "8545e5c1b98a6a622c97db20c1eb089fde13c096e2277a1702d6e634f2077488"
+    }
+  ]
+}

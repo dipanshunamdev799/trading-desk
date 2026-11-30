@@ -1,0 +1,2639 @@
+{
+  "recorded_at_utc": "2026-11-26T07:12:49.700833+00:00",
+  "status": "complete_statistical_lane_review",
+  "observed_labels": {
+    "counts": {
+      "5": 461,
+      "21": 445
+    },
+    "rows": 906
+  },
+  "geometry": {
+    "all_observed_paths_manually_checked": 906,
+    "maximum_disagreements": {
+      "terminal": 0.0,
+      "rv": 5.551115123125783e-17,
+      "efficiency": 2.220446049250313e-16,
+      "signed_efficiency": 2.220446049250313e-16,
+      "normalized_range": 4.440892098500626e-16,
+      "normalized_drawdown": 4.440892098500626e-16,
+      "range": 0.0,
+      "drawdown": 0.0,
+      "recovery": 0.0,
+      "variance_hhi": 2.7755575615628914e-16,
+      "largest_variance_share": 2.220446049250313e-16,
+      "longest_run_fraction": 0.0,
+      "direction_changes": 0.0,
+      "positive_fraction": 0.0,
+      "negative_fraction": 0.0
+    },
+    "positive_log_scale_invariance": [
+      {
+        "horizon": 5,
+        "paths": 33,
+        "factor": 0.25,
+        "properties": 20,
+        "passed": true
+      },
+      {
+        "horizon": 5,
+        "paths": 33,
+        "factor": 0.7,
+        "properties": 20,
+        "passed": true
+      },
+      {
+        "horizon": 5,
+        "paths": 33,
+        "factor": 2.0,
+        "properties": 20,
+        "passed": true
+      },
+      {
+        "horizon": 5,
+        "paths": 33,
+        "factor": 4.0,
+        "properties": 20,
+        "passed": true
+      },
+      {
+        "horizon": 21,
+        "paths": 32,
+        "factor": 0.25,
+        "properties": 20,
+        "passed": true
+      },
+      {
+        "horizon": 21,
+        "paths": 32,
+        "factor": 0.7,
+        "properties": 20,
+        "passed": true
+      },
+      {
+        "horizon": 21,
+        "paths": 32,
+        "factor": 2.0,
+        "properties": 20,
+        "passed": true
+      },
+      {
+        "horizon": 21,
+        "paths": 32,
+        "factor": 4.0,
+        "properties": 20,
+        "passed": true
+      }
+    ],
+    "zero_denominator_boundary": "passed"
+  },
+  "maturity": {
+    "chronological_origin_pools": 839,
+    "training_eligibility": "alltargetends strictlybeforeorigin;18:00maturity before08:55snapshot",
+    "prior_rms_and_momentum": "independentlychecked from ownpastdaily tape"
+  },
+  "full_path_future_copy_tests": [
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "historical_raw",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "9b209204199e4cb4a8c3a95ae6205672f2aff4a1eb5baf140ad66592c183ef40",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "unconditional_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "7c9d1866373e81e463d021d43817d39e4250ad3e354fa33c11b63b7ed0fcc58a",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "volatility_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "332d15e155064a8841c3feca6605feef5524c836440e8b69e215f6594bcf889e",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "momentum_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "b6011df1c900ce5219e5de57f608c9def04f013566f0f2a1d731858442528895",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "positioning_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "83538fb3dfdc4a54afdcc5efcc764f5b81d058b86e85de9ade3ac27cb9fa22b5",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "breadth_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "29ee0f6635365ea5bb10fab10dfe9b25c458cf5f61a10c46f069428ae4a6a179",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "joint_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "a3857012d7716d16ea95738a5fd497553ab4a54df5754e44c5651b0cf2996b7b",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "geometry_tilt",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "c3f3e85415355947ab3c4b87da35c3a38d9e895b8a288a6b05cc4a081e0ebea4",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "independent_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "701183a429dcf535150d4f9cf08c8885ae9dee99d19350eca6b240c889f63f8f",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "fixed_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "a05b6d08da0e46ce4c098d679f2a67e9ecad304c5f3d94836cb1d611d35ba69a",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "independent_days",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "3e3026ba3a205df609b0aff0c7524e0afe4dc84bc8e0ed20133d69e410e87c63",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "temporally_shuffled",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "41cc0cddbbc7208d090daecae05ed521070057379032cc5dfced73d0417430a1",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "historical_raw",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "9b209204199e4cb4a8c3a95ae6205672f2aff4a1eb5baf140ad66592c183ef40",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "unconditional_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "7c9d1866373e81e463d021d43817d39e4250ad3e354fa33c11b63b7ed0fcc58a",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "volatility_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "332d15e155064a8841c3feca6605feef5524c836440e8b69e215f6594bcf889e",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "momentum_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "b6011df1c900ce5219e5de57f608c9def04f013566f0f2a1d731858442528895",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "positioning_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "83538fb3dfdc4a54afdcc5efcc764f5b81d058b86e85de9ade3ac27cb9fa22b5",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "breadth_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "29ee0f6635365ea5bb10fab10dfe9b25c458cf5f61a10c46f069428ae4a6a179",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "joint_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "a3857012d7716d16ea95738a5fd497553ab4a54df5754e44c5651b0cf2996b7b",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "geometry_tilt",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "c3f3e85415355947ab3c4b87da35c3a38d9e895b8a288a6b05cc4a081e0ebea4",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "independent_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "701183a429dcf535150d4f9cf08c8885ae9dee99d19350eca6b240c889f63f8f",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "fixed_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "a05b6d08da0e46ce4c098d679f2a67e9ecad304c5f3d94836cb1d611d35ba69a",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "independent_days",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "3e3026ba3a205df609b0aff0c7524e0afe4dc84bc8e0ed20133d69e410e87c63",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "temporally_shuffled",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "41cc0cddbbc7208d090daecae05ed521070057379032cc5dfced73d0417430a1",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "historical_raw",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "9b209204199e4cb4a8c3a95ae6205672f2aff4a1eb5baf140ad66592c183ef40",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "unconditional_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "7c9d1866373e81e463d021d43817d39e4250ad3e354fa33c11b63b7ed0fcc58a",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "volatility_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "332d15e155064a8841c3feca6605feef5524c836440e8b69e215f6594bcf889e",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "momentum_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "b6011df1c900ce5219e5de57f608c9def04f013566f0f2a1d731858442528895",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "positioning_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "83538fb3dfdc4a54afdcc5efcc764f5b81d058b86e85de9ade3ac27cb9fa22b5",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "breadth_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "29ee0f6635365ea5bb10fab10dfe9b25c458cf5f61a10c46f069428ae4a6a179",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "joint_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "a3857012d7716d16ea95738a5fd497553ab4a54df5754e44c5651b0cf2996b7b",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "geometry_tilt",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "c3f3e85415355947ab3c4b87da35c3a38d9e895b8a288a6b05cc4a081e0ebea4",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "independent_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "701183a429dcf535150d4f9cf08c8885ae9dee99d19350eca6b240c889f63f8f",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "fixed_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "a05b6d08da0e46ce4c098d679f2a67e9ecad304c5f3d94836cb1d611d35ba69a",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "independent_days",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "3e3026ba3a205df609b0aff0c7524e0afe4dc84bc8e0ed20133d69e410e87c63",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2025-10-15",
+      "model": "temporally_shuffled",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "41cc0cddbbc7208d090daecae05ed521070057379032cc5dfced73d0417430a1",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "historical_raw",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "a35f668aaa17b2a44f6dde4b683e0fe4719480d62bc236d28407e759798d8fca",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "unconditional_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "7fb6e4a03f733f49a379b16cf86d7a15247ff256e230e2e876d4d6f1a84718ec",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "volatility_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "37397a0a5a0693e4f35ed5101f5bd565a013f501a51cd3920b80a0739f1dc5a4",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "momentum_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "84efe3064849aa3d3eaf9e6d3ef00049b0f72ef96ab69b874fcf0c784738643c",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "positioning_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "ba28f5ce829181e62c3a172f069147a6310b8d0e843c18ad8871f4f1f2f6d117",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "breadth_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "f5733c80ee36888532af93b928ef97ad742d281b4077a798e250b33dc21f0271",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "joint_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "910b39419827f77f8e15d37f02588e01a646a2faa9469ddbb849b939b198feaf",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "geometry_tilt",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "d324ad9104ca46c33d7a21adee23e1c56b5b3b77b8489f7206455ca5dc6cc1d0",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "independent_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "7ab95a71d9ace12149f5bf899423180b807c20cf51fecf16835f3213232a2da5",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "fixed_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "0a62d008651feeb72a04fa835e6bae1420bb8dc2b0d8775a616759ec9c0f4446",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "independent_days",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "b173ccf5f11be9f85dc7fb7c31c74fa22890975053ee483c6bfe353fcffee4db",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "temporally_shuffled",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "1d09fd7d518ce55e2719861a487e9d0ae89472cc8d8b7d7baa0214a760862ab1",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "historical_raw",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "a35f668aaa17b2a44f6dde4b683e0fe4719480d62bc236d28407e759798d8fca",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "unconditional_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "7fb6e4a03f733f49a379b16cf86d7a15247ff256e230e2e876d4d6f1a84718ec",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "volatility_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "37397a0a5a0693e4f35ed5101f5bd565a013f501a51cd3920b80a0739f1dc5a4",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "momentum_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "84efe3064849aa3d3eaf9e6d3ef00049b0f72ef96ab69b874fcf0c784738643c",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "positioning_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "ba28f5ce829181e62c3a172f069147a6310b8d0e843c18ad8871f4f1f2f6d117",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "breadth_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "f5733c80ee36888532af93b928ef97ad742d281b4077a798e250b33dc21f0271",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "joint_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "910b39419827f77f8e15d37f02588e01a646a2faa9469ddbb849b939b198feaf",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "geometry_tilt",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "d324ad9104ca46c33d7a21adee23e1c56b5b3b77b8489f7206455ca5dc6cc1d0",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "independent_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "7ab95a71d9ace12149f5bf899423180b807c20cf51fecf16835f3213232a2da5",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "fixed_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "0a62d008651feeb72a04fa835e6bae1420bb8dc2b0d8775a616759ec9c0f4446",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "independent_days",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "b173ccf5f11be9f85dc7fb7c31c74fa22890975053ee483c6bfe353fcffee4db",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "temporally_shuffled",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "1d09fd7d518ce55e2719861a487e9d0ae89472cc8d8b7d7baa0214a760862ab1",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "historical_raw",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "a35f668aaa17b2a44f6dde4b683e0fe4719480d62bc236d28407e759798d8fca",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "unconditional_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "7fb6e4a03f733f49a379b16cf86d7a15247ff256e230e2e876d4d6f1a84718ec",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "volatility_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "37397a0a5a0693e4f35ed5101f5bd565a013f501a51cd3920b80a0739f1dc5a4",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "momentum_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "84efe3064849aa3d3eaf9e6d3ef00049b0f72ef96ab69b874fcf0c784738643c",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "positioning_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "ba28f5ce829181e62c3a172f069147a6310b8d0e843c18ad8871f4f1f2f6d117",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "breadth_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "f5733c80ee36888532af93b928ef97ad742d281b4077a798e250b33dc21f0271",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "joint_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "910b39419827f77f8e15d37f02588e01a646a2faa9469ddbb849b939b198feaf",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "geometry_tilt",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "d324ad9104ca46c33d7a21adee23e1c56b5b3b77b8489f7206455ca5dc6cc1d0",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "independent_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "7ab95a71d9ace12149f5bf899423180b807c20cf51fecf16835f3213232a2da5",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "fixed_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "0a62d008651feeb72a04fa835e6bae1420bb8dc2b0d8775a616759ec9c0f4446",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "independent_days",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "b173ccf5f11be9f85dc7fb7c31c74fa22890975053ee483c6bfe353fcffee4db",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-04-30",
+      "model": "temporally_shuffled",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "1d09fd7d518ce55e2719861a487e9d0ae89472cc8d8b7d7baa0214a760862ab1",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "historical_raw",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "b481c97fbb1e8370fcec864939ab1d7eeeb72ddb20922b8767691ee6a3df5363",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "unconditional_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "1fe1f0c38180219738ec079a3331654e72e4194dd10f5dcff61fc2c2ace21b91",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "volatility_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "c0892b79f28728690b8bc123d3688e0d67bc21042f92a18dc1bec1359ee20a45",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "momentum_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "f9f061a400b9a784f12e19af626104ffa54e72234f9eb530dfca9339efd9e3fa",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "positioning_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "1ae3d7c1e5677fa3df2b07eccea74997264d055471a92cae54c9e38e94318587",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "breadth_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "933d3c7106823f0319bc596f017992e1db263c34dbdb8603778b9cb575e61ac4",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "joint_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "3329222411e8e3a921a226f1b333594596c1d3e5fa06254c1c3ea7bf5ca116ab",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "geometry_tilt",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "75705fd19331e0bb4cf7f842c62853e72b376341644464263eafda8190376bba",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "independent_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "3968182f679d49528de50cb22bdf6efe82ed4ab65b543f76d669ea2fabe658e9",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "fixed_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "47a0310cb4643840c9f8fdafdf59d206a8a3221e9eda981671306dffe392cb49",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "independent_days",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "466f6039e53f452e7be0b9c2ad8a617e2029e278fa256ded477d2af97a5421e2",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "temporally_shuffled",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "120e16499e17e8a0ddab624d2cf271bcc12bab49b6c24109734ea874414b5b61",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "historical_raw",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "b481c97fbb1e8370fcec864939ab1d7eeeb72ddb20922b8767691ee6a3df5363",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "unconditional_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "1fe1f0c38180219738ec079a3331654e72e4194dd10f5dcff61fc2c2ace21b91",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "volatility_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "c0892b79f28728690b8bc123d3688e0d67bc21042f92a18dc1bec1359ee20a45",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "momentum_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "f9f061a400b9a784f12e19af626104ffa54e72234f9eb530dfca9339efd9e3fa",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "positioning_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "1ae3d7c1e5677fa3df2b07eccea74997264d055471a92cae54c9e38e94318587",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "breadth_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "933d3c7106823f0319bc596f017992e1db263c34dbdb8603778b9cb575e61ac4",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "joint_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "3329222411e8e3a921a226f1b333594596c1d3e5fa06254c1c3ea7bf5ca116ab",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "geometry_tilt",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "75705fd19331e0bb4cf7f842c62853e72b376341644464263eafda8190376bba",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "independent_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "3968182f679d49528de50cb22bdf6efe82ed4ab65b543f76d669ea2fabe658e9",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "fixed_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "47a0310cb4643840c9f8fdafdf59d206a8a3221e9eda981671306dffe392cb49",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "independent_days",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "466f6039e53f452e7be0b9c2ad8a617e2029e278fa256ded477d2af97a5421e2",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "temporally_shuffled",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "120e16499e17e8a0ddab624d2cf271bcc12bab49b6c24109734ea874414b5b61",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "historical_raw",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "b481c97fbb1e8370fcec864939ab1d7eeeb72ddb20922b8767691ee6a3df5363",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "unconditional_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "1fe1f0c38180219738ec079a3331654e72e4194dd10f5dcff61fc2c2ace21b91",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "volatility_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "c0892b79f28728690b8bc123d3688e0d67bc21042f92a18dc1bec1359ee20a45",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "momentum_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "f9f061a400b9a784f12e19af626104ffa54e72234f9eb530dfca9339efd9e3fa",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "positioning_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "1ae3d7c1e5677fa3df2b07eccea74997264d055471a92cae54c9e38e94318587",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "breadth_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "933d3c7106823f0319bc596f017992e1db263c34dbdb8603778b9cb575e61ac4",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "joint_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "3329222411e8e3a921a226f1b333594596c1d3e5fa06254c1c3ea7bf5ca116ab",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "geometry_tilt",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "75705fd19331e0bb4cf7f842c62853e72b376341644464263eafda8190376bba",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "independent_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "3968182f679d49528de50cb22bdf6efe82ed4ab65b543f76d669ea2fabe658e9",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "fixed_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "47a0310cb4643840c9f8fdafdf59d206a8a3221e9eda981671306dffe392cb49",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "independent_days",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "466f6039e53f452e7be0b9c2ad8a617e2029e278fa256ded477d2af97a5421e2",
+      "passed": true
+    },
+    {
+      "horizon": 5,
+      "day": "2026-11-09",
+      "model": "temporally_shuffled",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "120e16499e17e8a0ddab624d2cf271bcc12bab49b6c24109734ea874414b5b61",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "historical_raw",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "6f3406986f71941a784fac9c9eaab1df7a1ce79521aa5df5ed607e5e0f4c85f6",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "unconditional_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "e1da8a5c88a02147cdd26bd5f72fcd02d032891ce2de227fbc9ab3b38eed3243",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "volatility_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "dc4c50b77a94c80cf2251fa94c7c1f9c5dab0e536caa4097b28f6f4707dfc231",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "momentum_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "07b65ee473e8d9357a37b76c15c39ae90dc8536b609dfdb9adc29645543cd9f4",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "positioning_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "2347a2adf2ab4ac80268e1c5e7f48ed70b315090f6859280960330e89fad65df",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "breadth_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "b8ec1133dfb7e316e76bf0cce4b43f518933e32178184b226d9bc3bcdf097e9b",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "joint_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "bf002b3724a3d181bac817e19d6a3fb3c3c25eb121c3f60ddecce16ce1b14207",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "geometry_tilt",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "b512efadc879bf6892b234fda18eab470a6e9d413c0a4b5cd2a761af1331f104",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "independent_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "a6e236e467319e1a45dee79af74032c179b5dc404d706d8926807e7c75d4f014",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "fixed_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "0c6702ade29ff9cf48bc2c5b1800abebc7242406422dfaf1a70535340aebfc97",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "independent_days",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "8c0f12c3fb4c3c81b58c7e270514ac1d7c88438a8d174d3efdf0cd83e04e75a4",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "temporally_shuffled",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "0f00305f0ba610765cb37b0a7a0c964722d493fc39ad141b330f7a90955b6f86",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "historical_raw",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "6f3406986f71941a784fac9c9eaab1df7a1ce79521aa5df5ed607e5e0f4c85f6",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "unconditional_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "e1da8a5c88a02147cdd26bd5f72fcd02d032891ce2de227fbc9ab3b38eed3243",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "volatility_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "dc4c50b77a94c80cf2251fa94c7c1f9c5dab0e536caa4097b28f6f4707dfc231",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "momentum_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "07b65ee473e8d9357a37b76c15c39ae90dc8536b609dfdb9adc29645543cd9f4",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "positioning_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "2347a2adf2ab4ac80268e1c5e7f48ed70b315090f6859280960330e89fad65df",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "breadth_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "b8ec1133dfb7e316e76bf0cce4b43f518933e32178184b226d9bc3bcdf097e9b",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "joint_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "bf002b3724a3d181bac817e19d6a3fb3c3c25eb121c3f60ddecce16ce1b14207",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "geometry_tilt",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "b512efadc879bf6892b234fda18eab470a6e9d413c0a4b5cd2a761af1331f104",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "independent_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "a6e236e467319e1a45dee79af74032c179b5dc404d706d8926807e7c75d4f014",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "fixed_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "0c6702ade29ff9cf48bc2c5b1800abebc7242406422dfaf1a70535340aebfc97",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "independent_days",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "8c0f12c3fb4c3c81b58c7e270514ac1d7c88438a8d174d3efdf0cd83e04e75a4",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "temporally_shuffled",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "0f00305f0ba610765cb37b0a7a0c964722d493fc39ad141b330f7a90955b6f86",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "historical_raw",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "6f3406986f71941a784fac9c9eaab1df7a1ce79521aa5df5ed607e5e0f4c85f6",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "unconditional_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "e1da8a5c88a02147cdd26bd5f72fcd02d032891ce2de227fbc9ab3b38eed3243",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "volatility_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "dc4c50b77a94c80cf2251fa94c7c1f9c5dab0e536caa4097b28f6f4707dfc231",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "momentum_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "07b65ee473e8d9357a37b76c15c39ae90dc8536b609dfdb9adc29645543cd9f4",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "positioning_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "2347a2adf2ab4ac80268e1c5e7f48ed70b315090f6859280960330e89fad65df",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "breadth_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "b8ec1133dfb7e316e76bf0cce4b43f518933e32178184b226d9bc3bcdf097e9b",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "joint_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "bf002b3724a3d181bac817e19d6a3fb3c3c25eb121c3f60ddecce16ce1b14207",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "geometry_tilt",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "b512efadc879bf6892b234fda18eab470a6e9d413c0a4b5cd2a761af1331f104",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "independent_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "a6e236e467319e1a45dee79af74032c179b5dc404d706d8926807e7c75d4f014",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "fixed_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "0c6702ade29ff9cf48bc2c5b1800abebc7242406422dfaf1a70535340aebfc97",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "independent_days",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "8c0f12c3fb4c3c81b58c7e270514ac1d7c88438a8d174d3efdf0cd83e04e75a4",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2025-12-02",
+      "model": "temporally_shuffled",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "0f00305f0ba610765cb37b0a7a0c964722d493fc39ad141b330f7a90955b6f86",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "historical_raw",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "4490ee4fecf31aab22f9e80713362bec96a3f23108bffe95787b6c661620b3f2",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "unconditional_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "13918c0db3041b6050156a525c445699a00934508c59def7f8362dac5af9d6c3",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "volatility_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "2bb9b75867771410d3549b6fc3ddbe53b8ed4e8772992e2a38e115f28ecb1fec",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "momentum_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "ea89dfdd3357e5615221fa6397d15fbcd84b29856304a7ba40e82ebe2cdc8930",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "positioning_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "43fa2feb78fdb2c56f0f4931a0ab486d187353a46b2848f640c283aa0473bc7b",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "breadth_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "ed03b5fa58b46ae4e8e4ef08b91b1ca6faea2934c61736e436b786293da52a26",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "joint_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "df025d7f2a714abda0e98773e4373df3ef0fdc48727b13ab8919b5929faa4656",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "geometry_tilt",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "25ddff038825c4de65451bcb4aa965e5da99ab12d388050348da0602c6f85bb4",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "independent_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "57acaf3be63ddd21aa6c6844732b3bfd2dc0d4670f195aacb68b001a67955ada",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "fixed_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "a40a5a1f1caa567378f4f0ddd9373583c70d38d43bfa66ff2360f3216f0d1baf",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "independent_days",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "a44d0716a5d352e78f4a1a8068492301b27008cc14afd0e3c8b0770b42e67d8e",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "temporally_shuffled",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "c6fd9d8dcd1f7b870b2e3554a11882cc7d578a37a9628e6180859f28e633b2c6",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "historical_raw",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "4490ee4fecf31aab22f9e80713362bec96a3f23108bffe95787b6c661620b3f2",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "unconditional_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "13918c0db3041b6050156a525c445699a00934508c59def7f8362dac5af9d6c3",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "volatility_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "2bb9b75867771410d3549b6fc3ddbe53b8ed4e8772992e2a38e115f28ecb1fec",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "momentum_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "ea89dfdd3357e5615221fa6397d15fbcd84b29856304a7ba40e82ebe2cdc8930",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "positioning_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "43fa2feb78fdb2c56f0f4931a0ab486d187353a46b2848f640c283aa0473bc7b",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "breadth_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "ed03b5fa58b46ae4e8e4ef08b91b1ca6faea2934c61736e436b786293da52a26",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "joint_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "df025d7f2a714abda0e98773e4373df3ef0fdc48727b13ab8919b5929faa4656",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "geometry_tilt",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "25ddff038825c4de65451bcb4aa965e5da99ab12d388050348da0602c6f85bb4",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "independent_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "57acaf3be63ddd21aa6c6844732b3bfd2dc0d4670f195aacb68b001a67955ada",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "fixed_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "a40a5a1f1caa567378f4f0ddd9373583c70d38d43bfa66ff2360f3216f0d1baf",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "independent_days",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "a44d0716a5d352e78f4a1a8068492301b27008cc14afd0e3c8b0770b42e67d8e",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "temporally_shuffled",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "c6fd9d8dcd1f7b870b2e3554a11882cc7d578a37a9628e6180859f28e633b2c6",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "historical_raw",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "4490ee4fecf31aab22f9e80713362bec96a3f23108bffe95787b6c661620b3f2",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "unconditional_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "13918c0db3041b6050156a525c445699a00934508c59def7f8362dac5af9d6c3",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "volatility_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "2bb9b75867771410d3549b6fc3ddbe53b8ed4e8772992e2a38e115f28ecb1fec",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "momentum_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "ea89dfdd3357e5615221fa6397d15fbcd84b29856304a7ba40e82ebe2cdc8930",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "positioning_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "43fa2feb78fdb2c56f0f4931a0ab486d187353a46b2848f640c283aa0473bc7b",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "breadth_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "ed03b5fa58b46ae4e8e4ef08b91b1ca6faea2934c61736e436b786293da52a26",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "joint_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "df025d7f2a714abda0e98773e4373df3ef0fdc48727b13ab8919b5929faa4656",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "geometry_tilt",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "25ddff038825c4de65451bcb4aa965e5da99ab12d388050348da0602c6f85bb4",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "independent_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "57acaf3be63ddd21aa6c6844732b3bfd2dc0d4670f195aacb68b001a67955ada",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "fixed_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "a40a5a1f1caa567378f4f0ddd9373583c70d38d43bfa66ff2360f3216f0d1baf",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "independent_days",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "a44d0716a5d352e78f4a1a8068492301b27008cc14afd0e3c8b0770b42e67d8e",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-05-13",
+      "model": "temporally_shuffled",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "c6fd9d8dcd1f7b870b2e3554a11882cc7d578a37a9628e6180859f28e633b2c6",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "historical_raw",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "9c40976e7e6e0df4953bbb2387a81e0ea862264136dfe605088312998cd906a9",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "unconditional_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "b4bd6dcf7f1e049b336004a9b5f826c2fef738ae1b495f6ebf9405b83f42874f",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "volatility_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "5568ab0716c2b3e88024865feecc04590fe9c893a38dc5ee56ced47a90e8d382",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "momentum_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "adb4e8231fe507881dbc4594995d7099661c6e71a3a4d9e92e89c17bdfee5b54",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "positioning_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "2a58a5a230395b8d6793278c9ee1871e1087150abb0a328349a9584df842f9a5",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "breadth_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "9768f9b4116385a99721c11c0deccd55aef1e74ce52876a5eeac4558176e07e1",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "joint_joint",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "95fe3b70076dd0ef7ab0926d37b5959c6ffccd35b9cb987e50ae910bdfd59054",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "geometry_tilt",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "6f040965e4f2e73d99b3e1be9262e6c3db55543d90489a1b8f9385c167b27df1",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "independent_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "b54989d21526ef51490deeb21c6377b484ddedc7f08175e605c4ebcd7b16022e",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "fixed_scale_shape",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "724c138203a498546c743c47a433ab9d4fbfe9734ec1d8c251753b37d41890d9",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "independent_days",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "57e63ee2f6cd19f6dffda2f919b84eda2d86338a98f1c9ea09f0c58860894400",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "temporally_shuffled",
+      "test": "raw_current_future_outcomes",
+      "path_sha256": "f06935306681b3f1da0e7bb0a5312e0aceff6015a4f917fc5f2a25220206fdfc",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "historical_raw",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "9c40976e7e6e0df4953bbb2387a81e0ea862264136dfe605088312998cd906a9",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "unconditional_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "b4bd6dcf7f1e049b336004a9b5f826c2fef738ae1b495f6ebf9405b83f42874f",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "volatility_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "5568ab0716c2b3e88024865feecc04590fe9c893a38dc5ee56ced47a90e8d382",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "momentum_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "adb4e8231fe507881dbc4594995d7099661c6e71a3a4d9e92e89c17bdfee5b54",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "positioning_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "2a58a5a230395b8d6793278c9ee1871e1087150abb0a328349a9584df842f9a5",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "breadth_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "9768f9b4116385a99721c11c0deccd55aef1e74ce52876a5eeac4558176e07e1",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "joint_joint",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "95fe3b70076dd0ef7ab0926d37b5959c6ffccd35b9cb987e50ae910bdfd59054",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "geometry_tilt",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "6f040965e4f2e73d99b3e1be9262e6c3db55543d90489a1b8f9385c167b27df1",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "independent_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "b54989d21526ef51490deeb21c6377b484ddedc7f08175e605c4ebcd7b16022e",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "fixed_scale_shape",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "724c138203a498546c743c47a433ab9d4fbfe9734ec1d8c251753b37d41890d9",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "independent_days",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "57e63ee2f6cd19f6dffda2f919b84eda2d86338a98f1c9ea09f0c58860894400",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "temporally_shuffled",
+      "test": "unmatured_geometry_future_states",
+      "path_sha256": "f06935306681b3f1da0e7bb0a5312e0aceff6015a4f917fc5f2a25220206fdfc",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "historical_raw",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "9c40976e7e6e0df4953bbb2387a81e0ea862264136dfe605088312998cd906a9",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "unconditional_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "b4bd6dcf7f1e049b336004a9b5f826c2fef738ae1b495f6ebf9405b83f42874f",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "volatility_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "5568ab0716c2b3e88024865feecc04590fe9c893a38dc5ee56ced47a90e8d382",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "momentum_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "adb4e8231fe507881dbc4594995d7099661c6e71a3a4d9e92e89c17bdfee5b54",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "positioning_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "2a58a5a230395b8d6793278c9ee1871e1087150abb0a328349a9584df842f9a5",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "breadth_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "9768f9b4116385a99721c11c0deccd55aef1e74ce52876a5eeac4558176e07e1",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "joint_joint",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "95fe3b70076dd0ef7ab0926d37b5959c6ffccd35b9cb987e50ae910bdfd59054",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "geometry_tilt",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "6f040965e4f2e73d99b3e1be9262e6c3db55543d90489a1b8f9385c167b27df1",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "independent_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "b54989d21526ef51490deeb21c6377b484ddedc7f08175e605c4ebcd7b16022e",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "fixed_scale_shape",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "724c138203a498546c743c47a433ab9d4fbfe9734ec1d8c251753b37d41890d9",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "independent_days",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "57e63ee2f6cd19f6dffda2f919b84eda2d86338a98f1c9ea09f0c58860894400",
+      "passed": true
+    },
+    {
+      "horizon": 21,
+      "day": "2026-10-16",
+      "model": "temporally_shuffled",
+      "test": "exact_duplicate_in_all_joint_features",
+      "path_sha256": "f06935306681b3f1da0e7bb0a5312e0aceff6015a4f917fc5f2a25220206fdfc",
+      "passed": true
+    }
+  ],
+  "books": [
+    {
+      "cases": "primary/cases.csv.gz",
+      "laws": 7230,
+      "atoms": 7897088,
+      "independent_cdf_errors": {
+        "mass": 8.881784197001252e-16,
+        "p": 9.71445146547012e-17,
+        "mean": 9.996344030316351e-17,
+        "brier": 9.8879238130678e-17,
+        "crps": 4.704570066849101e-15
+      }
+    },
+    {
+      "cases": "stack/cases.csv.gz",
+      "laws": 1446,
+      "atoms": 740352,
+      "independent_cdf_errors": {
+        "mass": 8.881784197001252e-16,
+        "p": 9.020562075079397e-17,
+        "mean": 9.974659986866641e-17,
+        "brier": 9.958396954279358e-17,
+        "crps": 2.914335439641036e-15
+      }
+    },
+    {
+      "cases": "scheduled/endpoint-cases.csv.gz",
+      "laws": 2410,
+      "atoms": 1233920,
+      "independent_cdf_errors": {
+        "mass": 8.881784197001252e-16,
+        "p": 1.1102230246251565e-16,
+        "mean": 9.93129189996722e-17,
+        "brier": 9.8879238130678e-17,
+        "crps": 2.8449465006019636e-15
+      }
+    },
+    {
+      "cases": "uncertainty/cases.csv.gz",
+      "laws": 1632,
+      "atoms": 3145728,
+      "independent_cdf_errors": {
+        "mass": 0.0,
+        "p": 0.0,
+        "mean": 9.974659986866641e-17,
+        "brier": 1.1102230246251565e-16,
+        "crps": 1.734723475976807e-16
+      }
+    },
+    {
+      "cases": "uncertainty/numerical-cases.csv.gz",
+      "laws": 216,
+      "atoms": 1548288,
+      "independent_cdf_errors": {
+        "mass": 0.0,
+        "p": 0.0,
+        "mean": 9.8879238130678e-17,
+        "brier": 8.326672684688674e-17,
+        "crps": 9.8879238130678e-17
+      }
+    },
+    {
+      "cases": "ablations/cases.csv.gz",
+      "laws": 8194,
+      "atoms": 8390656,
+      "independent_cdf_errors": {
+        "mass": 0.0,
+        "p": 0.0,
+        "mean": 9.985502008591496e-17,
+        "brier": 5.637851296924623e-17,
+        "crps": 1.249000902703301e-16
+      }
+    }
+  ],
+  "complete_joint_replays": {
+    "complete_joint_supports": 90,
+    "weighted_scalar_risk_maximum_errors": {
+      "range_crps": 7.008282842946301e-16,
+      "range_mean": 9.71445146547012e-17,
+      "rv_crps": 1.519617764955683e-15,
+      "rv_mean": 1.1102230246251565e-16,
+      "drawdown_crps": 6.496539417533143e-16,
+      "drawdown_mean": 9.367506770274758e-17,
+      "normalized_range_crps": 2.1094237467877974e-14,
+      "normalized_range_mean": 8.881784197001252e-16,
+      "efficiency_crps": 4.163336342344337e-15,
+      "efficiency_mean": 2.220446049250313e-16,
+      "variance_hhi_crps": 4.454769886308441e-15,
+      "variance_hhi_mean": 1.6653345369377348e-16,
+      "expansion_brier": 9.71445146547012e-17
+    },
+    "replays": [
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "historical_raw",
+        "full_support_sha256": "1644a60d26e003535609cb98edd040101a419fe81aae7eecff3e6ce89c281cc7",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "unconditional_joint",
+        "full_support_sha256": "79f78b61eaea68b6045a28ebe7f7ba43ca950011947ad6924c036db8e1abdba7",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "volatility_joint",
+        "full_support_sha256": "73003fa1534ba48ea287a9291ab2f750b440975abb7b0177fed4c2bc9f7668c3",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "momentum_joint",
+        "full_support_sha256": "c0373af10af9929fe0474fb6ec90ee179d2cf1abed8f886d5ef883df7b8eb1a6",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "positioning_joint",
+        "full_support_sha256": "812ab20bb05cda8462ae5ec0eb912d84ddce7ea8a915ae535ed50f30bd9a97ec",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "breadth_joint",
+        "full_support_sha256": "c9f6dd1973c46717b4b764c1fa28ae659e4963e73bc94191de64718f6a4d3780",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "joint_joint",
+        "full_support_sha256": "101af87f5ffa7145d948e977c5e60ca12499e9c36bb7e5aa3af578e47ab73e0a",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "geometry_tilt",
+        "full_support_sha256": "d3af63ac14ac70dec69a67adc34a3c185b93fdd953d546a4c5477affbd16718a",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "independent_scale_shape",
+        "full_support_sha256": "ec110208161f1f2d37e7873bc8f0ef4419af4b74f4516bad927c94c0fb88092f",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "fixed_scale_shape",
+        "full_support_sha256": "94a892e5940230dd09a6d635b8e57e68751b9162fa3a1f9160a61b6ac7f90813",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "independent_days",
+        "full_support_sha256": "afa615eee19d153b66c699d8df3984f5d0162ef29d3650473de8f5e004d7e0ca",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "temporally_shuffled",
+        "full_support_sha256": "c363382341c7fef3060de76f27aacf2ee6abadef8ac696a3d3fd76924886b007",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "zero_gjr_control",
+        "full_support_sha256": "38f024588fd7a2fa9d75a2eb25d351eed82645e1940d1191885239402b0e33df",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "direct_sign_joint",
+        "full_support_sha256": "d3af63ac14ac70dec69a67adc34a3c185b93fdd953d546a4c5477affbd16718a",
+        "passed": true
+      },
+      {
+        "day": "2025-10-15",
+        "horizon": 5,
+        "model": "conservative_path_mixture",
+        "full_support_sha256": "48136f6bc0757a25661de5d33f04630a9fb131f758afb7fd7630075f903d3bd7",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "historical_raw",
+        "full_support_sha256": "b25a96d375096f33eee8ef5e8377928d21790e3a2d61418f14b42521bca9e777",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "unconditional_joint",
+        "full_support_sha256": "a35b629dff7e26806d80b1c8f14e55db495cefd0244b2412bfce76acf6c897b7",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "volatility_joint",
+        "full_support_sha256": "1282e6f0404e5a540f7bc929c536734c5f9ba8ca8d69adb14088c17c5bb1ccf1",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "momentum_joint",
+        "full_support_sha256": "2b6bd146e8301687ddafdd29abe8d8a047eed132b113d0cfa389634ef6571229",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "positioning_joint",
+        "full_support_sha256": "07b0cca0e36af3c3efb4aed29503853f87e03fdd55234af122d0545fa7c459d4",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "breadth_joint",
+        "full_support_sha256": "3f33d6e2b7f77175d24d229017da9d96e9309afe97c3ebd59f26c5a2b8ebddaf",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "joint_joint",
+        "full_support_sha256": "bfb2612719c444faeaa7d5a03a35021beadcaee01eb70d51f5e969a62e3dbec1",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "geometry_tilt",
+        "full_support_sha256": "0f591410db451be4fc00ec4c958931b8a44bd21c80a78372b74092f0523fe163",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "independent_scale_shape",
+        "full_support_sha256": "a0d156f9ddddd4ba1c4e18e8588011437fcf4254fb7841fc3a0b499a6a3ea3c1",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "fixed_scale_shape",
+        "full_support_sha256": "047bd0dc0d0885b64c8c00ecc4832ef08f6033b5e23007c972339ccea7e52ec7",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "independent_days",
+        "full_support_sha256": "4d6825ab0a36860fadb3423a8a2fb7cb71d9a022ffede7f688f587833c35f2bc",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "temporally_shuffled",
+        "full_support_sha256": "dfd29d1e0b4a9a3406eda9a8f0069d233e62d6d8cb1b2f9560ef333598f4ca3e",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "zero_gjr_control",
+        "full_support_sha256": "56c5d1c7595c6bcd9e6b9b95d28094e409db1285c865820213049ca52b8d9a19",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "direct_sign_joint",
+        "full_support_sha256": "0f591410db451be4fc00ec4c958931b8a44bd21c80a78372b74092f0523fe163",
+        "passed": true
+      },
+      {
+        "day": "2026-04-30",
+        "horizon": 5,
+        "model": "conservative_path_mixture",
+        "full_support_sha256": "e30695530e2971c4f970902933704a41091b58684be6d5249dff9e6521cc29d1",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "historical_raw",
+        "full_support_sha256": "f9ec17d79b34fb8625a75108be0c1cda0938eb912c3035bb75b3871a0d09cfa4",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "unconditional_joint",
+        "full_support_sha256": "e74fff42fec2cbef22fe75131d4490eb0eff90a83a82deda7432d04acd4aaef1",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "volatility_joint",
+        "full_support_sha256": "304533903fc68cfabacc2b6e7a35a48e6d7fada4c14170ec4c49c7b479ff17e1",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "momentum_joint",
+        "full_support_sha256": "ff59fe4e0dee55001b84c912137eb34c62aab650e6f78410ee3f7e42ee5defa3",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "positioning_joint",
+        "full_support_sha256": "47de6ab1b2b84ce29023f3472b221b63c084a21b6a16b66a3c56bc79f5cb3e19",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "breadth_joint",
+        "full_support_sha256": "b25c9f2ebb1bb27573756d6742d7c9170ec6da63a21a059ce3f30452f7eb41d6",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "joint_joint",
+        "full_support_sha256": "ccde8bf97f5795547d4af563c64f2c37cd5f37fa28eb711705ad985ce605b57b",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "geometry_tilt",
+        "full_support_sha256": "32eb5e1aa7add0990b6f5a76f71e4ef6107f1cac348176026c148b8c65376d27",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "independent_scale_shape",
+        "full_support_sha256": "ec262f1c0ffa6f7aa60500a4e0985808c49eec3f93a31a82819a1729fb540b61",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "fixed_scale_shape",
+        "full_support_sha256": "4e3e8daa2d36acef371c2c360963f7af29dcd283d28237432988233afc9b319c",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "independent_days",
+        "full_support_sha256": "69cdc8ac19f74f64e65f4b4a7d2a476a7274f112611a64cb123c35823cf3b312",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "temporally_shuffled",
+        "full_support_sha256": "dc443631569deb9d405583e3873d612b26234de9873ba5f02036a340e8555dc6",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "zero_gjr_control",
+        "full_support_sha256": "f80620952c722fd4170aab901744a500c3bcbd395e3bdae5a23135e154f1add4",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "direct_sign_joint",
+        "full_support_sha256": "32eb5e1aa7add0990b6f5a76f71e4ef6107f1cac348176026c148b8c65376d27",
+        "passed": true
+      },
+      {
+        "day": "2026-11-09",
+        "horizon": 5,
+        "model": "conservative_path_mixture",
+        "full_support_sha256": "12067f6107b92d1e268a62740013d11f27ebe32b5ec756ad9580dc362962ddd2",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "historical_raw",
+        "full_support_sha256": "51f932e5428a64ad56e3323d900e33830a8d1c9a5b2539f00e2a7db1654d503c",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "unconditional_joint",
+        "full_support_sha256": "dbbf15e11fa14564587f256a9b506a3545908cae342cfada167d90dbd1fcd083",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "volatility_joint",
+        "full_support_sha256": "71c231f7aed3e438ed0e63966f042f6105b191b7c9c5c1eab93541cb95d11cfe",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "momentum_joint",
+        "full_support_sha256": "5149e730e5b03ead0cd6adbe2c5f3338c93bd8df455c08966b0fd735cad3f232",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "positioning_joint",
+        "full_support_sha256": "a05734bf6c5c5f7d98427d30c02202fc5335eb24acf22d489a09bdc3ea7b7db7",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "breadth_joint",
+        "full_support_sha256": "789a0e4d3dece7248e9e39d5ab880d7728116a2f39d59854281d3a3e638c9aab",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "joint_joint",
+        "full_support_sha256": "5425b4d7cb09b53994558fa4ef717983e64ae1e056b925ec077fcb8b59eea115",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "geometry_tilt",
+        "full_support_sha256": "4f1ad8f50cdb469e4a8330e6071d9ce6e8fc901912431bd9dcf83505381da7ae",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "independent_scale_shape",
+        "full_support_sha256": "0882099537045065d9de7cbe9e235d352c506e3de839f4db8678e6af7a8cf564",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "fixed_scale_shape",
+        "full_support_sha256": "b83ab473dfc9a869ac46a70e35ee383af1d58ac6518c466ce3caa09c866e0288",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "independent_days",
+        "full_support_sha256": "36c59327aad3ed65616f4dca64bba2f2f935124e5cb6d9f13d389b9de04f93b1",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "temporally_shuffled",
+        "full_support_sha256": "5960e6bf0d85b60b1e608c3299a10b36f53fe03e02b5c7b14b9b3b953de3beb1",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "zero_gjr_control",
+        "full_support_sha256": "1c337800bec80a915b034356a896b93d5856b66d30223129c0ab4d31a6607155",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "direct_sign_joint",
+        "full_support_sha256": "4f1ad8f50cdb469e4a8330e6071d9ce6e8fc901912431bd9dcf83505381da7ae",
+        "passed": true
+      },
+      {
+        "day": "2025-12-02",
+        "horizon": 21,
+        "model": "conservative_path_mixture",
+        "full_support_sha256": "e5d90c03e4fea22407d4d900bcb8bb8110ef55b3cf771ed44ad8cad5db69d82f",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "historical_raw",
+        "full_support_sha256": "066aae5681988380b08104cbb6c8cd5d9a0066b53752a37234d673bd002211db",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "unconditional_joint",
+        "full_support_sha256": "e909c406858590cc320663db4c0c0262e5bfd07da6cd7ec419803684e2ae64f0",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "volatility_joint",
+        "full_support_sha256": "2b258f8b0a5dc86de45456469354e2f600dcc214bc8dcc8383ba5a166ca1f64e",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "momentum_joint",
+        "full_support_sha256": "4f3ca0645e20b9fba7d813cd95e3988c204afe3a0078ff80b50a7f387c6cd148",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "positioning_joint",
+        "full_support_sha256": "694939b0cab2915c2e2ba948e790852d3e33e864dfe6a442fc433c80162776ae",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "breadth_joint",
+        "full_support_sha256": "359bc40b1582913ef16a0ffd1bb44e56ebf479ccf0e286c1d89bd2a10e0ead5a",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "joint_joint",
+        "full_support_sha256": "771acf68874a571902838b41e23e377f960bbf062549726fccbf4974b0cda8a0",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "geometry_tilt",
+        "full_support_sha256": "8e5c3ff95cfb9dca7c5f0a051c45b7c4f6b72ac8aa6d652e108c6c45fa649419",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "independent_scale_shape",
+        "full_support_sha256": "2b38d00585ee023427f25a4c49f3d5801a061db65f7070274a6e6fb5f8be1612",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "fixed_scale_shape",
+        "full_support_sha256": "708c35447ae2afd7437eae78f2cfbf02cbee5636b402bd49289bd378640a3853",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "independent_days",
+        "full_support_sha256": "c6df30bac928d16882c614c5d3d67025bc5244b6114b9d2df2c79704c2071c64",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "temporally_shuffled",
+        "full_support_sha256": "06f460576f99de348f46268d9411f5d70349a10e8ddbdfd409c3c85989d8ae08",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "zero_gjr_control",
+        "full_support_sha256": "46a01584d7d7cf0edcd00fa8556bd72146ca6080ea16d264a066b3dc8d909d00",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "direct_sign_joint",
+        "full_support_sha256": "8e5c3ff95cfb9dca7c5f0a051c45b7c4f6b72ac8aa6d652e108c6c45fa649419",
+        "passed": true
+      },
+      {
+        "day": "2026-05-13",
+        "horizon": 21,
+        "model": "conservative_path_mixture",
+        "full_support_sha256": "d925266f17bf08b2b0c3c0c34409943ca44392b0af094ab1c6f5d6d5b1e012b1",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "historical_raw",
+        "full_support_sha256": "4891fa87ec177c09cff51d8f7b255c106e7b960f829804f049ef44864cfa0cd2",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "unconditional_joint",
+        "full_support_sha256": "2fde2e5e80169bbc9f2b1f5f01c7bdb7ea968ccba3d8cab367c1fb338c749140",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "volatility_joint",
+        "full_support_sha256": "2459a047d90f6dd9e6a46ca0c4327b68f48acd1b7b560f3ce2c04f882e7b3451",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "momentum_joint",
+        "full_support_sha256": "702c587b3991828614a6e36abba035285e335436ab6dcd518bb5ed7f31f80f16",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "positioning_joint",
+        "full_support_sha256": "e81910ba1271b402ee3ec57794f64924c73f9497d24c6545ba87f9412e052319",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "breadth_joint",
+        "full_support_sha256": "4dff66f7b83eef3fda7af3f577600c718f0d0a821863b04f7f61abf4e4de3fa6",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "joint_joint",
+        "full_support_sha256": "dc3772ed683a1c592368b92138c5fa11045cef8f41f3b86a5438e10d695cea3b",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "geometry_tilt",
+        "full_support_sha256": "138567ac3dad0889ca6db96b85eee5f6d4c8850100439ebb912ede196116716b",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "independent_scale_shape",
+        "full_support_sha256": "1f704bbd1df9e9b04ed1d3865738860f194ddf07891c2c4c16f4451d33dc48ce",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "fixed_scale_shape",
+        "full_support_sha256": "11af78d38716feb4d4444a63e8fd2cfd30353abdb7fd6606ca257d746ab88e3f",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "independent_days",
+        "full_support_sha256": "e54e119d21d4f0644b139cb75cb009b81cc624a7a1c17a73a735b0dfdf651bdc",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "temporally_shuffled",
+        "full_support_sha256": "394d14f0e71c5bbfc939915e5fb0e4d65918781de0b8cf5c9a2e81c409f9ceae",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "zero_gjr_control",
+        "full_support_sha256": "c5e555ed4f4781d6b558368fdf493a1d2e355083e412b461a1e1f287cd102aba",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "direct_sign_joint",
+        "full_support_sha256": "138567ac3dad0889ca6db96b85eee5f6d4c8850100439ebb912ede196116716b",
+        "passed": true
+      },
+      {
+        "day": "2026-10-16",
+        "horizon": 21,
+        "model": "conservative_path_mixture",
+        "full_support_sha256": "72aae4069fd67137014361411d7626b3991b71d52de94d500e8548c2bfe49648",
+        "passed": true
+      }
+    ]
+  },
+  "all_null_law_checks": {
+    "worlds": 40,
+    "distinct_complete_path_laws": 43400,
+    "scalar_crps_projections": 303800,
+    "causal_selector_laws_checked": 8680,
+    "maximum_disagreements": {
+      "crps": 5.551115123125783e-17,
+      "range_crps": 4.163336342344337e-17,
+      "normalized_range_crps": 1.1102230246251565e-15,
+      "efficiency_crps": 4.996003610813204e-16,
+      "rv_crps": 8.326672684688674e-17,
+      "drawdown_crps": 2.7755575615628914e-17,
+      "variance_hhi_crps": 4.996003610813204e-16,
+      "brier": 0.0
+    },
+    "method": "Independent step-CDF integral,vectorizedall512atomlaws,actualgeometryreconstructedfromsavedworldOHLCwithround-tripfloatparsing."
+  },
+  "complete_laws_reviewed": 21128,
+  "atoms_reviewed": 22956032,
+  "source_hashes": {
+    "research/nifty_forecast_v26/common.py": "5b5bf65fe5d17f62c28fa354b3aa11b48eff2933b9615b9a1845a8a6ce5975f5",
+    "research/nifty_forecast_v26/geometry.py": "1b24d09fbe545cf237c1a6361f7f0fbc13f02b4bebcde289b2359102a637fab6",
+    "research/nifty_forecast_v26/database.py": "8db22a172a2b96466cf1a78595110afab7d3b3ce68bce7c507753c7a3d76f7da",
+    "research/nifty_forecast_v26/models.py": "e1ee9b6a2a702b6431da0bccec94217c179c95a8ebc0618489a79d28924a6299",
+    "research/nifty_forecast_v26/reviewer.py": "3d83e10636255355cc42cf87b45767f9083d8fa151a22d094398eaa19ea120b1"
+  },
+  "falsification/receipt.json": {
+    "recorded_at_utc": "2026-11-26T07:10:48.183201+00:00",
+    "worlds": 40,
+    "null_worlds": 39,
+    "origins_per_world": 217,
+    "models_per_world": 5,
+    "unique_full_path_laws": 43400,
+    "case_scores_including_causal_selector": 52080,
+    "scenarios_per_law": 512,
+    "finite_weights": "Exactly1/512; all seven retained scalar supports are projections of the same fullOHLCsupport; selector reuses its chosen complete law.",
+    "complete_laws": "Every full21-session OHLCsupport is losslessly reconstructible from frozenoriginalframe,permutation,models.predict,seed,n andsavedfulllawSHA256. Donor IDs,scale IDs,origin transforms andgeometryRidgecoefs retained.",
+    "source_hashes": {
+      "research/nifty_forecast_v26/common.py": "5b5bf65fe5d17f62c28fa354b3aa11b48eff2933b9615b9a1845a8a6ce5975f5",
+      "research/nifty_forecast_v26/geometry.py": "1b24d09fbe545cf237c1a6361f7f0fbc13f02b4bebcde289b2359102a637fab6",
+      "research/nifty_forecast_v26/database.py": "8db22a172a2b96466cf1a78595110afab7d3b3ce68bce7c507753c7a3d76f7da",
+      "research/nifty_forecast_v26/models.py": "e1ee9b6a2a702b6431da0bccec94217c179c95a8ebc0618489a79d28924a6299",
+      "research/nifty_forecast_v26/falsification.py": "67a34c4bb4c7c58e96e9e5dfad8bfd5e423dbf69861d4683ec13d63834a8a336"
+    },
+    "input_hashes": {
+      "artifacts/nifty_forecast_v26/2026-11-26/run-001/database/preparation.joblib": "b1eece315bf95fc29d19a95fe0bfb4f1927a12a1f7180769d8298343fc5af0a9",
+      "artifacts/nifty_forecast_v25/2026-11-26/run-001/reproduction/benchmark-cases.csv.gz": "88e9156327a59b064d8dd0e91b87644c593d7bed5c0304d70b9a01a8197fca09"
+    },
+    "future_copy_sentinels": 30,
+    "exact_full_support_replays": 60,
+    "scope": "Conditional daily-OHLC block alignment null with consistent overlapping targets; exogenousIV/position/corporate/breadth/contribution tapes held; refit actualorigin transforms andgeometryRidge. Doesnotcover endpointstackers,VARablationorallV26search."
+  },
+  "scheduled/verification.json": {
+    "recorded_at_utc": "2026-11-26T07:01:21.387257+00:00",
+    "feature_rows": 930,
+    "board_notices": 1839,
+    "policy_rows": 27,
+    "endpoint_laws": 2410,
+    "persistence_cases": 5784,
+    "future_publication_poisoning": "passed",
+    "notice_publication_guard": "passed",
+    "prior_expiry_source_guard": "passed",
+    "announced_end_mismatches": 39,
+    "sources": [
+      {
+        "file": "artifacts/nifty_forecast_v18/2026-11-25/run-001/policy-schedule.csv",
+        "sha256": "44289712c612ea52842e87551c665e76d98e0515469b37a4d79c016ec98c51d8"
+      },
+      {
+        "file": "artifacts/nifty_forecast_v18/2026-11-25/run-001/scheduled-board-results.csv.gz",
+        "sha256": "0776151c43e962d99f2b41d2fbe62b635f2d01648358ee0ba8ce7f285245d3b0"
+      },
+      {
+        "file": "artifacts/nifty_forecast_v12/2026-11-24/run-001/futures-observed.csv",
+        "sha256": "2a4b6ea4a935ceb20e6ec5268c74a24003d99e7af6b4373aa55188436e994252"
+      },
+      {
+        "file": "artifacts/nifty_forecast_v25/2026-11-26/run-001/database/daily-observations.csv",
+        "sha256": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5"
+      },
+      {
+        "file": "research/nifty_forecast_v25/native_core.py",
+        "sha256": "a4ea47e84ec3045be9d9af4050f3751464492899b3f1dd322f959b6af63da23f"
+      },
+      {
+        "file": "artifacts/nifty_forecast_v18/2026-11-25/run-001/V18_EVENT_CALENDAR_AND_FORWARD_RISK.md",
+        "sha256": "cf7161443e52a05d380e0bc905a19265c6be5a08789fb9d6019d884475b82f35"
+      }
+    ]
+  }
+}

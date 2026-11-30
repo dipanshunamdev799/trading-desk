@@ -1,0 +1,3169 @@
+{
+  "decision": {
+    "day": "2026-11-26",
+    "timestamp": "2026-11-26T09:10:00+05:30",
+    "information_cutoff": "2026-11-26T08:55:00+05:30",
+    "completed_session": "2026-11-25",
+    "horizon": 21
+  },
+  "prepared_at_utc": "2026-11-26T07:19:32.105455+00:00",
+  "receipts": [
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\current\\receipt.json",
+      "sha256": "6b0ced93e02d941ef5d8c327928cb2ceea95b2a4feec3ccb6d3a96b948e721f2"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\date-generalization\\receipt.json",
+      "sha256": "ca8dcbe98f0293b6afb2ea7efb0d8c91f0283a07df5e80b0299b7861af8a826c"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\foreign-tail\\receipt.json",
+      "sha256": "be923a8b933e9e8ea879d9fe5cf14c1f046fe4a5daccf8b3899882b3e3c4c891"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\correction-states.json",
+      "sha256": "cad15b80ef7b3ef0992767742d389e8683825b4e08d3bad2992104bbc5e67b0e"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\domestic-shape-donors.json",
+      "sha256": "dc4e428cebfe81e8128c7060c074110db668758aaa33408e00349a7b1c086fb8"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\input-replay.json",
+      "sha256": "e6f23d040e5a7d9047c65aa6e13cfe6e6deafe2f12e0e5419fb3e0056de98dda"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\law-index.json",
+      "sha256": "652c81506918a03e9b4be9ca6b110b0678d5e22b17d79309f339b778b782ddfa"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\shared\\macro-replay.json",
+      "sha256": "6fdaf7aaa192624048fa330ad9e2cc4f9b86e6bb0c6c05069448b3ee806aebfa"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-announcement-receipt.json",
+      "sha256": "34081a336f443fade6e0ff904aa9387de6cb4601c2a8b972a0b2872642c86c9c"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-corporate-replay.json",
+      "sha256": "4e79e41afe072031db0bbf3c24b2724ea870a5410f9813d3b6fea3ac7fcb755b"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-equity-source-receipts.json",
+      "sha256": "a504f754a2eec20b4bf02cab9c80a5deb42a79bc471d26289c4105d15ea7ae55"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+      "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-structured-coverage.json",
+      "sha256": "3ea6703c6c2015a8cfe2ead29442dc074d93ed1035a4d8ee143f86984116efe5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-verification.json",
+      "sha256": "c8938e85a7bba6e62533bcd70ef0d927484b22cf7a48f64e98ec17bd970184fc"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\historical-retrieval-replay.json",
+      "sha256": "0ffc2bc02db240e24702aa2da72c0ac66b5ec9dfb94c1ef306378b908ce7dba5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\receipt.json",
+      "sha256": "d280aa467db519983fb13ca9d9e8ac960ec98a7cbcdbca6dcb4c40534e88ed61"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\source-receipts.json",
+      "sha256": "b88226c3b67d57ca065616ca4f6fe26d582d456ed6b6ab38456b38a25d89be20"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+      "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+      "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-receipt.json",
+      "sha256": "bf0d0837809f700884f5f76e51125e65822a4fd82147bfceb236bcd791011788"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+      "sha256": "230d1df49013db737a4f3ddbd2f958739eb708c493ab3e0b1a6a8e05ba032f10"
+    }
+  ],
+  "sources": [
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_spot.json",
+      "sha256": "6377cdb9a70ad4ef6f50409902440763e33d95caffab69828b64f9a009afe023",
+      "received_at_utc": "2026-11-26T04:46:22.356415+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25",
+      "role": "cash_reference"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\india_vix.json",
+      "sha256": "fa2f0e2abc10cf6bb16c81c28c45129dbe8323dddba49903bb9295d5ad7641cd",
+      "received_at_utc": "2026-11-26T04:46:22.370836+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\bank_nifty.json",
+      "sha256": "20c38f40a415d03a9d3bba5657c599bf62bc0136b97388940a425946eb2b25f8",
+      "received_at_utc": "2026-11-26T04:46:23.600478+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\idx_Nifty_100.json",
+      "sha256": "5ca6e8000be506f3bff6b09796728391fe1c2390cb73c4a956b153410f432824",
+      "received_at_utc": "2026-11-26T04:46:23.606290+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\idx_Nifty_200.json",
+      "sha256": "be640ad7030c872922d7a27ec7a7fb800755b24e36a5c448997bed8bfb99d0f7",
+      "received_at_utc": "2026-11-26T04:46:24.932062+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\idx_Nifty_500.json",
+      "sha256": "04e4f49a36070adb22d3c18db090049b402a4b4c650a6173f1923cf32efbd854",
+      "received_at_utc": "2026-11-26T04:46:24.915124+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\idx_Nifty_Commodities.json",
+      "sha256": "126b8838475667d5bb360117bb9b749f0c3daa22f759d618c37b4fff695e14de",
+      "received_at_utc": "2026-11-26T04:46:26.562095+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\idx_Nifty_Consumption.json",
+      "sha256": "54036d82586ca7c910689fea9de0bb92beb3b9acd2cabff71da820dbe252d511",
+      "received_at_utc": "2026-11-26T04:46:26.554196+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\idx_NIFTY_HEALTHCARE.json",
+      "sha256": "34a5920c60437305f12b8c2dd25c919a1cfea47f99ceba67a0a2eb0af030a8ef",
+      "received_at_utc": "2026-11-26T04:46:28.161397+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\idx_Nifty_Infra.json",
+      "sha256": "016766a10db89a78a0f5ba2f5af18941aa9223c9c0e9167304e96ee1f43e7f7f",
+      "received_at_utc": "2026-11-26T04:46:28.123589+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\idx_Nifty_InfraLog.json",
+      "sha256": "63822dd6ac06c50f672b82da1dc6826d0aa5ccfbc020420be6686408570ba4ad",
+      "received_at_utc": "2026-11-26T04:46:29.908387+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\idx_Nifty_Next_50.json",
+      "sha256": "fae5f010ebafeeb7dc9ef86ad23bfbbafa1895cc0a1bf7ec48abf704aed0cd1d",
+      "received_at_utc": "2026-11-26T04:46:29.858511+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_auto.json",
+      "sha256": "170c2eb9f8a4825372757591fda2338d9a18e6e69d0e3503e85bdbb843ad2023",
+      "received_at_utc": "2026-11-26T04:46:31.620940+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_energy.json",
+      "sha256": "4a4ea52291eb70ad3902919280e618d89e462307979cf3a74b04fd27f0a6579c",
+      "received_at_utc": "2026-11-26T04:46:31.680382+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_financial.json",
+      "sha256": "5deb746b796904ac25f7b3f79ab48c82f145be8cee7ba28826cb6ce7a931dfa0",
+      "received_at_utc": "2026-11-26T04:46:33.425874+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_fmcg.json",
+      "sha256": "389b81b4586ff1d12ee211d6288ae5c343a5c5968ad0461da08bda42f4b29639",
+      "received_at_utc": "2026-11-26T04:46:33.498802+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_it.json",
+      "sha256": "03fd84dce2401c10eb4e14b69fcf10607ed06ef804e367ac7ab66205a69ae3cb",
+      "received_at_utc": "2026-11-26T04:46:34.917847+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_metal.json",
+      "sha256": "414bff37d5b75e9c4a9bc4fc3b4d09ec60014f48b5bdffe064e1f2159421d356",
+      "received_at_utc": "2026-11-26T04:46:35.010485+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_pharma.json",
+      "sha256": "eb414a842dd714d0ee69bb0597a5f39d15e0e00b383b8a7ab37da960fc1625ca",
+      "received_at_utc": "2026-11-26T04:46:36.811291+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_psu_bank.json",
+      "sha256": "1df14485351dcb6d1e0e6e53baed121b724b3d8b13622f7c1eea6abff1651ca2",
+      "received_at_utc": "2026-11-26T04:46:37.041730+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\domestic-extensions\\nifty_realty.json",
+      "sha256": "2c9acccc1ccf9c6870bd2ab5a48f1a88ffa79a3b9755e389676285f29e01061e",
+      "received_at_utc": "2026-11-26T04:46:38.611574+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\official-index-extensions\\2026-11-18.csv",
+      "sha256": "b23709e77ecfdff44bc2410304424efbb3a954c9c2578fb52ab36169c0a51232",
+      "received_at_utc": "2026-11-26T04:57:28.827585+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\official-index-extensions\\2026-11-19.csv",
+      "sha256": "1bf9578c4d0ebf5672db14980a83f7b661ea0c4548bb29f5cd8a466019dfdd62",
+      "received_at_utc": "2026-11-26T04:57:28.852356+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\official-index-extensions\\2026-11-20.csv",
+      "sha256": "2fc89d675e654691a26f32c15a6cded2a3cd630ae400a9178b7501aeadd2bdfc",
+      "received_at_utc": "2026-11-26T04:57:29.358507+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\official-index-extensions\\2026-11-23.csv",
+      "sha256": "2f82c385d63aed66e5dd8c20417f474485a2acea2b6f35bc62bdd07560d8df88",
+      "received_at_utc": "2026-11-26T04:57:29.358180+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\official-index-extensions\\2026-11-25.csv",
+      "sha256": "482bffb71948058af6c2cf1f8208b2099ff0b89d99026873a3d101c01ce9e1af",
+      "received_at_utc": "2026-11-26T04:57:29.748607+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v23\\2026-11-26\\run-001\\forward\\native-inputs\\NIFTY-FO-2026-11-18.csv.gz",
+      "sha256": "d87d2e038ac1bceb97cf02949c5a4e4bae9ad95478fb16210c41e208646f110a",
+      "received_at_utc": "2026-11-26T08:10:56.544778+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v23\\2026-11-26\\run-001\\forward\\native-inputs\\NIFTY-FO-2026-11-19.csv.gz",
+      "sha256": "dfdda069f0d96c9ef5ea1af643e4122719f6a9af528a345b7e79eb42c0475c10",
+      "received_at_utc": "2026-11-26T08:10:57.697119+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v23\\2026-11-26\\run-001\\forward\\native-inputs\\NIFTY-FO-2026-11-20.csv.gz",
+      "sha256": "e41b14b58bdea8bd93fa7b46c472054d1f5df17c6a050eb23ba6fdcd1a6e6e05",
+      "received_at_utc": "2026-11-26T08:10:56.744002+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v23\\2026-11-26\\run-001\\forward\\native-inputs\\NIFTY-FO-2026-11-23.csv.gz",
+      "sha256": "4e3b6ecc31119d3f7703f7a6abe7a1cd60d2c44192c142413af868f826a358ce",
+      "received_at_utc": "2026-11-26T08:10:58.381276+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v23\\2026-11-26\\run-001\\forward\\native-inputs\\NIFTY-FO-2026-11-25.csv.gz",
+      "sha256": "09463ffca4d8794480c59a817277fc521e35214f0c40c47f06e432ae08dc431a",
+      "received_at_utc": "2026-11-26T08:10:56.511739+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\intraday-extensions\\bank.json",
+      "sha256": "b56e2fadda0a97c5d2f6198aadf078ad1b49a63e12567a8e382839b26187a546",
+      "received_at_utc": "2026-11-26T04:57:30.156343+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\intraday-extensions\\financial.json",
+      "sha256": "49d0d8dc5fafcba3759547900278a3571fd64677f825eede90fda2c7da3c5611",
+      "received_at_utc": "2026-11-26T04:57:30.902348+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\intraday-extensions\\it.json",
+      "sha256": "0956526bef7e4e5b3e39db6a6b8922b95997eac02db0a7b337b22f3e88208ddb",
+      "received_at_utc": "2026-11-26T04:57:31.663697+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v24\\2026-11-26\\run-001\\pipeline\\intraday-extensions\\auto.json",
+      "sha256": "8ed2ff15e878f72019b107d4a8c3ab13f8a77a12d1c43a263595660dcc0a5a5c",
+      "received_at_utc": "2026-11-26T04:57:32.516549+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-18-oi.csv",
+      "sha256": "75fc9d67f931f91d6ff5c32a0484821c5e709ba6dcf393af1c3807ce1056361f",
+      "received_at_utc": "2026-11-26T05:43:36.627886+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-18-vol.csv",
+      "sha256": "f3b1919a24f71bbe0fffafc728047d7432a3ab1e7ff886ad5b2d4165f15fa3cb",
+      "received_at_utc": "2026-11-26T05:43:36.686025+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-19-oi.csv",
+      "sha256": "1d8b085ea1bbc46db17c5d4a4f1f969cc6451d0c5dfce4f4f373c52d7bbfc890",
+      "received_at_utc": "2026-11-26T05:43:38.325012+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-19-vol.csv",
+      "sha256": "3406ecced93ca15cfff97d8402e94e47e70e592820aee25039cf71145922ff78",
+      "received_at_utc": "2026-11-26T05:43:38.566523+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-20-oi.csv",
+      "sha256": "ce6abfbc3541416eed34a777d37c6b6a791b66185c18f47a9f92fb362c439ee7",
+      "received_at_utc": "2026-11-26T05:43:39.776533+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-20-vol.csv",
+      "sha256": "b155c2fd2e15b45bc924d184732a8c90c176206478e79dbfaf17e4cdd69d7527",
+      "received_at_utc": "2026-11-26T05:43:40.146379+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-23-oi.csv",
+      "sha256": "114c6ca854d751ba1549121b2283356a45e3401933ab656c309146461f82fb88",
+      "received_at_utc": "2026-11-26T05:43:41.379580+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-23-vol.csv",
+      "sha256": "456407158da6ecd301cbaf607b55cd3a22ef28cf4c817592e138b9b9fbf40b5a",
+      "received_at_utc": "2026-11-26T05:43:41.657705+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-25-oi.csv",
+      "sha256": "79f36f30fed75634665cc36e698d31ae7cb000078c7e4a702d31400958596273",
+      "received_at_utc": "2026-11-26T05:43:42.957487+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\participants\\2026-11-25-vol.csv",
+      "sha256": "0c6002588b6cfaa6b14d25454da3ec81883111f8528790ddb1070764e6bcd9c7",
+      "received_at_utc": "2026-11-26T05:43:43.245809+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\fo\\2026-11-18.zip",
+      "sha256": "ec1a2fdad59b8e9804ee6da81bf7f1879a44c01446e5d10862491668ce34e771",
+      "received_at_utc": "2026-11-26T05:43:44.976226+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\fo\\2026-11-19.zip",
+      "sha256": "4bc9834a61dbc0ad73559df1d12aa59cd6193e0ae491eff7e67ab625510e0ce7",
+      "received_at_utc": "2026-11-26T05:43:46.321050+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\fo\\2026-11-20.zip",
+      "sha256": "becc894692f4877071bcd9fa9dc1c91b09ea6274e830f8b299e8e4f43dfc4c6b",
+      "received_at_utc": "2026-11-26T05:43:47.566188+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\fo\\2026-11-23.zip",
+      "sha256": "103861e74b2103f8226f4f408dd0a25af45bf24412c12b6d7c8ac43605b4d487",
+      "received_at_utc": "2026-11-26T05:43:48.991690+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\fo\\2026-11-25.zip",
+      "sha256": "a7b925423e14081586c3ea70f65fcd2fb88c5a6e71c6c179954b7a2e4c524924",
+      "received_at_utc": "2026-11-26T05:43:50.297728+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\sources\\fred\\VIXCLS-2026-11-25.csv",
+      "sha256": "71465812b44a250df37a6be84d420dd5b41b39f81395b395854926b9ea7754c5",
+      "received_at_utc": "2026-11-26T06:03:08.418253+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\cash-2026-11-18.zip",
+      "sha256": "9b434afe659efc880b74ff68f9643038e5876d23e6abf5046a620e044f1a725c",
+      "received_at_utc": "2026-11-26T05:47:06.296208+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\cash-2026-11-19.zip",
+      "sha256": "d05c39d1e6510cc2539141e57f3e548617b2892354f5cd765258faccffedaa4d",
+      "received_at_utc": "2026-11-26T05:47:07.818902+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\cash-2026-11-20.zip",
+      "sha256": "627df3757f5c6d1aa5ba8f3ad8db623fb5334f9620d64f1cf1a1533835de2ac3",
+      "received_at_utc": "2026-11-26T05:47:09.477086+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\cash-2026-11-23.zip",
+      "sha256": "bad854754423e5d2126e07226b5dd074d5a29a0bc994a2c120efcecc834891ba",
+      "received_at_utc": "2026-11-26T05:47:10.945285+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\cash-2026-11-25.zip",
+      "sha256": "b56157400ed1ff17d5f38ebdf193a69590ffef7004ad31a8f7556f086ca096f2",
+      "received_at_utc": "2026-11-26T05:47:12.575329+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\announcements.json.gz",
+      "sha256": "1b139aaad7e2d0937201b0ba881314454ef9dc129d293fe133ec58bdb058b32e",
+      "received_at_utc": "2026-11-26T05:39:06.114450+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\pipeline\\weekly\\sources\\2026-11-26\\integrated-results.json.gz",
+      "sha256": "ec0126057b86817c6d96125e1a2d4b972d8db87f25dbd1734c81ab1dcd688dc6",
+      "received_at_utc": "2026-11-26T05:39:07.188915+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\sources\\2026-11-26\\integrated-complete.json.gz",
+      "sha256": "e64bee36b1ea30a9551a0caeb974d17b589115eec1313e020773e4ffe7743827",
+      "received_at_utc": "2026-11-26T05:41:25.309940+00:00",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\us.json.gz",
+      "sha256": "0a4d31683c863b78f1e1b356ef62cc9abbb2454b5a895829d359c0413c71a250",
+      "received_at_utc": "2026-11-26T11:43:47.434613+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\canada.json.gz",
+      "sha256": "e601880e17d47b54efce6f89fe937ad6f95411857e3af874a93494bf725e1bf6",
+      "received_at_utc": "2026-11-26T11:43:47.398375+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\mexico.json.gz",
+      "sha256": "3ada0e8f361d1c53034d228472db7b9097b53f306cb4b50bd7b613d4a82e6b36",
+      "received_at_utc": "2026-11-26T11:43:47.503134+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\uk.json.gz",
+      "sha256": "7832206488f62b0a236c5d39002f8153bc6e9e5193e9428298be2b4d60d7c0bd",
+      "received_at_utc": "2026-11-26T11:43:47.430840+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\france.json.gz",
+      "sha256": "c98d0d30de3d7011d293a311c76732b2f1f889c9b6ea748317172dd554c92f55",
+      "received_at_utc": "2026-11-26T11:43:47.486170+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\germany.json.gz",
+      "sha256": "b1dc7dd32050f7e7355316525ece7df8d265519db0a3dfa560782c513030a12e",
+      "received_at_utc": "2026-11-26T11:43:47.643955+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\spain.json.gz",
+      "sha256": "c3b2029bf6cb51df0c87dac10addc694c31caa518f9944a8a2dfca76cc849af0",
+      "received_at_utc": "2026-11-26T11:43:49.474598+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\italy.json.gz",
+      "sha256": "5ac7ee1015fa60ad1eb6b3fc9d52c9d8d2bb25747865f374bbace3a94ac0dbe7",
+      "received_at_utc": "2026-11-26T11:43:49.450580+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\swiss.json.gz",
+      "sha256": "0f80becb4aa16f82e9055345abb899b341df96be049ea0f5a85ca7422e628e43",
+      "received_at_utc": "2026-11-26T11:43:49.442446+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\netherlands.json.gz",
+      "sha256": "c01641befd3ad730358005c867c2efb5d7689003234b8486e3fc63b46d2a9009",
+      "received_at_utc": "2026-11-26T11:43:49.498540+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\japan.json.gz",
+      "sha256": "74866cddb21b557766da5dd8a90461e7edb5d3835c581a12e08c7357432c2dc0",
+      "received_at_utc": "2026-11-26T11:43:49.674455+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\hong_kong.json.gz",
+      "sha256": "5f0c62ae3a678cb02b96d6e13f041e6e2ef67699284a0fcf3f354c0a04907a1b",
+      "received_at_utc": "2026-11-26T11:43:49.610192+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\china.json.gz",
+      "sha256": "cdb9cc2efd93dfddabc0bf916392571534ed41ec24ad72671516893750cdb412",
+      "received_at_utc": "2026-11-26T11:43:51.046685+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\korea.json.gz",
+      "sha256": "8433984ec6f96f3e2a528512e24b55a6a4339cb20bf3add302383c472fb8d2bd",
+      "received_at_utc": "2026-11-26T11:43:51.076459+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\taiwan.json.gz",
+      "sha256": "d760858b3356a87f0a59d4b90f8cddd57184e72137dd4444ad09d26adb0c0a50",
+      "received_at_utc": "2026-11-26T11:43:51.033625+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\singapore.json.gz",
+      "sha256": "fda4ea9677e94d6de49ec8a56414c5c449102a29497acbc7ddce97d7a2243be6",
+      "received_at_utc": "2026-11-26T11:43:51.079247+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\australia.json.gz",
+      "sha256": "324593ed09c9162057cc4b188c53555a9bf3627c261631f3e64383d42dd4276c",
+      "received_at_utc": "2026-11-26T11:43:51.175443+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\indonesia.json.gz",
+      "sha256": "4fece07d54c6dc5a19ae93753e74e53974626d7493caad378d26807fa586766f",
+      "received_at_utc": "2026-11-26T11:43:51.308416+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\malaysia.json.gz",
+      "sha256": "f8df769fdfc9bd0971d8f2e60937e92c46c070bd0f95453995be3009f1f9d51f",
+      "received_at_utc": "2026-11-26T11:43:52.626331+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\foreign\\2026-11-26\\sources\\yahoo\\vix.json.gz",
+      "sha256": "6bbd6c877bba2369740cef98ae255c8f83eff93d01c16ec280434bfbc9c5edcf",
+      "received_at_utc": "2026-11-26T11:43:52.670331+05:30",
+      "observation_start": "2025-01-01",
+      "last_observed_session": "2026-11-25"
+    }
+  ],
+  "fitted_states": [
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\current\\receipt.json",
+        "sha256": "6b0ced93e02d941ef5d8c327928cb2ceea95b2a4feec3ccb6d3a96b948e721f2"
+      },
+      "latest_label_maturity": "2026-10-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\current\\receipt.json",
+        "sha256": "6b0ced93e02d941ef5d8c327928cb2ceea95b2a4feec3ccb6d3a96b948e721f2"
+      },
+      "latest_label_maturity": "2026-10-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\current\\receipt.json",
+        "sha256": "6b0ced93e02d941ef5d8c327928cb2ceea95b2a4feec3ccb6d3a96b948e721f2"
+      },
+      "latest_label_maturity": "2026-11-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\current\\receipt.json",
+        "sha256": "6b0ced93e02d941ef5d8c327928cb2ceea95b2a4feec3ccb6d3a96b948e721f2"
+      },
+      "latest_label_maturity": "2026-11-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\date-generalization\\receipt.json",
+        "sha256": "ca8dcbe98f0293b6afb2ea7efb0d8c91f0283a07df5e80b0299b7861af8a826c"
+      },
+      "latest_label_maturity": "2026-10-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\date-generalization\\receipt.json",
+        "sha256": "ca8dcbe98f0293b6afb2ea7efb0d8c91f0283a07df5e80b0299b7861af8a826c"
+      },
+      "latest_label_maturity": "2026-10-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\date-generalization\\receipt.json",
+        "sha256": "ca8dcbe98f0293b6afb2ea7efb0d8c91f0283a07df5e80b0299b7861af8a826c"
+      },
+      "latest_label_maturity": "2026-11-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\date-generalization\\receipt.json",
+        "sha256": "ca8dcbe98f0293b6afb2ea7efb0d8c91f0283a07df5e80b0299b7861af8a826c"
+      },
+      "latest_label_maturity": "2026-11-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\correction-states.json",
+        "sha256": "cad15b80ef7b3ef0992767742d389e8683825b4e08d3bad2992104bbc5e67b0e"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\correction-states.json",
+        "sha256": "cad15b80ef7b3ef0992767742d389e8683825b4e08d3bad2992104bbc5e67b0e"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\correction-states.json",
+        "sha256": "cad15b80ef7b3ef0992767742d389e8683825b4e08d3bad2992104bbc5e67b0e"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-14T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-26T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\current-generation-status.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-14T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-21T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-28T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-30T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-10-31T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-03T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-04T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-07T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-10T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-14T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-18T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-21T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-26T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-11-28T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-01T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-02T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-03T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-04T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-05T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-08T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-10T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-18T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-22T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-26T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-30T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2025-12-31T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-01T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-02T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-05T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-07T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-08T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-14T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-21T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-22T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-28T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-01-30T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-01T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-02T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-03T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-04T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-05T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-10T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-18T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-26T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-02-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-02T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-04T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-05T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-10T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-18T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-03-30T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-01T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-02T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-07T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-08T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-10T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-21T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-22T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-28T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-04-30T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-04T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-05T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-07T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-08T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-14T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-18T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-21T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-22T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-26T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-05-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-01T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-02T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-03T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-04T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-05T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-08T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-10T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-18T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-22T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-06-30T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-01T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-02T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-03T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-07T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-08T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-10T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-14T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-21T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-22T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-28T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-30T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-07-31T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-03T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-04T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-05T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-07T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-10T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-14T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-18T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-21T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-26T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-28T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-08-31T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-01T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-02T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-03T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-04T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-07T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-08T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-10T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-18T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-21T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-22T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-24T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-28T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-09-30T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-01T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-05T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-07T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-08T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-14T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-21T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-22T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-26T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-27T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-28T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-29T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-10-30T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-02T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-03T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-04T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-05T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-06T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-08T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-18T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-19T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-20T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-23T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\proxy-fitted-states.json",
+        "sha256": "940178c4739fdd72c67272c29923e4bf749c16daee5888675dfbc7b44cc8ef63"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-14T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-15T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-10-26T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\receipt.json",
+        "sha256": "305a772e76c30f392c2ee97e7b52d04e740a84187734cb4e0ece93e01202b483"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-receipt.json",
+        "sha256": "bf0d0837809f700884f5f76e51125e65822a4fd82147bfceb236bcd791011788"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-receipt.json",
+        "sha256": "bf0d0837809f700884f5f76e51125e65822a4fd82147bfceb236bcd791011788"
+      },
+      "latest_label_maturity": "2026-11-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-receipt.json",
+        "sha256": "bf0d0837809f700884f5f76e51125e65822a4fd82147bfceb236bcd791011788"
+      },
+      "latest_label_maturity": "2026-11-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-receipt.json",
+        "sha256": "bf0d0837809f700884f5f76e51125e65822a4fd82147bfceb236bcd791011788"
+      },
+      "latest_label_maturity": "2026-11-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-receipt.json",
+        "sha256": "bf0d0837809f700884f5f76e51125e65822a4fd82147bfceb236bcd791011788"
+      },
+      "latest_label_maturity": "2026-11-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-receipt.json",
+        "sha256": "bf0d0837809f700884f5f76e51125e65822a4fd82147bfceb236bcd791011788"
+      },
+      "latest_label_maturity": "2026-11-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-receipt.json",
+        "sha256": "bf0d0837809f700884f5f76e51125e65822a4fd82147bfceb236bcd791011788"
+      },
+      "latest_label_maturity": "2026-11-17T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "230d1df49013db737a4f3ddbd2f958739eb708c493ab3e0b1a6a8e05ba032f10"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "230d1df49013db737a4f3ddbd2f958739eb708c493ab3e0b1a6a8e05ba032f10"
+      },
+      "latest_label_maturity": "2026-11-25T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "230d1df49013db737a4f3ddbd2f958739eb708c493ab3e0b1a6a8e05ba032f10"
+      },
+      "latest_label_maturity": "2026-11-09T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "230d1df49013db737a4f3ddbd2f958739eb708c493ab3e0b1a6a8e05ba032f10"
+      },
+      "latest_label_maturity": "2026-11-11T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "230d1df49013db737a4f3ddbd2f958739eb708c493ab3e0b1a6a8e05ba032f10"
+      },
+      "latest_label_maturity": "2026-11-12T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "230d1df49013db737a4f3ddbd2f958739eb708c493ab3e0b1a6a8e05ba032f10"
+      },
+      "latest_label_maturity": "2026-11-13T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "230d1df49013db737a4f3ddbd2f958739eb708c493ab3e0b1a6a8e05ba032f10"
+      },
+      "latest_label_maturity": "2026-11-16T18:00:00+05:30"
+    },
+    {
+      "receipt": {
+        "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-receipt.json",
+        "sha256": "230d1df49013db737a4f3ddbd2f958739eb708c493ab3e0b1a6a8e05ba032f10"
+      },
+      "latest_label_maturity": "2026-11-17T18:00:00+05:30"
+    }
+  ],
+  "models": [
+    {
+      "model": "exact_v14",
+      "horizon": 5,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\current\\v14-laws.npz",
+      "sha256": "0ac462c5e4bd414dfe137b835280810932f7850c75dad39e0bb57a3e2114eaff",
+      "law_index": 0,
+      "model_source": "native_core.py",
+      "model_source_sha256": "3ea7e771d63376c4a04c4fc6cb67d628772a079845fafb38354862e7cf46e0fd"
+    },
+    {
+      "model": "exact_v14",
+      "horizon": 21,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\current\\v14-laws.npz",
+      "sha256": "0ac462c5e4bd414dfe137b835280810932f7850c75dad39e0bb57a3e2114eaff",
+      "law_index": 1,
+      "model_source": "native_core.py",
+      "model_source_sha256": "3ea7e771d63376c4a04c4fc6cb67d628772a079845fafb38354862e7cf46e0fd"
+    },
+    {
+      "model": "v19_position_native",
+      "horizon": 21,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\corrected-laws.npz",
+      "sha256": "3444a9d20584b6eec45ca88b4c50c3389670f9a7af6026f2bfc59f7d52a82fb5",
+      "law_index": 0,
+      "model_source": "native_position.py",
+      "model_source_sha256": "32cc6ddcd12ba26f6c77e48d1f065e908a928b4851d38cd4c89406d8874fdd99"
+    },
+    {
+      "model": "smooth5",
+      "horizon": 21,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\corrected-laws.npz",
+      "sha256": "3444a9d20584b6eec45ca88b4c50c3389670f9a7af6026f2bfc59f7d52a82fb5",
+      "law_index": 1,
+      "model_source": "native_position.py",
+      "model_source_sha256": "32cc6ddcd12ba26f6c77e48d1f065e908a928b4851d38cd4c89406d8874fdd99"
+    },
+    {
+      "model": "anchor_aggregate_position",
+      "horizon": 21,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\corrected-laws.npz",
+      "sha256": "3444a9d20584b6eec45ca88b4c50c3389670f9a7af6026f2bfc59f7d52a82fb5",
+      "law_index": 2,
+      "model_source": "native_position.py",
+      "model_source_sha256": "32cc6ddcd12ba26f6c77e48d1f065e908a928b4851d38cd4c89406d8874fdd99"
+    },
+    {
+      "model": "v23_domestic_shape",
+      "horizon": 21,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\corrected-laws.npz",
+      "sha256": "3444a9d20584b6eec45ca88b4c50c3389670f9a7af6026f2bfc59f7d52a82fb5",
+      "law_index": 3,
+      "model_source": "native_position.py",
+      "model_source_sha256": "32cc6ddcd12ba26f6c77e48d1f065e908a928b4851d38cd4c89406d8874fdd99"
+    },
+    {
+      "model": "v23_sign_reweighted",
+      "horizon": 21,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\position\\corrected-laws.npz",
+      "sha256": "3444a9d20584b6eec45ca88b4c50c3389670f9a7af6026f2bfc59f7d52a82fb5",
+      "law_index": 4,
+      "model_source": "native_position.py",
+      "model_source_sha256": "32cc6ddcd12ba26f6c77e48d1f065e908a928b4851d38cd4c89406d8874fdd99"
+    },
+    {
+      "model": "v18_corporate_native",
+      "horizon": 5,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\weekly-correction-laws.npz",
+      "sha256": "edcfcbbad538e55eb5a00a413a103035e5ace73c19e6164fc53806eff7f0a07d",
+      "law_index": 0,
+      "model_source": "native_weekly.py",
+      "model_source_sha256": "6a66832ce7657952180ec3e4f15beff67bd3e7f7fcf7aa8271092aa49f8b03e4"
+    },
+    {
+      "model": "omit_latest_21_training_origins",
+      "horizon": 5,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\weekly-correction-laws.npz",
+      "sha256": "edcfcbbad538e55eb5a00a413a103035e5ace73c19e6164fc53806eff7f0a07d",
+      "law_index": 1,
+      "model_source": "native_weekly.py",
+      "model_source_sha256": "6a66832ce7657952180ec3e4f15beff67bd3e7f7fcf7aa8271092aa49f8b03e4"
+    },
+    {
+      "model": "price_reaction",
+      "horizon": 5,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\weekly-correction-laws.npz",
+      "sha256": "edcfcbbad538e55eb5a00a413a103035e5ace73c19e6164fc53806eff7f0a07d",
+      "law_index": 2,
+      "model_source": "native_weekly.py",
+      "model_source_sha256": "6a66832ce7657952180ec3e4f15beff67bd3e7f7fcf7aa8271092aa49f8b03e4"
+    },
+    {
+      "model": "anchor_asymmetry",
+      "horizon": 5,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-laws.npz",
+      "sha256": "482a2c21580d945b70b4bb91df3b9ad17cc826856a138798207fde4b61f58976",
+      "law_index": 0,
+      "model_source": "native_weekly.py",
+      "model_source_sha256": "6a66832ce7657952180ec3e4f15beff67bd3e7f7fcf7aa8271092aa49f8b03e4"
+    },
+    {
+      "model": "V22 domestic correction",
+      "horizon": 5,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-laws.npz",
+      "sha256": "482a2c21580d945b70b4bb91df3b9ad17cc826856a138798207fde4b61f58976",
+      "law_index": 1,
+      "model_source": "native_weekly.py",
+      "model_source_sha256": "6a66832ce7657952180ec3e4f15beff67bd3e7f7fcf7aa8271092aa49f8b03e4"
+    },
+    {
+      "model": "secondary_location_domestic_only",
+      "horizon": 5,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-laws.npz",
+      "sha256": "482a2c21580d945b70b4bb91df3b9ad17cc826856a138798207fde4b61f58976",
+      "law_index": 2,
+      "model_source": "native_weekly.py",
+      "model_source_sha256": "6a66832ce7657952180ec3e4f15beff67bd3e7f7fcf7aa8271092aa49f8b03e4"
+    },
+    {
+      "model": "component_location_only",
+      "horizon": 5,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\weekly\\preparations\\2026-11-26\\v21-v22-v23-domestic-laws.npz",
+      "sha256": "482a2c21580d945b70b4bb91df3b9ad17cc826856a138798207fde4b61f58976",
+      "law_index": 3,
+      "model_source": "native_weekly.py",
+      "model_source_sha256": "6a66832ce7657952180ec3e4f15beff67bd3e7f7fcf7aa8271092aa49f8b03e4"
+    },
+    {
+      "model": "V22 foreign-tail mixture",
+      "horizon": 21,
+      "file": "artifacts\\nifty_forecast_v26\\2026-11-26\\run-001\\operations\\pipeline\\preparations\\2026-11-26\\foreign-tail\\law.npz",
+      "sha256": "6eb2d7aa91d71410665716147aa64dd3d9084480a9a29a24d8051808d9f8c1cd",
+      "law_index": 0,
+      "model_source": "native_position.py",
+      "model_source_sha256": "32cc6ddcd12ba26f6c77e48d1f065e908a928b4851d38cd4c89406d8874fdd99"
+    }
+  ],
+  "code_sources": [
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\common.py",
+      "sha256": "e7b1a8ee0bf9df34dbfa44c92d8b84935c15dbb6500bf62179cf0425f5e19364"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_core.py",
+      "sha256": "3ea7e771d63376c4a04c4fc6cb67d628772a079845fafb38354862e7cf46e0fd"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_foreign.py",
+      "sha256": "c794411276e6c947284324bce0829c3b5ab72661c968083a4ed173160345cd33"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_macro.py",
+      "sha256": "222cc1d69a3b8a28b149b1273ca8905222d129c8b8e4b7dbbde9c50be089e247"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_position.py",
+      "sha256": "32cc6ddcd12ba26f6c77e48d1f065e908a928b4851d38cd4c89406d8874fdd99"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_weekly.py",
+      "sha256": "6a66832ce7657952180ec3e4f15beff67bd3e7f7fcf7aa8271092aa49f8b03e4"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_weekly_current.py",
+      "sha256": "82f0e217456238190f6ff0c6dabb275042e6f93f21ff35c57112b0d396ac10af"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_weekly_domestic.py",
+      "sha256": "18e1e9c4dbc3b4ae545333c412046b1f4e26facf8a63ac78fa865ef14ea298b7"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_weekly_foreign.py",
+      "sha256": "35a5cac9e5162783b7dd8cd2c5be6712105eee1b8d3c15662600f4064fce11d3"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_weekly_proxy.py",
+      "sha256": "52cea5783bf1471a006168bd1462b84c7ffc9e7aaa76f17f3a15241215e9ddf1"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_weekly_sources.py",
+      "sha256": "38d227cee7e6934319f10fa0b4ed34d6fe090f24fec440c9c597d3caff46365f"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\native_weekly_verify.py",
+      "sha256": "5c9040c828e6c4be4db3320b26fbffd276567227274811d9120d7365b8577c23"
+    },
+    {
+      "file": "research\\nifty_forecast_v26\\forecast_engine\\pipeline.py",
+      "sha256": "afee3bcc586dee2ce061913cdf2eacce231cd241c9b0f6396ba206647be333ac"
+    }
+  ]
+}

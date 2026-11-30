@@ -1,0 +1,144 @@
+{
+  "checked_at_utc": "2026-11-26T10:20:51.622201+00:00",
+  "decision": {
+    "day": "2026-11-26",
+    "timestamp": "2026-11-26T09:10:00+05:30",
+    "information_cutoff": "2026-11-26T08:55:00+05:30",
+    "completed_session": "2026-11-25",
+    "horizon": 21
+  },
+  "original_configurations": [
+    {
+      "model": "exact_v14",
+      "horizon": 5,
+      "state": "VERIFIED",
+      "p": 0.5560546875000001
+    },
+    {
+      "model": "v18_corporate_native",
+      "horizon": 5,
+      "state": "VERIFIED",
+      "p": 0.6840761264534883
+    },
+    {
+      "model": "omit_latest_21_training_origins",
+      "horizon": 5,
+      "state": "VERIFIED",
+      "p": 0.5410767834595959
+    },
+    {
+      "model": "anchor_asymmetry",
+      "horizon": 5,
+      "state": "VERIFIED",
+      "p": 0.5890924781976744
+    },
+    {
+      "model": "exact_v14",
+      "horizon": 21,
+      "state": "VERIFIED",
+      "p": 0.486328125
+    },
+    {
+      "model": "v19_position_native",
+      "horizon": 21,
+      "state": "VERIFIED",
+      "p": 0.3046875
+    },
+    {
+      "model": "smooth5",
+      "horizon": 21,
+      "state": "VERIFIED",
+      "p": 0.3046875
+    },
+    {
+      "model": "anchor_aggregate_position",
+      "horizon": 21,
+      "state": "VERIFIED",
+      "p": 0.19921875
+    },
+    {
+      "model": "V22 domestic correction",
+      "horizon": 5,
+      "state": "VERIFIED",
+      "p": 0.79557867005814
+    },
+    {
+      "model": "V22 foreign-tail mixture",
+      "horizon": 21,
+      "state": "VERIFIED",
+      "p": 0.23517124053765515
+    }
+  ],
+  "generated_original_configurations": 10,
+  "distinct_frozen_panel_ready": 11,
+  "frozen_panel": [
+    {
+      "model": "exact_v14",
+      "horizon": 5
+    },
+    {
+      "model": "anchor_aggregate_position",
+      "horizon": 21
+    },
+    {
+      "model": "v23_sign_reweighted",
+      "horizon": 21
+    },
+    {
+      "model": "v18_corporate_native",
+      "horizon": 5
+    },
+    {
+      "model": "component_location_only",
+      "horizon": 5
+    },
+    {
+      "model": "historical_symmetric252",
+      "horizon": 5
+    },
+    {
+      "model": "historical_symmetric252",
+      "horizon": 21
+    },
+    {
+      "model": "risk_raw_iv",
+      "horizon": 5
+    },
+    {
+      "model": "risk_fixed_iv_rv",
+      "horizon": 5
+    },
+    {
+      "model": "risk_GJR",
+      "horizon": 21
+    },
+    {
+      "model": "risk_student_EGARCH",
+      "horizon": 21
+    }
+  ],
+  "blocked": [
+    {
+      "model": "residual_worst_environment",
+      "state": "BLOCKED BY REPLAY",
+      "reason": "Exact17-fieldinternational/GIFT/chronologicalresidualstateunreplayed;location-onlyvariantisaseparateverifieddistribution."
+    },
+    {
+      "model": "V24_shape_rolling_median_idr",
+      "state": "BLOCKED BY REPLAY",
+      "reason": "Acurrentdatedrollingdonor-shapeproductioncontinuationhasnotpassedexactlawreplay."
+    },
+    {
+      "model": "V25_fitted_state_VAR_path",
+      "state": "BLOCKED BY REPLAY",
+      "reason": "Currentproductiondailyfeature,chronologicalbaselineerrorandVARjoint-residualcontinuationnotyetverified."
+    },
+    {
+      "model": "GIFT_opening_gap",
+      "state": "BLOCKED BY REPLAY",
+      "reason": "OriginalNov26issueandlawpreserved;newdatedGIFTquotecaptureandrolling160matured-gapresidualcontinuationrequiredfornewissuance."
+    }
+  ],
+  "actual_issue_state": "MISSED CUTOFF",
+  "orders": 0
+}

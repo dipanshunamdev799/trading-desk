@@ -1,0 +1,69 @@
+{
+  "recorded_before_generation_utc": "2026-11-26T06:55:45.366701+00:00",
+  "parent_hypothesis": "H03",
+  "arms": {
+    "unchanged_VAR": {},
+    "zero_location_joint_GJR": {
+      "location": "zero"
+    },
+    "fixed_external_state": {
+      "transition": "hold"
+    },
+    "mean_reverting_external_state": {
+      "transition": "mean_revert"
+    },
+    "randomized_external_transition": {
+      "transition": "random"
+    },
+    "independent_state_innovations": {
+      "pairing": "independent"
+    },
+    "fitted_location_fixed_volatility": {
+      "volatility": "fixed"
+    },
+    "zero_location_fixed_volatility": {
+      "location": "zero",
+      "volatility": "fixed"
+    },
+    "fixed_origin_location_joint_GJR": {
+      "location": "fixed"
+    },
+    "zero_location_Student_GJR": {
+      "location": "zero",
+      "innovation": "student"
+    },
+    "fitted_location_Student_independent": {
+      "innovation": "student",
+      "pairing": "independent"
+    },
+    "zero_location_Gaussian_GJR": {
+      "location": "zero",
+      "innovation": "normal"
+    },
+    "symmetric_joint_return": {
+      "symmetrize": true
+    },
+    "fixed_intraday_excursion_scale": {
+      "excursion": "fixed"
+    },
+    "no_intraday_excursions": {
+      "excursion": "none"
+    },
+    "zero_overnight_gap": {
+      "gap": "zero"
+    },
+    "joint_residual_contiguous_blocks": {
+      "blocks": true
+    }
+  },
+  "draws": 1024,
+  "origins": 265,
+  "weekly": 265,
+  "monthly": 217,
+  "primary_simulator": "research\\nifty_forecast_v26\\ablation_simulator.py",
+  "simulator_sha256": "925e57acac24c87fa72f966eb2b7ae4af2e26017f218885db03ba377b4babec0",
+  "preparation_sha256": "6e3a8b47e45b33871cc3fa0c504ee0027fa0c382158fa8cdd7b19b4c23f0786e",
+  "observations_sha256": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5",
+  "random_numbers": "Same original V25 counter-based seed/panels. Independent state indices and symmetry signs use fixed secondary stream. No new parameters fitted.",
+  "scope": "Registered required mechanism controls, not an unrestricted new candidate search. Complete OHLC paths are stored for two new arms, otherwise reconstructible from retained inputs/specification/seed/full-support hash. Overnight squared-return ratio uses close-to-close variance denominator; it can exceed one because overnight/regular cross terms are retained."
+}

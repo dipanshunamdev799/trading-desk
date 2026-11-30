@@ -1,0 +1,28 @@
+{
+  "registered_before_generation_utc": "2026-11-26T06:57:32.781870+00:00",
+  "hypothesis": "H08",
+  "origins": [
+    "2025-12-02",
+    "2026-02-03",
+    "2026-04-09",
+    "2026-06-15",
+    "2026-08-14",
+    "2026-10-16"
+  ],
+  "families": [
+    "V25_location_and_GJR",
+    "location_only",
+    "volatility_only",
+    "zero_location_volatility_only",
+    "shrunk_location_and_GJR",
+    "VAR_daily_coefficient_only",
+    "VAR_transition_only",
+    "VAR_transition_deterministic_features"
+  ],
+  "draws_per_parameter": 1024,
+  "parameter_draws": 16,
+  "shrinkage": ".25 sampled+.75 original location fixed before scoring",
+  "location": "Daily fitted coefficient or fixed origin-location draw; unknown coefficient held for whole path.",
+  "transition": "Five-session circular block refits of A using origin-only transforms,Ridge25 to.8I,radius<=.98. Residual distribution held as conditional nuisance; deterministic-features variant sets only future external-state residuals tozero.",
+  "scope": "Six representative-origin sensitivity,not population uncertainty. Common innovations distinguish parameter spread from MonteCarlo noise. V25original\u03b2/GJR draw law hashes mustreproduce."
+}

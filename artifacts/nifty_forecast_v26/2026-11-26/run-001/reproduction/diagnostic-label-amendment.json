@@ -1,0 +1,124 @@
+{
+  "recorded_at_utc": "2026-11-26T07:04:57.126255+00:00",
+  "meaning": "Label-only separation of two diagnostics from main bounded geometry names. No forecast/path/law/probability or numeric score changed.",
+  "definitions": {
+    "overnight_total_variance_ratio": "sum(gap\u00b2)/sum(total_daily_return\u00b2), can exceed1 because overnight/regular cross terms are retained. Not bounded overnight share gap\u00b2/(gap\u00b2+regular\u00b2).",
+    "range_midpoint_relative_to_origin": "(highest_log_high+lowest_log_low)/(highest_log_high-lowest_log_low), may exceed[-1,1] if all OHLC lie on one side of origin. Not the origin-anchored bounded excursion imbalance."
+  },
+  "files": [
+    {
+      "file": "reproduction\\path-cases.csv.gz",
+      "columns": {
+        "overnight_variance_share_mean": "overnight_total_variance_ratio_mean",
+        "overnight_variance_share_crps": "overnight_total_variance_ratio_crps",
+        "overnight_variance_share_mae": "overnight_total_variance_ratio_mae",
+        "overnight_variance_share_width80": "overnight_total_variance_ratio_width80",
+        "overnight_variance_share_cover80": "overnight_total_variance_ratio_cover80",
+        "overnight_variance_share_actual": "overnight_total_variance_ratio_actual",
+        "excursion_imbalance_mean": "range_midpoint_relative_to_origin_mean",
+        "excursion_imbalance_crps": "range_midpoint_relative_to_origin_crps",
+        "excursion_imbalance_mae": "range_midpoint_relative_to_origin_mae",
+        "excursion_imbalance_width80": "range_midpoint_relative_to_origin_width80",
+        "excursion_imbalance_cover80": "range_midpoint_relative_to_origin_cover80",
+        "excursion_imbalance_actual": "range_midpoint_relative_to_origin_actual"
+      },
+      "before_sha256": "adc1ef24c71d8df03cd2d617eb5cc58b8e2b5034862be55dd368de14e81cb61a",
+      "after_sha256": "b0ecdde6ac8499ebbe61eb80610b085736e1e3b913bd20afd8c0a52ce7cfd978",
+      "numerical_values_identical": true
+    },
+    {
+      "file": "reproduction\\path-summary.csv",
+      "columns": {
+        "overnight_variance_share_crps": "overnight_total_variance_ratio_crps",
+        "overnight_variance_share_mae": "overnight_total_variance_ratio_mae",
+        "overnight_variance_share_width80": "overnight_total_variance_ratio_width80",
+        "overnight_variance_share_cover80": "overnight_total_variance_ratio_cover80",
+        "excursion_imbalance_crps": "range_midpoint_relative_to_origin_crps",
+        "excursion_imbalance_mae": "range_midpoint_relative_to_origin_mae",
+        "excursion_imbalance_width80": "range_midpoint_relative_to_origin_width80",
+        "excursion_imbalance_cover80": "range_midpoint_relative_to_origin_cover80"
+      },
+      "before_sha256": "7ac322d456dade25b4f3e4afe29863fbcb406798de27a8cf3c1f5a48eacaf786",
+      "after_sha256": "9f5b5d6120a3ca0fbf975653730b1002afa3026358b4434e389666b5b6d2ed93",
+      "numerical_values_identical": true
+    },
+    {
+      "file": "ablations\\cases.csv.gz",
+      "columns": {
+        "overnight_variance_share_mean": "overnight_total_variance_ratio_mean",
+        "overnight_variance_share_crps": "overnight_total_variance_ratio_crps",
+        "overnight_variance_share_mae": "overnight_total_variance_ratio_mae",
+        "overnight_variance_share_width80": "overnight_total_variance_ratio_width80",
+        "overnight_variance_share_cover80": "overnight_total_variance_ratio_cover80",
+        "overnight_variance_share_actual": "overnight_total_variance_ratio_actual",
+        "excursion_imbalance_mean": "range_midpoint_relative_to_origin_mean",
+        "excursion_imbalance_crps": "range_midpoint_relative_to_origin_crps",
+        "excursion_imbalance_mae": "range_midpoint_relative_to_origin_mae",
+        "excursion_imbalance_width80": "range_midpoint_relative_to_origin_width80",
+        "excursion_imbalance_cover80": "range_midpoint_relative_to_origin_cover80",
+        "excursion_imbalance_actual": "range_midpoint_relative_to_origin_actual"
+      },
+      "before_sha256": "3a9ebf963c3c8450bb2817f8eea8fc23c739b094a07f5496c2b0bb5bb95b2a9d",
+      "after_sha256": "2868123695e2e3f7d1750e00031a4b95024b96d3662ca26763ed5d6967bdaf1c",
+      "numerical_values_identical": true
+    },
+    {
+      "file": "ablations\\summary.csv",
+      "columns": {
+        "overnight_variance_share_mean": "overnight_total_variance_ratio_mean",
+        "overnight_variance_share_crps": "overnight_total_variance_ratio_crps",
+        "overnight_variance_share_mae": "overnight_total_variance_ratio_mae",
+        "overnight_variance_share_width80": "overnight_total_variance_ratio_width80",
+        "overnight_variance_share_cover80": "overnight_total_variance_ratio_cover80",
+        "excursion_imbalance_mean": "range_midpoint_relative_to_origin_mean",
+        "excursion_imbalance_crps": "range_midpoint_relative_to_origin_crps",
+        "excursion_imbalance_mae": "range_midpoint_relative_to_origin_mae",
+        "excursion_imbalance_width80": "range_midpoint_relative_to_origin_width80",
+        "excursion_imbalance_cover80": "range_midpoint_relative_to_origin_cover80"
+      },
+      "before_sha256": "3172f289591a1f1cc5da334407300e69506c984fa0eef10a3b9f8ac443ffeafb",
+      "after_sha256": "10a5a13c889d79d51117f23a4c3cf9f23e1218ddd66629c2c734ca0d98e562dd",
+      "numerical_values_identical": true
+    },
+    {
+      "file": "uncertainty\\cases.csv.gz",
+      "columns": {
+        "overnight_variance_share_mean": "overnight_total_variance_ratio_mean",
+        "overnight_variance_share_crps": "overnight_total_variance_ratio_crps",
+        "overnight_variance_share_mae": "overnight_total_variance_ratio_mae",
+        "overnight_variance_share_width80": "overnight_total_variance_ratio_width80",
+        "overnight_variance_share_cover80": "overnight_total_variance_ratio_cover80",
+        "overnight_variance_share_actual": "overnight_total_variance_ratio_actual",
+        "excursion_imbalance_mean": "range_midpoint_relative_to_origin_mean",
+        "excursion_imbalance_crps": "range_midpoint_relative_to_origin_crps",
+        "excursion_imbalance_mae": "range_midpoint_relative_to_origin_mae",
+        "excursion_imbalance_width80": "range_midpoint_relative_to_origin_width80",
+        "excursion_imbalance_cover80": "range_midpoint_relative_to_origin_cover80",
+        "excursion_imbalance_actual": "range_midpoint_relative_to_origin_actual"
+      },
+      "before_sha256": "8c1e6c6ee3c0e0026341ca65478dbbf20f417a93a488da9f8293b54d1526cf62",
+      "after_sha256": "a909a5c0722893e40cf7574fac2e65851db1320277c768d8482498bc81ef9cbd",
+      "numerical_values_identical": true
+    },
+    {
+      "file": "uncertainty\\numerical-cases.csv.gz",
+      "columns": {
+        "overnight_variance_share_mean": "overnight_total_variance_ratio_mean",
+        "overnight_variance_share_crps": "overnight_total_variance_ratio_crps",
+        "overnight_variance_share_mae": "overnight_total_variance_ratio_mae",
+        "overnight_variance_share_width80": "overnight_total_variance_ratio_width80",
+        "overnight_variance_share_cover80": "overnight_total_variance_ratio_cover80",
+        "overnight_variance_share_actual": "overnight_total_variance_ratio_actual",
+        "excursion_imbalance_mean": "range_midpoint_relative_to_origin_mean",
+        "excursion_imbalance_crps": "range_midpoint_relative_to_origin_crps",
+        "excursion_imbalance_mae": "range_midpoint_relative_to_origin_mae",
+        "excursion_imbalance_width80": "range_midpoint_relative_to_origin_width80",
+        "excursion_imbalance_cover80": "range_midpoint_relative_to_origin_cover80",
+        "excursion_imbalance_actual": "range_midpoint_relative_to_origin_actual"
+      },
+      "before_sha256": "ffe371b4baf4b8e384d267b2f5846e598ba698f27106b49176b052b6f14882df",
+      "after_sha256": "871a95021acc8fd40f77e13aabf171da80c7df6c70f43730ca22cae1a3edb676",
+      "numerical_values_identical": true
+    }
+  ]
+}

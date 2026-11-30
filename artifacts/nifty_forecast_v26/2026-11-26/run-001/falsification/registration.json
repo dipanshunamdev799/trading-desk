@@ -1,0 +1,28 @@
+{
+  "registered_at_utc": "2026-11-26T07:02:35.393130+00:00",
+  "parent_hypothesis": "H10",
+  "family": [
+    "volatility_joint",
+    "joint_joint",
+    "geometry_tilt",
+    "independent_scale_shape"
+  ],
+  "reference": "unconditional_joint",
+  "replicates": 39,
+  "draws": 512,
+  "selector": "RangeCRPS;past126fullymatured,min34;volatility_jointfallback;no retrospectivecriterionselection.",
+  "block": 21,
+  "fixed_initial_sessions": 21,
+  "scope": "Conditional daily-OHLC block alignment null with consistent overlapping targets; exogenousIV/position/corporate/breadth/contribution tapes held; refit actualorigin transforms andgeometryRidge. Doesnotcover endpointstackers,VARablationorallV26search.",
+  "source_hashes": {
+    "research/nifty_forecast_v26/common.py": "5b5bf65fe5d17f62c28fa354b3aa11b48eff2933b9615b9a1845a8a6ce5975f5",
+    "research/nifty_forecast_v26/geometry.py": "1b24d09fbe545cf237c1a6361f7f0fbc13f02b4bebcde289b2359102a637fab6",
+    "research/nifty_forecast_v26/database.py": "8db22a172a2b96466cf1a78595110afab7d3b3ce68bce7c507753c7a3d76f7da",
+    "research/nifty_forecast_v26/models.py": "e1ee9b6a2a702b6431da0bccec94217c179c95a8ebc0618489a79d28924a6299",
+    "research/nifty_forecast_v26/falsification.py": "67a34c4bb4c7c58e96e9e5dfad8bfd5e423dbf69861d4683ec13d63834a8a336"
+  },
+  "input_hashes": {
+    "artifacts/nifty_forecast_v26/2026-11-26/run-001/database/preparation.joblib": "b1eece315bf95fc29d19a95fe0bfb4f1927a12a1f7180769d8298343fc5af0a9",
+    "artifacts/nifty_forecast_v25/2026-11-26/run-001/reproduction/benchmark-cases.csv.gz": "88e9156327a59b064d8dd0e91b87644c593d7bed5c0304d70b9a01a8197fca09"
+  }
+}

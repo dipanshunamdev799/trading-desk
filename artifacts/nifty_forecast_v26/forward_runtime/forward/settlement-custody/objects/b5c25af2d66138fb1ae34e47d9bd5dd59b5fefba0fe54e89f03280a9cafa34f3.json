@@ -1,0 +1,116 @@
+{
+  "state": "VERIFIED",
+  "checked_at_utc": "2026-11-30T07:33:15.415309+00:00",
+  "day": "2026-11-26",
+  "reference": "2026-11-18",
+  "target_sessions": [
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-25",
+    "2026-11-26"
+  ],
+  "official_ohlc": {
+    "2026-11-18": [
+      25323.15,
+      25390.8,
+      25141.8,
+      25227.95
+    ],
+    "2026-11-19": [
+      25186.8,
+      25514.3,
+      25104.8,
+      25514.3
+    ],
+    "2026-11-20": [
+      25368.0,
+      25808.8,
+      25345.2,
+      25800.6
+    ],
+    "2026-11-23": [
+      25929.15,
+      25992.6,
+      25343.85,
+      25349.65
+    ],
+    "2026-11-25": [
+      25658.35,
+      25951.65,
+      25619.0,
+      25819.25
+    ],
+    "2026-11-26": [
+      25873.2,
+      25974.95,
+      25733.5,
+      25884.5
+    ]
+  },
+  "receipts": [
+    {
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_INDEX%7CNifty%2050/days/1/2026-11-26/2026-11-18",
+      "sent_at_utc": "2026-11-30T07:33:03.572413+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T07:33:04.962923+00:00",
+      "server_date": "Mon, 30 Nov 2026 07:33:01 GMT",
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/authenticated-daily.json",
+      "sha256": "d933652823f615c263db34b7516adaefc2cc399e69a395dfa8ed90a0ac6bfbd0"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18112026.csv",
+      "sent_at_utc": "2026-11-30T07:33:04.990900+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T07:33:06.509850+00:00",
+      "server_date": "Mon, 30 Nov 2026 07:33:02 GMT",
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-18.csv",
+      "sha256": "b23709e77ecfdff44bc2410304424efbb3a954c9c2578fb52ab36169c0a51232"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_19112026.csv",
+      "sent_at_utc": "2026-11-30T07:33:06.580414+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T07:33:08.114125+00:00",
+      "server_date": "Mon, 30 Nov 2026 07:33:04 GMT",
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-19.csv",
+      "sha256": "1bf9578c4d0ebf5672db14980a83f7b661ea0c4548bb29f5cd8a466019dfdd62"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_20112026.csv",
+      "sent_at_utc": "2026-11-30T07:33:08.134521+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T07:33:09.673451+00:00",
+      "server_date": "Mon, 30 Nov 2026 07:33:06 GMT",
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-20.csv",
+      "sha256": "2fc89d675e654691a26f32c15a6cded2a3cd630ae400a9178b7501aeadd2bdfc"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv",
+      "sent_at_utc": "2026-11-30T07:33:09.706696+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T07:33:11.254307+00:00",
+      "server_date": "Mon, 30 Nov 2026 07:33:07 GMT",
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-23.csv",
+      "sha256": "2f82c385d63aed66e5dd8c20417f474485a2acea2b6f35bc62bdd07560d8df88"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv",
+      "sent_at_utc": "2026-11-30T07:33:11.280954+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T07:33:12.764318+00:00",
+      "server_date": "Mon, 30 Nov 2026 07:33:09 GMT",
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-25.csv",
+      "sha256": "482bffb71948058af6c2cf1f8208b2099ff0b89d99026873a3d101c01ce9e1af"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_26112026.csv",
+      "sent_at_utc": "2026-11-30T07:33:12.791155+00:00",
+      "status": 200,
+      "received_at_utc": "2026-11-30T07:33:14.377330+00:00",
+      "server_date": "Mon, 30 Nov 2026 07:33:10 GMT",
+      "file": "artifacts/nifty_forecast_v26/forward_runtime/operations/settlement-sources/2026-11-26/2026-11-26.csv",
+      "sha256": "3c169b0cf2efe5f5a8fe1198405ebaaf4507b9c673de1761d605b61a8e5ed4a3"
+    }
+  ]
+}

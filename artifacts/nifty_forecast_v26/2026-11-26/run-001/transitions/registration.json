@@ -1,0 +1,24 @@
+{
+  "recorded_before_fit_utc": "2026-11-26T07:09:24.158911+00:00",
+  "parent_hypothesis": "H04",
+  "models": [
+    "Gaussian_EGARCH",
+    "Student6_EGARCH",
+    "Student6_GJR",
+    "raw_IV_Student6",
+    "fixed75IV25RMS_Student6"
+  ],
+  "draws": 1024,
+  "Gaussian_centering": 0.7978845608028654,
+  "Student6_centering": 0.75,
+  "fit_rule": "Same20V25monthlytrainingindices,Ridge-freeGaussianlikelihood,4EGARCHparameters,samebounds,40optimizeriterations,nohyperparametersearch.",
+  "thresholds": "Originalpast-hRMSexpansion25/50/contraction20;training-only75thpercentilefullymaturedhorizonRVhighstate; mainrootgeometryevents reused.",
+  "source_hashes": {
+    "research\\nifty_forecast_v26\\geometry.py": "1b24d09fbe545cf237c1a6361f7f0fbc13f02b4bebcde289b2359102a637fab6",
+    "research\\nifty_forecast_v26\\generate.py": "5d6a359470072843ef4b1581824b3b87ca036915ee73ed4d0f64121a11ff4b69",
+    "research\\nifty_forecast_v25\\generate.py": "854c9fec504f62426a16853f63a77f63ca41234fd42163ddfaf0bfa9e2e3efd1",
+    "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\models\\preparation.joblib": "6e3a8b47e45b33871cc3fa0c504ee0027fa0c382158fa8cdd7b19b4c23f0786e",
+    "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\database\\daily-observations.csv": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5"
+  },
+  "scope": "Fullpath forecastlaws,not chi-square-mapped protected pointprobabilities. RawIVand75/25IV/RMS produceconstantconditionaldailyvarianceStudent6pathlaws; distinguishedfromearlierpointBernoullireferences."
+}

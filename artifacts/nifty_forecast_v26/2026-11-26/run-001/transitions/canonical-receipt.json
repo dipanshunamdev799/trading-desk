@@ -1,0 +1,19 @@
+{
+  "recorded_at_utc": "2026-11-26T07:20:27.904309+00:00",
+  "exact_joint_laws_reconstructed": 2410,
+  "canonical_truth_checks": 11240,
+  "maximum_Gaussian_centering_identity_error": 8.881784197001252e-16,
+  "canonical_sources": [
+    {
+      "file": "artifacts\\nifty_forecast_v14\\2026-11-25\\run-001\\thresholds-5.csv",
+      "sha256": "df21925aaf37f9b02125986ba01138aa5ba7aaf3aa12ef4b092ae2ffc24fd0e3"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v14\\2026-11-25\\run-001\\thresholds-21.csv",
+      "sha256": "70da396dfaafdf87933dbb943177a0e722cbd673d960677399ae710ccebb4beb"
+    }
+  ],
+  "definitions": "CanonicalhighcutfromoriginalV14thresholdslookedupatpreviouscompletedreference. Canonicalpersist_highrequiresbothfuturehalvesabovehighcutonALLorigins,noinitialhighgate. Entryonlyscoredonoriginalinitiallowriskset,withNaNoutsideeligibility. SeparateV26eventbookuses252eligiblepool+initialhighconditionalpersistence; neverlabelsthatliteralolddefinition. Canonicalexpand>=/contract<=boundariesretained.",
+  "event_support": "values[case.event_law,field,scenario],uniform1/1024weights. RV/halfRVsupportsallowexactnewthresholdprojectionwithoutrefit. FullOHLCrecipehashesmatchoriginalH04laws.",
+  "new_parameter_fits": 0
+}

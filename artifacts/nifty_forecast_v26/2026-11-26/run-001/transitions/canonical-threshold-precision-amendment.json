@@ -1,0 +1,7 @@
+{
+  "recorded_at_utc": "2026-11-26T07:15:32.783829+00:00",
+  "failed_preflight": "2025-11-27 h5 enter_high: reconstructedRMSdiffersfromarchivedRMSby~1e-14 at a high-risk quantile tie, flippinginitiallow classification.",
+  "fix": "Canonicaleventthresholdsandinitialriskstateusetheexactround_tripparsedV14trailing_at_origin/highcut. UnderlyingforecastlawsincludingIV/RVmixtureretainoriginalreconstructedRMSandmustmatchfullOHLCrecipehash. No parameter refits or forecastlawchanges.",
+  "verified_diagnosis_correction": "The provisionalquantiletiehypothesiswaswrong. ExactNov27referenceanchor.10724827482007061 vs highcut.10677693208150452 isinitiallyhigh. OriginalV14event_enter_highisNaNoutsideinitiallowriskset;bool(NaN)causedthecheckfailure. CanonicalentryscoresnowpreservethateligibilityandNaNs, ncountseligibleonly. Roundtripcanonicalthresholdstorageisretainedforprecisionbutwasnotthecause. No fittedlawchanges.",
+  "corrected_at_utc": "2026-11-26T07:19:20.357661+00:00"
+}

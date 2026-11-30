@@ -1,0 +1,178 @@
+{
+  "state": "VERIFIED",
+  "verified_at_utc": "2026-11-26T10:20:57.612966+00:00",
+  "checks": [
+    {
+      "test": "Actual11modelpanelpasseslatefullsourcefitlawtransport",
+      "passed": true
+    },
+    {
+      "test": "Snapshotidempotency",
+      "passed": true
+    },
+    {
+      "test": "CurrentactualclockrejectsNov26issuance",
+      "passed": true
+    },
+    {
+      "test": "Today18outcomeguardrejectsNov26settlement",
+      "passed": true
+    },
+    {
+      "test": "Tomorrowreferencecannotusepartialcurrentcashbar",
+      "passed": true
+    },
+    {
+      "test": "Wrongnativeclockrejected",
+      "passed": true
+    },
+    {
+      "test": "Timezoneomissionrejected",
+      "passed": true
+    },
+    {
+      "test": "Holidaydateclosed",
+      "passed": true
+    },
+    {
+      "test": "2027monthlyendpointrejected",
+      "passed": true
+    },
+    {
+      "test": "AuthorizedlateDecemberweeklyremainsavailable",
+      "passed": true
+    },
+    {
+      "test": "UnauthorizedlateDecemberweeklyrejected",
+      "passed": true
+    },
+    {
+      "test": "sourcechecksumrejected",
+      "passed": true
+    },
+    {
+      "test": "futureobservationsrejected",
+      "passed": true
+    },
+    {
+      "test": "2027targetreplacementrejected",
+      "passed": true
+    },
+    {
+      "test": "missingreplayproofrejected",
+      "passed": true
+    },
+    {
+      "test": "unmaturedlabelrejected",
+      "passed": true
+    },
+    {
+      "test": "riskpointtamperrejected",
+      "passed": true
+    },
+    {
+      "test": "Lateactualsourcereceiptsrejectgenuineclassification",
+      "passed": true
+    },
+    {
+      "test": "Existingidenticalissuereadidempotently",
+      "passed": true
+    },
+    {
+      "test": "Differentduplicateissuerejected",
+      "passed": true
+    },
+    {
+      "test": "Exclusivecreationpreventsreplace",
+      "passed": true
+    },
+    {
+      "test": "Tenactualcurrentoriginalfull-lawsreproduced",
+      "passed": true
+    },
+    {
+      "test": "Issuedarchiveownsall11complete-laws",
+      "passed": true
+    },
+    {
+      "test": "Mutablecacheoverwritecannotalterarchivedlaws",
+      "passed": true
+    },
+    {
+      "test": "Changedcacheblocksarchiveoverwrite",
+      "passed": true
+    }
+  ],
+  "check_count": 25,
+  "snapshot_file": "artifacts/nifty_forecast_v26/2026-11-26/run-001/operations/snapshots/2026-11-26/14a5ba114920eb14b876/snapshot.json",
+  "snapshot_sha256": "0dc53d87841d06ed5c588dfde55c7c226ed9a1103fb84cd5cdcd1dac4cce9822",
+  "actual_current_original_law_comparison": [
+    {
+      "model": "exact_v14",
+      "horizon": 5,
+      "max_atom_error": 0.0,
+      "max_weight_error": 0.0
+    },
+    {
+      "model": "v18_corporate_native",
+      "horizon": 5,
+      "max_atom_error": 0.0,
+      "max_weight_error": 0.0
+    },
+    {
+      "model": "omit_latest_21_training_origins",
+      "horizon": 5,
+      "max_atom_error": 0.0,
+      "max_weight_error": 0.0
+    },
+    {
+      "model": "anchor_asymmetry",
+      "horizon": 5,
+      "max_atom_error": 2.7755575615628914e-17,
+      "max_weight_error": 4.336808689942018e-19
+    },
+    {
+      "model": "exact_v14",
+      "horizon": 21,
+      "max_atom_error": 0.0,
+      "max_weight_error": 0.0
+    },
+    {
+      "model": "v19_position_native",
+      "horizon": 21,
+      "max_atom_error": 0.0,
+      "max_weight_error": 0.0
+    },
+    {
+      "model": "smooth5",
+      "horizon": 21,
+      "max_atom_error": 0.0,
+      "max_weight_error": 0.0
+    },
+    {
+      "model": "anchor_aggregate_position",
+      "horizon": 21,
+      "max_atom_error": 0.0,
+      "max_weight_error": 0.0
+    },
+    {
+      "model": "V22 domestic correction",
+      "horizon": 5,
+      "max_atom_error": 1.3877787807814457e-17,
+      "max_weight_error": 8.673617379884035e-19
+    },
+    {
+      "model": "V22 foreign-tail mixture",
+      "horizon": 21,
+      "max_atom_error": 0.0,
+      "max_weight_error": 0.0
+    }
+  ],
+  "distinct_panel_ready": 11,
+  "full_V23_direction": "BLOCKED BY REPLAY",
+  "new_issues": 0,
+  "orders": 0,
+  "calendar_coverage_exception": "Inheritedcalendarhelperomitsobserved2025-02-01specialBudgetsessioninearlywarmup;alloriginalOct2025+evaluationorigins,current2026targetsandfiveV25postfreezedatesunaffected.Noclaimofcomplete2025historicalcalendarcoverage.",
+  "final_source_binding_rechecked_at_utc": "2026-11-26T10:30:00.147366+00:00",
+  "legacy_settlement_format_check": "verification/legacy-settlement-formats.json"
+}

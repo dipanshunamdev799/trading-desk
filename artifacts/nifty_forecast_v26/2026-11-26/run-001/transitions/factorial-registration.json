@@ -1,0 +1,10 @@
+{
+  "recorded_before_generation_utc": "2026-11-26T07:17:06.582655+00:00",
+  "parent_hypothesis": "H04",
+  "new_fits": 0,
+  "scope": "Required2x2mechanismattribution,notnewoptimizedcandidatefamily.",
+  "factor1": "HistoricalGaussianvsStudent6likelihoodfitanditsownfilteredoriginvariance",
+  "factor2": "Sampledvariance1GaussianvsStudent6futureinnovations",
+  "centering": "EachfittedrecursionretainsitsoriginalEabscenter(.79788456Gaussian,.75Student6),evenwhenthesimulationdriveriscrossed. Thuscrossedarmsdeliberatelymismatchconditionalcalibration;driverchangescanalterexpectedlogvariance,notjusttailthickness. Noquietrecenter/refit.",
+  "budgets": "Original265/217origins,1024commonrandoms,zero-location,historicalcandleexcursionssame."
+}

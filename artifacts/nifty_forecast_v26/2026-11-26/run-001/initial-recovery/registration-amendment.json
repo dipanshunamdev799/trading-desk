@@ -1,0 +1,7 @@
+{
+  "recorded_before_target_forecasts_utc": "2026-11-26T07:09:29.595426+00:00",
+  "hypothesis": "H05",
+  "reason": "Existing registered recovery event is an any-window dip followed by nonnegativeendpoint. Explicit initial qualifier requires a separate category; do not relabel the oldevent or silently change frozenH10.",
+  "definition": "Initialprefix length=max(1,min(5,h//3)):one sessionweekly,five monthly. Initialnegativeprefix<=\u22120.5*originRMS*sqrt(h/252) thenendpoint>=0; positiveprefix>=+threshold thenendpoint<=0 isreversal. Fixed before computing these targetforecast scores.",
+  "scope": "Late exposed target-completeness control,not an additionalprimaryhypothesis or claimedH10covered family."
+}

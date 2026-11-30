@@ -1,0 +1,75 @@
+{
+  "recorded_at_utc": "2026-11-26T06:58:50.678148+00:00",
+  "observations": 466,
+  "label_counts": {
+    "5": 441,
+    "21": 424
+  },
+  "features": [
+    "log_rms",
+    "iv_ratio",
+    "momentum5",
+    "momentum21",
+    "past_efficiency21",
+    "past_variance_hhi21",
+    "domestic_rotation_finance",
+    "eq500_spread5",
+    "FII_index_futures_d21",
+    "index_futures_detail_hhi_z",
+    "reaction_mean",
+    "allEQ_advance",
+    "contribution_hhi"
+  ],
+  "groups": {
+    "volatility": [
+      0,
+      1
+    ],
+    "momentum": [
+      2,
+      3,
+      4
+    ],
+    "positioning": [
+      8,
+      9
+    ],
+    "breadth": [
+      6,
+      7,
+      11,
+      12
+    ],
+    "joint": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "sources": [
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\database\\daily-observations.csv",
+      "sha256": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5"
+    },
+    {
+      "file": "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\database\\dated-constituent-contribution-proxies.csv.gz",
+      "sha256": "205e2404305ca5afa05fd27817955dc9b68f2cba81ce17bab0f79cb6b7d4f576"
+    }
+  ],
+  "geometry": "Dimensionless range/drawdown use log excursions divided by sqrt(sum daily logreturn\u00b2), not annualizedRV without horizon correction. Exact priorpoint risk arithmetic range/drawdown definitions retained separately.",
+  "overnight": "Share=gap\u00b2/(gap\u00b2+regular\u00b2); totalclosevariance additionally has a cross term, so no false additive share claim.",
+  "timing": "High/low/firstpassage are session-level only. Recoveryduration uses closing marks frommaxclose-drawdowntrough topriorpeak; censorflagduration recordedthroughsentinel. No intrabarordering.",
+  "zero": "Zero variation =>efficiency0; normalizedrisk uses1e-12floor; endpointfractionundefinedwhen|terminal log|<=1e-8 andnotranked asprimaryscore.",
+  "eligibility": "All h labels includinggeometry mature18:00 IST aftertheir lastsession, strictlybeforeorigin08:55snapshot. Noactualfuturegeometry feature or fitted state.",
+  "frozen": "Reusehash-pinned official2025\u2013Nov17daily source validated inV25; newcompletedobservations belongonlyoperational lane."
+}

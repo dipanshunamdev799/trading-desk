@@ -1,0 +1,26 @@
+{
+  "state": "VERIFIED",
+  "checked_at_utc": "2026-11-26T10:10:37.128490+00:00",
+  "actual_registered_hidden_task_launched": true,
+  "result": "ExpectedMISSEDCUTOFFusingactualclock;nonewissuesororders",
+  "actual_guard_receipt": {
+    "state": "MISSED CUTOFF",
+    "mode": "scheduled",
+    "started_at_utc": "2026-11-26T10:07:53.195443+00:00",
+    "failed_at_utc": "2026-11-26T10:08:50.249610+00:00",
+    "reason": "MorningtaskbeginsNov27;theNov26nativecutoffwasmissed",
+    "exception": "PipelineFailure",
+    "orders": 0,
+    "new_issues": 0
+  },
+  "timezone": {
+    "HostTimezoneId": "India Standard Time",
+    "HostTimezoneDisplayName": "(UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi",
+    "NextRunTimeUtc": "2026-11-26T12:35:00.0000000Z",
+    "LastRunTimeUtc": "2026-11-26T10:07:05.0000000Z",
+    "LastTaskResult": 267009
+  },
+  "prepared_sources_and_code_hashes_still_valid": true,
+  "runtime_root": "artifacts/nifty_forecast_v26/forward_runtime",
+  "cold_start_note": "Actualtaskstart10:07:05UTC,mainstarted10:07:53,guardreceipt10:08:50UTC;firstcached-runtimeinitializationandcoldimportstookabout105seconds.Registrationandthisguardprobedonotguaranteefuturetimelyissuance."
+}

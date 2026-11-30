@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "day": "2026-11-26",
+    "timestamp": "2026-11-26T09:10:00+05:30",
+    "information_cutoff": "2026-11-26T08:55:00+05:30",
+    "completed_session": "2026-11-25",
+    "horizon": 21
+  },
+  "laws": [
+    {
+      "model": "v19_position_native",
+      "law": 0
+    },
+    {
+      "model": "smooth5",
+      "law": 1
+    },
+    {
+      "model": "anchor_aggregate_position",
+      "law": 2
+    },
+    {
+      "model": "v23_domestic_shape",
+      "law": 3
+    },
+    {
+      "model": "v23_sign_reweighted",
+      "law": 4
+    }
+  ],
+  "state": "VERIFIED"
+}

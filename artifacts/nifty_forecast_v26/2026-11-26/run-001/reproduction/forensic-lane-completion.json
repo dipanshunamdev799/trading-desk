@@ -1,0 +1,82 @@
+{
+  "recorded_at_utc": "2026-11-26T10:11:37.587701+00:00",
+  "status": "complete",
+  "endpoint_benchmark_laws": 3109,
+  "benchmark_path_projections": 4338,
+  "ablation_laws": 8194,
+  "parameter_laws": 1632,
+  "numerical_precision_laws": 216,
+  "volatility_transition_main_laws": 2410,
+  "volatility_factorial_diagnostic_laws": 964,
+  "canonical_transition_laws": 2410,
+  "new_finite_laws_independently_verified": 13416,
+  "exact_original_V25_VAR_StudentGJR_joint_paths": 530,
+  "exact_original_Student_GJR_EGARCH_unique_joint_paths": 530,
+  "canonical_truth_checks": 11240,
+  "isolated_replay_output_binding": true,
+  "source": [
+    {
+      "path": "research/nifty_forecast_v26/forensic_common.py",
+      "sha256": "53082e9c0aae4e011e266e3a1d0812c2ff7f654267ced6ed2930e2529908fcaf"
+    },
+    {
+      "path": "research/nifty_forecast_v26/forensics.py",
+      "sha256": "b7381726a62b37b8ff48b06af7b5f41747b2c2092b7197f69657de997b174bee"
+    },
+    {
+      "path": "research/nifty_forecast_v26/ablation_simulator.py",
+      "sha256": "925e57acac24c87fa72f966eb2b7ae4af2e26017f218885db03ba377b4babec0"
+    },
+    {
+      "path": "research/nifty_forecast_v26/ablations.py",
+      "sha256": "5459a2a4bdfbbb2ef641130dd5217631a84aa981f49bba099f4afffae31d6249"
+    },
+    {
+      "path": "research/nifty_forecast_v26/uncertainty.py",
+      "sha256": "75ac31e7c9a3ae4bc05de66ece838caa92867bd64ab7917f7dd49e66b543efa7"
+    },
+    {
+      "path": "research/nifty_forecast_v26/forensic_verify.py",
+      "sha256": "f8f692dd23e7afa8933aa0b67434d9ece2e5fa8da192c3c97220d977c63543a1"
+    },
+    {
+      "path": "research/nifty_forecast_v26/forensic_labels.py",
+      "sha256": "377ee241e54203989eea7b15ffab41c4992dddf8672f05a2743ac70368180db2"
+    },
+    {
+      "path": "research/nifty_forecast_v26/forensic_dates.py",
+      "sha256": "39c68aee4374d0991557d2bb4ecd20153aef735a1b930a994c551289181bab45"
+    },
+    {
+      "path": "research/nifty_forecast_v26/transitions.py",
+      "sha256": "ec67efd70a48230f36320cd3300db3dc6bfb747a4a1e4b81a26c9a658fae3761"
+    },
+    {
+      "path": "research/nifty_forecast_v26/canonical_transitions.py",
+      "sha256": "3ec73f495463f4ba5599010879312e15525910193b32081075ef8140e0d985c0"
+    },
+    {
+      "path": "research/nifty_forecast_v26/transition_factorial.py",
+      "sha256": "ea45241c88f178f71c5d8427886a5999f9bb672c5fc3b75696975e98b33ac90f"
+    },
+    {
+      "path": "research/nifty_forecast_v26/transition_verify.py",
+      "sha256": "5f1de2b7e37324153b0938041eb41388d6db8fd7f2ba69aedf90005ea9b7ea9c"
+    }
+  ],
+  "reports": [
+    {
+      "path": "V26_REPRODUCTION_AND_BENCHMARKS.md",
+      "sha256": "1ec640630366730504ad53c5e57748b8b2ca290c426aa8689a406081f1939aa2"
+    },
+    {
+      "path": "V26_VAR_RANGE_MECHANISM_FORENSICS.md",
+      "sha256": "5f9afe5e6ef3c98be0914419f475d15aa9e882f108d84eae62ff8e1f16e0cac1"
+    },
+    {
+      "path": "V26_ROBUST_PATH_PARAMETER_ESTIMATION.md",
+      "sha256": "ab6823b21d325d8906acc9c0eaeafc55a046f58102b398c5b6052221bc842364"
+    }
+  ],
+  "scope": "Research-exposed historical computation only. No issuance/order calls. AllV1\u2013V25artifactsread-only. Rootownsfinalreport8usingH04tables; allownedfilesfrozenafterthisreceipt."
+}

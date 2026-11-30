@@ -1,0 +1,324 @@
+{
+  "recorded_at_utc": "2026-11-26T10:08:14.594601+00:00",
+  "purpose": "Future-outcome diagnostics only. No model input,trainingstate,H10source/preparationorpredecessorfilechanged.",
+  "historical_bounds": [
+    "2025-01-01",
+    "2026-11-17"
+  ],
+  "source_files": [
+    {
+      "source_id": 0,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-01-01.json",
+      "sha256": "5a9f9bbbc9be9d32c341627723ed1b240c60289bd4c88d12cf85cf0e96700ad3",
+      "returned_candles": 8625
+    },
+    {
+      "source_id": 1,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-02-01.json",
+      "sha256": "1e5d7d6ff8fec3ba4cd8e2253a2881dd6c29b3b88ddd941575c150022d5f5bcb",
+      "returned_candles": 7500
+    },
+    {
+      "source_id": 2,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-03-01.json",
+      "sha256": "2a858238f3f301d44fcc9076e2187fe88ff89297ce532cfa9af7737df1bd26ce",
+      "returned_candles": 7124
+    },
+    {
+      "source_id": 3,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-04-01.json",
+      "sha256": "dd33f45b5b706b176e8e4f0548a2d839c34ce9a4a86da9485b224f67a1f53bf2",
+      "returned_candles": 7127
+    },
+    {
+      "source_id": 4,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-05-01.json",
+      "sha256": "c286c43bd08a82900ad506281ad3bcb0b4d8cf9aff5153700f0e9899d1ea57a8",
+      "returned_candles": 7881
+    },
+    {
+      "source_id": 5,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-06-01.json",
+      "sha256": "f1be09f86e601e296e1f4f474e32a6c27f3c173fccd147043ea66cf79b2104db",
+      "returned_candles": 7875
+    },
+    {
+      "source_id": 6,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-07-01.json",
+      "sha256": "78eb0172d666e4e6968714f6f605f0a54c7151637360760c57084b61d5d370db",
+      "returned_candles": 8625
+    },
+    {
+      "source_id": 7,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-08-01.json",
+      "sha256": "0b43acd28fb0b86eee43f73a67e91e73616600f89b9b66bc21ade130e7025322",
+      "returned_candles": 7125
+    },
+    {
+      "source_id": 8,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-09-01.json",
+      "sha256": "050a401bed0b4e04a6334534ef6ff037c115fca19ade5d2484e1c930dcb3a7f0",
+      "returned_candles": 8250
+    },
+    {
+      "source_id": 9,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-10-01.json",
+      "sha256": "43c42a4377a997adfc8ba6f1d22cf50c6d55e37648cd362457a78ac8361b2ba2",
+      "returned_candles": 7560
+    },
+    {
+      "source_id": 10,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-11-01.json",
+      "sha256": "3cb2c4ae0f2bcad1c7cd296cc45c120b1974a432220e6045d157ce3cc0fc53ce",
+      "returned_candles": 7125
+    },
+    {
+      "source_id": 11,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2025-12-01.json",
+      "sha256": "a5fbea65177dabccb06cfb70573c1d19e4796e10e704c82a8036b6f637040859",
+      "returned_candles": 8250
+    },
+    {
+      "source_id": 12,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-01-01.json",
+      "sha256": "419bfad3bb75a54c6ff23556fcc51fd91bd7f045eb2e3cae3a94801e1595d9f1",
+      "returned_candles": 7500
+    },
+    {
+      "source_id": 13,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-02-01.json",
+      "sha256": "350b05c478fae635a6ca3d2bdff350f3b6b326448d6eb71e7bf9172618bcc2cc",
+      "returned_candles": 7875
+    },
+    {
+      "source_id": 14,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-03-01.json",
+      "sha256": "2603e0ede1b14867936060f2c2d5010fe483aefad430efb0ef8f52c9f4143dff",
+      "returned_candles": 7125
+    },
+    {
+      "source_id": 15,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-04-01.json",
+      "sha256": "0acdf5b801d70194fe96b137fadaaace3ab9fd92c49cd8a5b89962473e4a9421",
+      "returned_candles": 7500
+    },
+    {
+      "source_id": 16,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-05-01.json",
+      "sha256": "90bd733e741a85929870e27005b4a33e7eb36a1bb74fc34e02ad55e9ef70ff50",
+      "returned_candles": 7125
+    },
+    {
+      "source_id": 17,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-06-01.json",
+      "sha256": "a907dc7b1ff1ff8c489ca50b12484065e1597f82a7a8cc3a4f86f3d7a4076a7f",
+      "returned_candles": 7875
+    },
+    {
+      "source_id": 18,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-07-01.json",
+      "sha256": "02cdf01c0ba46573332f902c676297149663b92b8f10e052df3bb5c8c1109316",
+      "returned_candles": 8625
+    },
+    {
+      "source_id": 19,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-08-01.json",
+      "sha256": "2b031a8b94bfa1541e2ae01a5f28caafa784c03462796d1d561abbe78707ef61",
+      "returned_candles": 7875
+    },
+    {
+      "source_id": 20,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-09-01.json",
+      "sha256": "25cca598e2c2828c521e1cd9f7994268021ac13657718249cfa3466a9bf78abb",
+      "returned_candles": 7875
+    },
+    {
+      "source_id": 21,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-10-01.json",
+      "sha256": "53e15a1ad4dd38eede2d7216b85c24f728cea735de125c8f05593c22a25ba996",
+      "returned_candles": 7500
+    },
+    {
+      "source_id": 22,
+      "file": "artifacts/nifty_forecast_v13/2026-11-25/run-001/sources/upstox/nifty-1m-2026-11-01.json",
+      "sha256": "823c456eebdadd1efa552760776474b33b0234287d6e9a735773d75cba57c3a9",
+      "returned_candles": 4195
+    }
+  ],
+  "source_file_count": 23,
+  "raw_quotes": 174137,
+  "unique_quotes": 174137,
+  "duplicate_timestamp_rows": 0,
+  "conflicting_timestamps": 0,
+  "eligible_quotes": 174127,
+  "excluded_outside_session_quotes": 10,
+  "official_days": 466,
+  "fully_covered_days": 463,
+  "partial_days": [
+    {
+      "day": "2025-03-25",
+      "session_kind": "regular_or_budget_session",
+      "expected_start": "09:15",
+      "expected_end": "15:30",
+      "expected_minutes": 375,
+      "raw_quotes": 374,
+      "eligible_quotes": 374,
+      "outside_session_quotes": 0,
+      "conflicting_quotes": 0,
+      "missing_minutes": 1,
+      "quote_coverage": 0.9973333333333333,
+      "complete": false,
+      "first_observed_clock": "09:15",
+      "last_observed_clock": "15:29",
+      "eligible_first_clock": "09:15",
+      "eligible_last_clock": "15:29",
+      "missing_start_utc_ns": "1742879520000000000",
+      "source_ids": "2",
+      "within_eligible_close_increment_qv": 6.821863021498582e-05
+    },
+    {
+      "day": "2025-04-04",
+      "session_kind": "regular_or_budget_session",
+      "expected_start": "09:15",
+      "expected_end": "15:30",
+      "expected_minutes": 375,
+      "raw_quotes": 374,
+      "eligible_quotes": 374,
+      "outside_session_quotes": 0,
+      "conflicting_quotes": 0,
+      "missing_minutes": 1,
+      "quote_coverage": 0.9973333333333333,
+      "complete": false,
+      "first_observed_clock": "09:15",
+      "last_observed_clock": "15:29",
+      "eligible_first_clock": "09:15",
+      "eligible_last_clock": "15:29",
+      "missing_start_utc_ns": "1743748020000000000",
+      "source_ids": "3",
+      "within_eligible_close_increment_qv": 5.058007706631865e-05
+    },
+    {
+      "day": "2025-04-23",
+      "session_kind": "regular_or_budget_session",
+      "expected_start": "09:15",
+      "expected_end": "15:30",
+      "expected_minutes": 375,
+      "raw_quotes": 374,
+      "eligible_quotes": 374,
+      "outside_session_quotes": 0,
+      "conflicting_quotes": 0,
+      "missing_minutes": 1,
+      "quote_coverage": 0.9973333333333333,
+      "complete": false,
+      "first_observed_clock": "09:15",
+      "last_observed_clock": "15:29",
+      "eligible_first_clock": "09:15",
+      "eligible_last_clock": "15:29",
+      "missing_start_utc_ns": "1745384760000000000",
+      "source_ids": "3",
+      "within_eligible_close_increment_qv": 3.440899915677279e-05
+    }
+  ],
+  "special_session_rules": [
+    {
+      "day": "2025-10-21",
+      "file": "artifacts/nifty_forecast_v26/2026-11-26/run-001/database/intraday-sources/CMTR70319.pdf",
+      "sha256": "19b7d88003cb05eb8c6abdc8d1bfad5df821a17e4f9ae36f75e327a68a48d258",
+      "requested_at_utc": "2026-11-26T10:08:12.117927+00:00",
+      "received_at_utc": "2026-11-26T10:08:13.317897+00:00",
+      "status": 200,
+      "start": "13:45",
+      "end": "14:45",
+      "minutes": 60,
+      "circular": "CMTR70319",
+      "published": "2025-09-22",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR70319.pdf"
+    },
+    {
+      "day": "2026-11-08",
+      "file": "artifacts/nifty_forecast_v26/2026-11-26/run-001/database/intraday-sources/CMTR76941.pdf",
+      "sha256": "ce94ee1c54d98eccdf3c30fa0673ae2b6a49ea4ed4a72fb83d826f4359f71d58",
+      "requested_at_utc": "2026-11-26T10:08:13.318540+00:00",
+      "received_at_utc": "2026-11-26T10:08:14.489301+00:00",
+      "status": 200,
+      "start": "14:20",
+      "end": "15:30",
+      "minutes": 70,
+      "circular": "CMTR76941",
+      "published": "2026-10-19",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR76941.pdf"
+    }
+  ],
+  "special_day_coverage": [
+    {
+      "day": "2025-10-21",
+      "session_kind": "muhurat_special",
+      "expected_start": "13:45",
+      "expected_end": "14:45",
+      "expected_minutes": 60,
+      "raw_quotes": 60,
+      "eligible_quotes": 60,
+      "outside_session_quotes": 0,
+      "conflicting_quotes": 0,
+      "missing_minutes": 0,
+      "quote_coverage": 1.0,
+      "complete": true,
+      "first_observed_clock": "13:45",
+      "last_observed_clock": "14:44",
+      "eligible_first_clock": "13:45",
+      "eligible_last_clock": "14:44",
+      "missing_start_utc_ns": "",
+      "source_ids": "9",
+      "within_eligible_close_increment_qv": 3.2583374861840976e-06
+    },
+    {
+      "day": "2026-11-08",
+      "session_kind": "muhurat_special",
+      "expected_start": "14:20",
+      "expected_end": "15:30",
+      "expected_minutes": 70,
+      "raw_quotes": 70,
+      "eligible_quotes": 70,
+      "outside_session_quotes": 0,
+      "conflicting_quotes": 0,
+      "missing_minutes": 0,
+      "quote_coverage": 1.0,
+      "complete": true,
+      "first_observed_clock": "14:20",
+      "last_observed_clock": "15:29",
+      "eligible_first_clock": "14:20",
+      "eligible_last_clock": "15:29",
+      "missing_start_utc_ns": "",
+      "source_ids": "22",
+      "within_eligible_close_increment_qv": 2.156762738633534e-05
+    }
+  ],
+  "windows": [
+    {
+      "horizon": 5,
+      "windows": 461,
+      "full_minute_windows": 446,
+      "minimum_quote_coverage": 0.9994666666666666,
+      "mean_quote_coverage": 0.9999826464208244,
+      "minimum_days_with_quotes": 5
+    },
+    {
+      "horizon": 21,
+      "windows": 445,
+      "full_minute_windows": 407,
+      "minimum_quote_coverage": 0.9996190476190476,
+      "mean_quote_coverage": 0.9999820224719101,
+      "minimum_days_with_quotes": 21
+    }
+  ],
+  "definition": "Occupation is the fraction of eligible one-minute bar CLOSE index marks above/below the original origin previous official close across thewholewindow. It is a sampled occupation measure,not continuous tick-time occupation or intrabar ordering. Equal marks form a separate category. Missing minutes are not filled; available-quote fractions and strict fully-covered fractions are separately labeled.",
+  "clocks": "Upstox candle timestamp is minuteSTART; associatedcloseclock=start+1minute. Ordinarycash-indexobservationclock09:15\u201315:30 excludesafterhours; special2025-10-21clock13:45\u201314:45(60minutes),2026-11-08clock14:20\u201315:30(70minutes),perprimaryNSEcapitalmarketcirculars. Someconstituentsenterclosingauctionin2026;indexmarksarenotclaimedexecutedcontinuous-tradingprices.",
+  "variance": "V25intraday_rv_1 and_rv_5 aresquaredandsummed separatelywithavailabilitycounts; overnightlogreturn\u00b2 retainedseparately. QV isnotannualizedclose-to-closeRMS. Ownwithin-sessioneligibleclose-incrementQV excludesovernightandisaseparateproxy. No claim theseaddtopathclosevariance,whichincludesaggregation/cross-terms.",
+  "sources_v25": [
+    {
+      "file": "artifacts/nifty_forecast_v25/2026-11-26/run-001/database/daily-observations.csv",
+      "sha256": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5"
+    }
+  ],
+  "core_preparation_sha256": "b1eece315bf95fc29d19a95fe0bfb4f1927a12a1f7180769d8298343fc5af0a9"
+}

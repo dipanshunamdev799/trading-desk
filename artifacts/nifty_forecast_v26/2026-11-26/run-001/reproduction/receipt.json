@@ -1,0 +1,58 @@
+{
+  "recorded_at_utc": "2026-11-26T06:54:26.481250+00:00",
+  "v25_custody_entries": 1097,
+  "endpoint_laws": 3109,
+  "independent_endpoint_checks": [
+    {
+      "source": "reproduction/benchmark-cases.csv.gz",
+      "cases": 2627,
+      "independent_cdf_max_error": 2.8449465006019636e-15
+    },
+    {
+      "source": "primary/cases.csv.gz",
+      "cases": 265,
+      "independent_cdf_max_error": 1.4016565685892601e-15
+    },
+    {
+      "source": "reproduction/path-endpoint-reference-cases.csv.gz",
+      "cases": 217,
+      "independent_cdf_max_error": 2.9976021664879227e-15
+    }
+  ],
+  "exact_joint_path_replays": [
+    {
+      "day": "2025-10-15",
+      "model": "zero_gjr_student",
+      "path_sha256": "f9bc9eaabf5fcb276db19cd7bc0759eb374fe6022f90c3d45af979ad35d2a60b"
+    },
+    {
+      "day": "2026-04-30",
+      "model": "zero_gjr_student",
+      "path_sha256": "b9b5548f86fbb282d1c35410a48f4fa02752d8422f1805acac9f57011a31ec70"
+    },
+    {
+      "day": "2026-11-09",
+      "model": "zero_gjr_student",
+      "path_sha256": "4fe550179fd794dc5c1b7fc17413894832a343fb4b97becd832b4a52f10fd213"
+    },
+    {
+      "day": "2025-10-15",
+      "model": "state_fitted_var_gjr",
+      "path_sha256": "e580a49276f68338f546d20b82d999155a4e08cfd88e9bef0e0772da4a6e1826"
+    },
+    {
+      "day": "2026-04-30",
+      "model": "state_fitted_var_gjr",
+      "path_sha256": "151464cee43ebe9202abfd023d3002b148f8ecffd5a12ed860feaffb02307800"
+    },
+    {
+      "day": "2026-11-09",
+      "model": "state_fitted_var_gjr",
+      "path_sha256": "10b2b86124ee7b2e9f3e54fa65530dd55ece51f40de061ac2755a06cd0e974f6"
+    }
+  ],
+  "path_projection_cases": 4338,
+  "threshold": "Original past-h annualized RMS; return-location features retain trailing21 sampleSD. All actuals official float64 OHLC, original265/217populations.",
+  "clocks": "V25native09:10. V24unchanged path support inherits08:55 information; signweightsaddarchived09:10correction. Protectedpoint-risk08:55carriedforward, sourceclockpreserved.",
+  "predecessor_writers_invoked": false
+}

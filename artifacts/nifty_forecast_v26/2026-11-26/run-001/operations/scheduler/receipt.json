@@ -1,0 +1,20 @@
+{
+  "state": "VERIFIED",
+  "configured_at_utc": "2026-11-26T07:19:47.121148+00:00",
+  "task_name": "Codex_NIFTY_V26_Forecast_Only_2026",
+  "task_xml_sha256": "72ff861e73ccb413bdb75d0c825ee07eed121b0e4c34396662416d00c464b2d8",
+  "command": "C:\\Python3\\pythonw.exe",
+  "arguments": "-X utf8 -W ignore -m research.nifty_forecast_v26.forecast_daemon scheduled",
+  "triggers": [
+    "2026-11-27T08:15:00+05:30",
+    "2026-11-26T18:05:00+05:30"
+  ],
+  "end_boundaries": [
+    "2026-12-31T23:59:59+05:30",
+    "2026-12-31T23:59:59+05:30"
+  ],
+  "execution": "Hiddenpythonw;interactiveuser/leastprivilege;nostoredpassword;90minlimit;IgnoreNewmultipleinstances;nocatchupStartWhenAvailable.",
+  "conditions": "Computerawake,userloggedin,networkandcredentialavailable. Registration/readbackdoesnotguaranteefutureexecutionorsuccessfulissuance. Allactualclock/source/calendar/model/targetguardsrunagain.",
+  "scheduler_choice": "Codexautomation_updatetoolwasdiscoveredanditslocalscheduledpromptcapabilityinspected. Theuserspecificallyauthorizedadedicatedlocalforecasttask;WindowsTaskSchedulerlaunchesthedeterministicforecast-onlyexecutabledirectlywithoutrequiringamodelprompttowakeupatthe09:10cutoff.",
+  "orders": 0
+}

@@ -1,0 +1,181 @@
+{
+  "recorded_at_utc": "2026-11-26T10:08:52.103411+00:00",
+  "endpoint_books": [
+    {
+      "cases": "cases.csv.gz",
+      "laws": 2410,
+      "maximum_independent_cdf_or_mass_error": 1.1102230246251565e-16
+    },
+    {
+      "cases": "factorial-cases.csv.gz",
+      "laws": 964,
+      "maximum_independent_cdf_or_mass_error": 1.0755285551056204e-16
+    }
+  ],
+  "exact_old_Student_full_path_instances": 964,
+  "unique_old_Student_full_paths": 530,
+  "Gaussian_monthly_maturity_checks": [
+    {
+      "month": "2025-04",
+      "training_labels": 75,
+      "last_training": "2025-04-23",
+      "latest_maturity_ns": 1745411400000000000,
+      "first_snapshot_ns": 1745465100000000000
+    },
+    {
+      "month": "2025-05",
+      "training_labels": 80,
+      "last_training": "2025-04-30",
+      "latest_maturity_ns": 1746016200000000000,
+      "first_snapshot_ns": 1746156300000000000
+    },
+    {
+      "month": "2025-06",
+      "training_labels": 101,
+      "last_training": "2025-05-30",
+      "latest_maturity_ns": 1748608200000000000,
+      "first_snapshot_ns": 1748834700000000000
+    },
+    {
+      "month": "2025-07",
+      "training_labels": 122,
+      "last_training": "2025-06-30",
+      "latest_maturity_ns": 1751286600000000000,
+      "first_snapshot_ns": 1751340300000000000
+    },
+    {
+      "month": "2025-08",
+      "training_labels": 145,
+      "last_training": "2025-07-31",
+      "latest_maturity_ns": 1753965000000000000,
+      "first_snapshot_ns": 1754018700000000000
+    },
+    {
+      "month": "2025-09",
+      "training_labels": 164,
+      "last_training": "2025-08-29",
+      "latest_maturity_ns": 1756470600000000000,
+      "first_snapshot_ns": 1756697100000000000
+    },
+    {
+      "month": "2025-10",
+      "training_labels": 186,
+      "last_training": "2025-09-30",
+      "latest_maturity_ns": 1759235400000000000,
+      "first_snapshot_ns": 1759289100000000000
+    },
+    {
+      "month": "2025-11",
+      "training_labels": 207,
+      "last_training": "2025-10-31",
+      "latest_maturity_ns": 1761913800000000000,
+      "first_snapshot_ns": 1762140300000000000
+    },
+    {
+      "month": "2025-12",
+      "training_labels": 226,
+      "last_training": "2025-11-28",
+      "latest_maturity_ns": 1764333000000000000,
+      "first_snapshot_ns": 1764559500000000000
+    },
+    {
+      "month": "2026-01",
+      "training_labels": 248,
+      "last_training": "2025-12-31",
+      "latest_maturity_ns": 1767184200000000000,
+      "first_snapshot_ns": 1767237900000000000
+    },
+    {
+      "month": "2026-02",
+      "training_labels": 252,
+      "last_training": "2026-01-30",
+      "latest_maturity_ns": 1769776200000000000,
+      "first_snapshot_ns": 1769916300000000000
+    },
+    {
+      "month": "2026-03",
+      "training_labels": 252,
+      "last_training": "2026-02-27",
+      "latest_maturity_ns": 1772195400000000000,
+      "first_snapshot_ns": 1772421900000000000
+    },
+    {
+      "month": "2026-04",
+      "training_labels": 252,
+      "last_training": "2026-03-30",
+      "latest_maturity_ns": 1774873800000000000,
+      "first_snapshot_ns": 1775013900000000000
+    },
+    {
+      "month": "2026-05",
+      "training_labels": 252,
+      "last_training": "2026-04-30",
+      "latest_maturity_ns": 1777552200000000000,
+      "first_snapshot_ns": 1777865100000000000
+    },
+    {
+      "month": "2026-06",
+      "training_labels": 252,
+      "last_training": "2026-05-29",
+      "latest_maturity_ns": 1780057800000000000,
+      "first_snapshot_ns": 1780284300000000000
+    },
+    {
+      "month": "2026-07",
+      "training_labels": 252,
+      "last_training": "2026-06-30",
+      "latest_maturity_ns": 1782822600000000000,
+      "first_snapshot_ns": 1782876300000000000
+    },
+    {
+      "month": "2026-08",
+      "training_labels": 252,
+      "last_training": "2026-07-31",
+      "latest_maturity_ns": 1785501000000000000,
+      "first_snapshot_ns": 1785727500000000000
+    },
+    {
+      "month": "2026-09",
+      "training_labels": 252,
+      "last_training": "2026-08-31",
+      "latest_maturity_ns": 1788179400000000000,
+      "first_snapshot_ns": 1788233100000000000
+    },
+    {
+      "month": "2026-10",
+      "training_labels": 252,
+      "last_training": "2026-09-30",
+      "latest_maturity_ns": 1790771400000000000,
+      "first_snapshot_ns": 1790825100000000000
+    },
+    {
+      "month": "2026-11",
+      "training_labels": 252,
+      "last_training": "2026-10-30",
+      "latest_maturity_ns": 1793363400000000000,
+      "first_snapshot_ns": 1793589900000000000
+    }
+  ],
+  "Gaussian_future_information_sentinels": [
+    {
+      "day": "2025-10-15",
+      "complete_OHLC_future_poison_unchanged": true,
+      "draws": 256
+    },
+    {
+      "day": "2026-04-30",
+      "complete_OHLC_future_poison_unchanged": true,
+      "draws": 256
+    },
+    {
+      "day": "2026-11-09",
+      "complete_OHLC_future_poison_unchanged": true,
+      "draws": 256
+    }
+  ],
+  "canonical_probability_laws_verified": 2410,
+  "point_reference_rows": 2892,
+  "point_reference_maximum_recomputed_error": 3.3306690738754696e-16,
+  "canonical_reprojection_receipt": "transitions/canonical-receipt.json",
+  "status": "passed"
+}

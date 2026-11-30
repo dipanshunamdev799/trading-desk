@@ -1,0 +1,108 @@
+{
+  "recorded_at_utc": "2026-11-26T07:07:37.264441+00:00",
+  "byte_exact_original_V25_joint_laws": {
+    "unchanged_VAR": 265,
+    "zero_location_Student_GJR": 265
+  },
+  "books": [
+    {
+      "cases": "ablations/cases.csv.gz",
+      "laws": 8194,
+      "atoms": 8390656,
+      "maximum_independent_cdf_or_mass_error": 1.249000902703301e-16
+    },
+    {
+      "cases": "uncertainty/cases.csv.gz",
+      "laws": 1632,
+      "atoms": 3145728,
+      "maximum_independent_cdf_or_mass_error": 1.734723475976807e-16
+    },
+    {
+      "cases": "uncertainty/numerical-cases.csv.gz",
+      "laws": 216,
+      "atoms": 1548288,
+      "maximum_independent_cdf_or_mass_error": 9.8879238130678e-17
+    }
+  ],
+  "exact_persistent_parameter_mixtures": 96,
+  "full_OHLC_saved_laws_checked": 530,
+  "future_information_sentinels": [
+    {
+      "day": "2025-10-15",
+      "arm": "unchanged_VAR",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2025-10-15",
+      "arm": "zero_location_joint_GJR",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2025-10-15",
+      "arm": "independent_state_innovations",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2025-10-15",
+      "arm": "joint_residual_contiguous_blocks",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2026-04-30",
+      "arm": "unchanged_VAR",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2026-04-30",
+      "arm": "zero_location_joint_GJR",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2026-04-30",
+      "arm": "independent_state_innovations",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2026-04-30",
+      "arm": "joint_residual_contiguous_blocks",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2026-11-09",
+      "arm": "unchanged_VAR",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2026-11-09",
+      "arm": "zero_location_joint_GJR",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2026-11-09",
+      "arm": "independent_state_innovations",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    },
+    {
+      "day": "2026-11-09",
+      "arm": "joint_residual_contiguous_blocks",
+      "draws": 256,
+      "future_source_poison_unchanged": true
+    }
+  ],
+  "source_hashes": {
+    "research\\nifty_forecast_v26\\ablation_simulator.py": "925e57acac24c87fa72f966eb2b7ae4af2e26017f218885db03ba377b4babec0",
+    "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\models\\preparation.joblib": "6e3a8b47e45b33871cc3fa0c504ee0027fa0c382158fa8cdd7b19b4c23f0786e",
+    "artifacts\\nifty_forecast_v25\\2026-11-26\\run-001\\database\\daily-observations.csv": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5"
+  }
+}

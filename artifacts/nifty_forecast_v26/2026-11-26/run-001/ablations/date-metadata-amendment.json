@@ -1,0 +1,23 @@
+{
+  "recorded_at_utc": "2026-11-26T07:07:10.470917+00:00",
+  "failure": "Date vector inherited pandas object dtype, requiring pickle despite validnumericOHLC. Discovered by standardallow_pickle=False verification.",
+  "repair": "Date-onlymetadata conversiontoexplicitUnicodeU10;everyOHLCbyteunchanged;allnewarchivesreadwithallow_pickle=False.",
+  "files": [
+    {
+      "file": "ablations\\joint-zero_location_joint_GJR.npz",
+      "before_sha256": "db44ab2961fafab19cec33ded4f95f2a86e92cc3cca52f94f48f5b51176935f6",
+      "after_sha256": "a657595b5017aa2a7262cc2d9c0ad48268ec46fe25ba9748922b349529186b06",
+      "numeric_OHLC_sha256": "425a844c99bf859ced1acc5cf4290c049905474d13164747439f3509a50bdb5e",
+      "date_dtype": "U10",
+      "numeric_support_unchanged": true
+    },
+    {
+      "file": "ablations\\joint-independent_state_innovations.npz",
+      "before_sha256": "4b32f2d26581116707cda93fdb692aea944727b4006ad28d22f2c0750e31ecc2",
+      "after_sha256": "86c10b0c197573bdf58b58dc8a63b03d36d523a0850716f9413c2d384a7b94ec",
+      "numeric_OHLC_sha256": "eefbc827d73f93f7062659b317fc43122b01edfc9dd66e68c509aed53fec0fae",
+      "date_dtype": "U10",
+      "numeric_support_unchanged": true
+    }
+  ]
+}

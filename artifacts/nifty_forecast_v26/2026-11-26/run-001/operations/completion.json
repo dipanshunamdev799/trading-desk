@@ -1,0 +1,161 @@
+{
+  "state": "VERIFIED",
+  "completed_at_utc": "2026-11-26T10:31:06.890186+00:00",
+  "original_configurations": 10,
+  "current_distinct_panel": 11,
+  "historical_chain_instances": 4169,
+  "foreign_retrieval_instances": 217,
+  "total_historical_instances": 4386,
+  "protected_risk_replays": 964,
+  "runner_checks": 25,
+  "legacy_issue_formats_accounted_for": 17,
+  "complete_law_archive_verified": true,
+  "new_issues": 0,
+  "orders": 0,
+  "preserved_original_issues": 17,
+  "scheduled_task": "Codex_NIFTY_V26_Forecast_Only_2026",
+  "scheduler_guard_probe": "VERIFIED",
+  "trigger_timezone": "+05:30Asia/Kolkata",
+  "first_morning": "2026-11-27T08:15:00+05:30",
+  "first_evening": "2026-11-26T18:05:00+05:30",
+  "end": "2026-12-31T23:59:59+05:30",
+  "mutable_runtime": "artifacts/nifty_forecast_v26/forward_runtime",
+  "sealed_research_run": "artifacts/nifty_forecast_v26/2026-11-26/run-001",
+  "current_issue_state": "MISSED CUTOFF",
+  "current_snapshot_file": "artifacts/nifty_forecast_v26/2026-11-26/run-001/operations/snapshots/2026-11-26/14a5ba114920eb14b876/snapshot.json",
+  "current_snapshot_sha256": "0dc53d87841d06ed5c588dfde55c7c226ed9a1103fb84cd5cdcd1dac4cce9822",
+  "remaining_blocks": [
+    {
+      "model": "residual_worst_environment",
+      "state": "BLOCKED BY REPLAY",
+      "reason": "Exact17-fieldinternational/GIFT/chronologicalresidualstateunreplayed;location-onlyvariantisaseparateverifieddistribution."
+    },
+    {
+      "model": "V24_shape_rolling_median_idr",
+      "state": "BLOCKED BY REPLAY",
+      "reason": "Acurrentdatedrollingdonor-shapeproductioncontinuationhasnotpassedexactlawreplay."
+    },
+    {
+      "model": "V25_fitted_state_VAR_path",
+      "state": "BLOCKED BY REPLAY",
+      "reason": "Currentproductiondailyfeature,chronologicalbaselineerrorandVARjoint-residualcontinuationnotyetverified."
+    },
+    {
+      "model": "GIFT_opening_gap",
+      "state": "BLOCKED BY REPLAY",
+      "reason": "OriginalNov26issueandlawpreserved;newdatedGIFTquotecaptureandrolling160matured-gapresidualcontinuationrequiredfornewissuance."
+    }
+  ],
+  "code": [
+    {
+      "file": "research/nifty_forecast_v26/forecast_archive.py",
+      "sha256": "89c0cd7fdbf6dc960f00f9d762d9b26e89fbfe8c8f8f643854b75837bc4a9636"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_bootstrap.py",
+      "sha256": "0dab995ac8f16a8b3a15a4e0f8933d85e84d509e017bfd323f6801c62d0dd784"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_daemon.py",
+      "sha256": "4b604443ccafcd25824e15e06f8f7b5f5b21cdde75f57ded05697b11eee652b3"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/__init__.py",
+      "sha256": "7fb726776701d6377f8743616070137117d29076f0d8197d9283a9ccc4503f67"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/common.py",
+      "sha256": "e7b1a8ee0bf9df34dbfa44c92d8b84935c15dbb6500bf62179cf0425f5e19364"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/laws.py",
+      "sha256": "e6f95f46157c4a5a3ed01cfa8808de48070c6d0f5c504bc1c21751a6aa6a3ccf"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_core.py",
+      "sha256": "3ea7e771d63376c4a04c4fc6cb67d628772a079845fafb38354862e7cf46e0fd"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_foreign.py",
+      "sha256": "c794411276e6c947284324bce0829c3b5ab72661c968083a4ed173160345cd33"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_macro.py",
+      "sha256": "222cc1d69a3b8a28b149b1273ca8905222d129c8b8e4b7dbbde9c50be089e247"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_position.py",
+      "sha256": "32cc6ddcd12ba26f6c77e48d1f065e908a928b4851d38cd4c89406d8874fdd99"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_weekly.py",
+      "sha256": "6a66832ce7657952180ec3e4f15beff67bd3e7f7fcf7aa8271092aa49f8b03e4"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_weekly_current.py",
+      "sha256": "82f0e217456238190f6ff0c6dabb275042e6f93f21ff35c57112b0d396ac10af"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_weekly_domestic.py",
+      "sha256": "18e1e9c4dbc3b4ae545333c412046b1f4e26facf8a63ac78fa865ef14ea298b7"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_weekly_foreign.py",
+      "sha256": "35a5cac9e5162783b7dd8cd2c5be6712105eee1b8d3c15662600f4064fce11d3"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_weekly_proxy.py",
+      "sha256": "52cea5783bf1471a006168bd1462b84c7ffc9e7aaa76f17f3a15241215e9ddf1"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_weekly_sources.py",
+      "sha256": "38d227cee7e6934319f10fa0b4ed34d6fe090f24fec440c9c597d3caff46365f"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/native_weekly_verify.py",
+      "sha256": "5c9040c828e6c4be4db3320b26fbffd276567227274811d9120d7365b8577c23"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_engine/pipeline.py",
+      "sha256": "afee3bcc586dee2ce061913cdf2eacce231cd241c9b0f6396ba206647be333ac"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_schedule.py",
+      "sha256": "99d35e02c74d6075e1b8f4afe6c2176a602bbf07116816cf17692c3db494e73d"
+    },
+    {
+      "file": "research/nifty_forecast_v26/forecast_settlement.py",
+      "sha256": "3bdf43a474ad3014b956b524f507332e7bad45536d529ca643963111b92a957c"
+    },
+    {
+      "file": "research/nifty_forecast_v26/operational.py",
+      "sha256": "0a487222f32749a9a9ea0ab607e10f30dcb0af365793de3472c70f31fcfaf7eb"
+    },
+    {
+      "file": "research/nifty_forecast_v26/operational_reports.py",
+      "sha256": "6ef8e0826ad3eb7abe92f3cdf1e02ddb34920f88be8edd7da695ae21872871e1"
+    },
+    {
+      "file": "research/nifty_forecast_v26/operational_risk.py",
+      "sha256": "c9faaf0c57df5c0cc10bc1d4338b3d29f83c158222d2d6e98aeacdf3a67b15e1"
+    },
+    {
+      "file": "research/nifty_forecast_v26/operational_verify.py",
+      "sha256": "ffa52d0e20e7af9ff019592e80d7dc41676a64cfff86fb7ed8ccaaef654799c6"
+    }
+  ],
+  "reports": [
+    {
+      "file": "artifacts/nifty_forecast_v26/2026-11-26/run-001/V26_FORECAST_ONLY_RUNNER.md",
+      "sha256": "77e4ad2d751d93ac3d1c8ffc4b90a30e7fad3cef1c38a6cc7d36645e15fa293d"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/2026-11-26/run-001/V26_OPERATIONAL_VERIFICATION.md",
+      "sha256": "963bfd08a3f4c29f220844faaf020c2073ee042b5672ed937ca23e135e2d2317"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v26/2026-11-26/run-001/V26_FORWARD_RESEARCH_LEDGER.md",
+      "sha256": "f903f54c7d886e5e0f95ea64c1f63e825cf282780841b57c3d7f2d12052b3f4f"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "state": "VERIFIED",
+  "generated_at_utc": "2026-11-26T07:09:53.907966+00:00",
+  "decision": {
+    "day": "2026-11-26",
+    "timestamp": "2026-11-26T09:10:00+05:30",
+    "information_cutoff": "2026-11-26T08:55:00+05:30",
+    "completed_session": "2026-11-25",
+    "horizon": 21
+  },
+  "models": [
+    {
+      "model": "raw_iv",
+      "horizon": 5,
+      "kind": "point_annualized_volatility_and_Bernoulli_25percent_expansion",
+      "source_clock": "08:55",
+      "point_volatility": 0.16889580392435888,
+      "trailing_horizon_rms": 0.21759502266184902,
+      "expansion_probability": 0.023686948429209983,
+      "law": 0,
+      "reference_session": "2026-11-25",
+      "parameter_fit_last": "2026-11-25"
+    },
+    {
+      "model": "fixed_iv_rv",
+      "horizon": 5,
+      "kind": "point_annualized_volatility_and_Bernoulli_25percent_expansion",
+      "source_clock": "08:55",
+      "point_volatility": 0.18229438529270248,
+      "trailing_horizon_rms": 0.21759502266184902,
+      "expansion_probability": 0.04884014425658808,
+      "law": 1,
+      "reference_session": "2026-11-25",
+      "parameter_fit_last": "2026-11-25"
+    },
+    {
+      "model": "GJR",
+      "horizon": 21,
+      "kind": "point_annualized_volatility_and_Bernoulli_25percent_expansion",
+      "source_clock": "08:55",
+      "point_volatility": 0.1278510487639778,
+      "trailing_horizon_rms": 0.18233512178979522,
+      "expansion_probability": 1.1601668893413913e-06,
+      "law": 2,
+      "reference_session": "2026-11-25",
+      "parameter_fit_last": "2026-11-02"
+    },
+    {
+      "model": "student_EGARCH",
+      "horizon": 21,
+      "kind": "point_annualized_volatility_and_Bernoulli_25percent_expansion",
+      "source_clock": "08:55",
+      "point_volatility": 0.08391445752580379,
+      "trailing_horizon_rms": 0.18233512178979522,
+      "expansion_probability": 2.0299398570629024e-22,
+      "law": 3,
+      "reference_session": "2026-11-25",
+      "parameter_fit_last": "2026-11-02"
+    }
+  ],
+  "proof": "operations/risk/replay.json",
+  "GJR_parameters": [
+    -4.108675762041337,
+    -1.1720466748804486,
+    3.4050447478473838,
+    0.7351148319850643
+  ],
+  "EGARCH_parameters": {
+    "form": "egarch",
+    "distribution": "student",
+    "mu": -0.8224604233809215,
+    "beta": 0.9782068588074873,
+    "alpha": 0.06274600830759469,
+    "leverage": -0.13865867885214359,
+    "nu": 22.0,
+    "skew": 0.0,
+    "exog": "none",
+    "initial": 0.2587088264101851,
+    "ok": true,
+    "objective": 1.0975422145559435,
+    "raw_parameters": [
+      -0.8224604233809215,
+      0.9782068588074873,
+      0.06274600830759469,
+      -0.13865867885214359,
+      22.0
+    ],
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "next_variance": 0.25061924358588916
+  },
+  "classification": "Forecast-only reconstructed risk references; actual native issuance gate remains required. RV point values are not full OHLC or continuous RV laws."
+}

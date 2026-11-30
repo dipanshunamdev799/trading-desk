@@ -1,0 +1,111 @@
+{
+  "registered_at_utc": "2026-11-26T06:52:44.630417+00:00",
+  "seed": 261126,
+  "hypotheses": [
+    {
+      "id": "H01",
+      "mechanism": "Scale-independent geometry",
+      "experiment": "Historical conditional shape beyond eligible volatility-only conditioning; efficiency,normalized range/drawdown,sign persistence,variance concentration.",
+      "budget": "Six fixed conditioning families; rolling252 mature path starts; min34; no bandwidth sweep."
+    },
+    {
+      "id": "H02",
+      "mechanism": "Joint scale and shape",
+      "experiment": "Joint donor risk-ratio/normalized geometry versus independently sampled marginals,fixed future scale,raw contiguous and independent/shuffled days.",
+      "budget": "1024 common scenarios; fixed donors and seeds; no independent product of point estimates."
+    },
+    {
+      "id": "H03",
+      "mechanism": "V25 VAR range mechanism",
+      "experiment": "Matched unchanged,zero-location,held/reverting/randomstates,location-only/vol-only,joint/independentinnovations,excursion/distribution controls.",
+      "budget": "Original265/217;1024draws; prior correctedimplementation exact sentinel."
+    },
+    {
+      "id": "H04",
+      "mechanism": "Volatility transitions",
+      "experiment": "Expand25/50,contract20,high-state entry/persistence and concentration with unchanged trailingRMS and trainingquantiles.",
+      "budget": "Historical,GJR,Gaussian/StudentEGARCH,IV/RV and stronglyregularized state probabilities; nofullsample thresholds."
+    },
+    {
+      "id": "H05",
+      "mechanism": "Directional persistence",
+      "experiment": "Fixed efficiency>=.5 or<=.2,persistentup/down,signchanges,wide-excursion-small-endpoint,recovery,one/twodayconcentration.",
+      "budget": "Events fixed before evaluation; volatility/momentum/historical controls; marginalevent fits distinguishedfromjointlaws."
+    },
+    {
+      "id": "H06",
+      "mechanism": "Conditional geometry tilt",
+      "experiment": "Stronglyregularized geometry expectations reweight a complete historical path law.",
+      "budget": "Ridge125,trainingonly median/SD,tiltstrength.25 withbounded coefficients; no tails/penalty sweep."
+    },
+    {
+      "id": "H07",
+      "mechanism": "Geometry-informed endpoints",
+      "experiment": "Protected parent sign/magnitude corrections use only chronological first-stage predicted geometry,versus risk-only features.",
+      "budget": "Past126matured parent forecasts,min34,identitywarmup; fixedshrink.5 andboundedcorrection; fulloriginalpopulations."
+    },
+    {
+      "id": "H08",
+      "mechanism": "Parameter attribution",
+      "experiment": "Location-only,volatility-only,state-transition,zero-location andshrunkenpersistentparameter draws.",
+      "budget": "Sixpredeclared V25representativeorigins;16blockrefits;1024/4096/16384two-seed precision wherefeasible."
+    },
+    {
+      "id": "H09",
+      "mechanism": "Scheduled market structure",
+      "experiment": "Authentically announcedexpiry/roll,policy,earnings/rebalance/holiday schedules\u00d7positioning,versus ordinarycalendar.",
+      "budget": "Smallfixedfeaturefamily; no arbitraryday/monthsearch; missingauthenticschedules left unavailable."
+    },
+    {
+      "id": "H10",
+      "mechanism": "Geometry refit/reselection falsification",
+      "experiment": "39 conditional21-session block-reordered dailyOHLC worlds; reconstructpaths,refitgeometrymechanisms and past-onlyselector.",
+      "budget": "Fouractual geometry families;512draws; conditionalstate/risknuisance scope explicit; not cumulativeV1\u2013V26 adjustment."
+    }
+  ],
+  "historical_bounds": [
+    "2025-01-01",
+    "2026-11-17"
+  ],
+  "populations": {
+    "weekly": 265,
+    "monthly": 217,
+    "earlier": [
+      173,
+      141
+    ],
+    "later": [
+      92,
+      76
+    ],
+    "disjoint": [
+      53,
+      11
+    ]
+  },
+  "cutoffs": "Native09:10,archived08:55inputsource,18:00labelmaturity; clocks preserved when carrying old laws forward.",
+  "primary_parameters": {
+    "ridge": 125,
+    "intercept_penalty": 25,
+    "kernel_uniform_shrink": 0.5,
+    "kernel_bandwidth": 1,
+    "rolling_mature_starts": 252,
+    "minimum_paths": 34,
+    "primary_scenarios": 1024,
+    "null_scenarios": 512,
+    "null_replicates": 39
+  },
+  "events": {
+    "high_efficiency": 0.5,
+    "low_efficiency": 0.2,
+    "persistent_up": "efficiency>=.5 and terminal>0",
+    "persistent_down": "efficiency>=.5 and terminal<0",
+    "rough": "directionchangefraction>=.65",
+    "round_trip": "normalizedlogrange>=2 and efficiency<=.2",
+    "recovery": "minclose<=-.5*origin_horizon_scale and finalclose>=0",
+    "concentrated": "largestvariance share>=.5 or top2>=.7"
+  },
+  "inference": "Exposedhistory;999sharedcircular21/42-originblock bootstrap;metric/horizon/referencefamily bounds;allphases/cohorts retained; no claimofindependentvalidation.",
+  "novelty": "Pathlaws,efficiency,sign persistence,normalizedrisk andcalendarfeatures already appeared inV14\u2013V25. V26tests incremental scale-shape dependence,predictablegeometry andchronologicalstacking ratherthanrenaming simulation.",
+  "safety": "No predecessor writes,orders,capitaldeployment,backdating,pre2025fittedstates or2027targets. Operationsrunsindependently."
+}

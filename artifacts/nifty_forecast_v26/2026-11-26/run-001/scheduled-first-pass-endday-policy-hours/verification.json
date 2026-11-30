@@ -1,0 +1,38 @@
+{
+  "recorded_at_utc": "2026-11-26T06:57:37.516794+00:00",
+  "feature_rows": 930,
+  "board_notices": 1839,
+  "policy_rows": 27,
+  "endpoint_laws": 2410,
+  "persistence_cases": 5784,
+  "future_publication_poisoning": "passed",
+  "notice_publication_guard": "passed",
+  "prior_expiry_source_guard": "passed",
+  "announced_end_mismatches": 39,
+  "sources": [
+    {
+      "file": "artifacts/nifty_forecast_v18/2026-11-25/run-001/policy-schedule.csv",
+      "sha256": "44289712c612ea52842e87551c665e76d98e0515469b37a4d79c016ec98c51d8"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v18/2026-11-25/run-001/scheduled-board-results.csv.gz",
+      "sha256": "0776151c43e962d99f2b41d2fbe62b635f2d01648358ee0ba8ce7f285245d3b0"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v12/2026-11-24/run-001/futures-observed.csv",
+      "sha256": "2a4b6ea4a935ceb20e6ec5268c74a24003d99e7af6b4373aa55188436e994252"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v25/2026-11-26/run-001/database/daily-observations.csv",
+      "sha256": "4155e28af35a574422f7739f5b1cf6beeefc90c7bcf1c08274e184a3ca86e3c5"
+    },
+    {
+      "file": "research/nifty_forecast_v25/native_core.py",
+      "sha256": "a4ea47e84ec3045be9d9af4050f3751464492899b3f1dd322f959b6af63da23f"
+    },
+    {
+      "file": "artifacts/nifty_forecast_v18/2026-11-25/run-001/V18_EVENT_CALENDAR_AND_FORWARD_RISK.md",
+      "sha256": "cf7161443e52a05d380e0bc905a19265c6be5a08789fb9d6019d884475b82f35"
+    }
+  ]
+}

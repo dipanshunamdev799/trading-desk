@@ -1,0 +1,24 @@
+{
+  "recorded_at_utc": "2026-11-26T10:25:42.860067+00:00",
+  "reason": "Pandas date index serialized object strings; convert self-generated NPZ metadata to explicit Unicode for safe allow_pickle=False readers. All numeric OHLC/valid arrays byte-identical. Frozen database.py/preparation/H10 source and predictions remain unchanged; this postprocessing is part of finalization.",
+  "repairs": [
+    {
+      "file": "database\\official-paths-5.npz",
+      "sha256_before": "f967196bcf0baef18527dbeb74a06c91343c6c66f4165cdb69d8fd7c4b40b9cf",
+      "sha256_after": "14f42a2c4fbe50be65510f642026b676657b95560c3084b2f1a9116b55e975ff",
+      "numeric_array_hashes": {
+        "ohlc_log": "c93ad314d1c5de6cdf48a3ce567e02fffef3891e5314587ab0c83412d0f78ed5",
+        "valid": "61a26434694791625ebc4ffb845834a0d8705ce13080722057566e4daa88cc5b"
+      }
+    },
+    {
+      "file": "database\\official-paths-21.npz",
+      "sha256_before": "ac0f8e1d67521cf90fcca17f8542eee532606da42905e6e0750b877cb6902a54",
+      "sha256_after": "a8cafb9e20b8a2f440b70ab5c5b4cf76e9f51c83a8395704e8d808d3da6b33f0",
+      "numeric_array_hashes": {
+        "ohlc_log": "3456ff2b2f120c904cf814a436d4647e7475174a5ff08d6efa08d0d96347d96a",
+        "valid": "6954d0e30ba1bc941a0d7ff635e495add23e5f94bc3a5989267130690886ee85"
+      }
+    }
+  ]
+}

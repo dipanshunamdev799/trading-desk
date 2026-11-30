@@ -1,0 +1,31 @@
+{
+  "recorded_at_utc": "2026-11-26T07:12:58.116419+00:00",
+  "endpoint_laws": 7230,
+  "original_horizons": [
+    5,
+    21
+  ],
+  "model_ids": [
+    "historical_raw",
+    "unconditional_joint",
+    "volatility_joint",
+    "momentum_joint",
+    "positioning_joint",
+    "breadth_joint",
+    "joint_joint",
+    "geometry_tilt",
+    "independent_scale_shape",
+    "fixed_scale_shape",
+    "independent_days",
+    "temporally_shuffled",
+    "zero_gjr_control",
+    "direct_sign_joint",
+    "conservative_path_mixture"
+  ],
+  "draws": 1024,
+  "support": "Full OHLC finite laws; native09:10 with08:55sourceinputs. Directsignweighting and conservative concatenation use exactlysame support/weights for every risk/endpoint projection. H-specific historical donors produce coherent laws within eachhorizon; independent5/21retrievals are not claimed toshare a21-sessioncross-horizonprefix.",
+  "weights": "Allprimaryempiricaldrawlawsuniform1/1024; directsignlawpreservessupportandmatchesparentpwhenfeasible; mixture2048weights.75/1024and.25/1024. Exactweightedfinite-lawCRPS throughout.",
+  "scale_shape": "Joint pathscaling is donorOHLC*originRMS/donororiginRMS; preservesdonorfutureriskratio/shape dependence. IndependentarmresamplesfutureRMSratioandnormalizedshape independently. Fixedscalearm is explicitdegeneratefutureRV approximation, not leakage ofrecipientfutureRV.",
+  "first_stage": "Every geometryprediction is fitted/retrieved atits ownhistoricaloriginwithfullymatureddonorpaths. Originalendpointstackers mayuseonlythisdatedpredictionarchive,neveractualgeometry.",
+  "no_selection": "Fixedmodelpanel,shrinkage,kernelbandwidth,penalties,seeds anddrawcounts. No modelpromotedonretrospectivepointleaders."
+}

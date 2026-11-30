@@ -1,0 +1,216 @@
+{
+  "state": "VERIFIED",
+  "checked_at_utc": "2026-11-26T10:29:53.106184+00:00",
+  "decoded_nonV5_issue_records": 13,
+  "V5_original_issue_hash_verified": true,
+  "all17_original_issue_formats_accounted_for": true,
+  "resolved_V4_original_score_policy_exact": true,
+  "opening_gap_not_confused_with_terminal_return": true,
+  "rows": [
+    {
+      "model": "2026-11-17|LATE_DIAGNOSTIC",
+      "horizon": 21,
+      "decoded_laws": 2,
+      "targets": [
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v4/2026-11-18/run-001/prospective-ledger.jsonl",
+          "sha256": "cc6824eae248420a7c31014e234222fc46923159a82cf49c9769b09cbd74ffe6"
+        }
+      ]
+    },
+    {
+      "model": "2026-11-17|LATE_DIAGNOSTIC",
+      "horizon": 5,
+      "decoded_laws": 2,
+      "targets": [
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v4/2026-11-18/run-001/prospective-ledger.jsonl",
+          "sha256": "cc6824eae248420a7c31014e234222fc46923159a82cf49c9769b09cbd74ffe6"
+        }
+      ]
+    },
+    {
+      "model": "monthly_neutral_reference",
+      "horizon": 21,
+      "decoded_laws": 1,
+      "targets": [
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v19/2026-11-25/run-001/forward/monthly-neutral-law.npz",
+          "sha256": "0069ec2be16eb9f2d4199e18e6337e735bb7fb9b33e3245db359a7fe458e83dc"
+        }
+      ]
+    },
+    {
+      "model": "cash_close_GJR_risk",
+      "horizon": 5,
+      "decoded_laws": 6,
+      "targets": [
+        "drawdown",
+        "path_high",
+        "path_low",
+        "range",
+        "rv",
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v19/2026-11-25/run-001/forward/gjr-risk-5.npz",
+          "sha256": "dd1b19b66053d07bfa97a699d22bf3b882a659f3adeb7968c4061de773a9207a"
+        }
+      ]
+    },
+    {
+      "model": "cash_close_GJR_risk",
+      "horizon": 21,
+      "decoded_laws": 6,
+      "targets": [
+        "drawdown",
+        "path_high",
+        "path_low",
+        "range",
+        "rv",
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v19/2026-11-25/run-001/forward/gjr-risk-21.npz",
+          "sha256": "74be7d5eb37476b7cb28e4f4c993f59fea32a04027d2acf5658603466da41ce1"
+        }
+      ]
+    },
+    {
+      "model": "weekly_symmetric",
+      "horizon": 5,
+      "decoded_laws": 1,
+      "targets": [
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v20/2026-11-25/run-001/forward/weekly-symmetric.npz",
+          "sha256": "ca32f6f5beddc044b5d845d79550a4fd0885b067f9b7598f617752fcb884a8e5"
+        }
+      ]
+    },
+    {
+      "model": "monthly_student_t_egarch_expansion",
+      "horizon": 21,
+      "decoded_laws": 2,
+      "targets": [
+        "rv",
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v20/2026-11-25/run-001/forward/student-egarch-21.npz",
+          "sha256": "2b28c798285b1540237f2e212bd352cde20ada2236f7285224a206a023fcc65d"
+        }
+      ]
+    },
+    {
+      "model": "cash_close_ATM_IV",
+      "horizon": 5,
+      "decoded_laws": 1,
+      "targets": [
+        "rv"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v20/2026-11-25/run-001/forward/cash_close_ATM_IV.npz",
+          "sha256": "cbb70dee9f22380a04c2e02e3c58507b3d89bca63d6eb5da11c77ff5f0c6fdd9"
+        }
+      ]
+    },
+    {
+      "model": "cash_close_IV_RV_blend",
+      "horizon": 5,
+      "decoded_laws": 1,
+      "targets": [
+        "rv"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v20/2026-11-25/run-001/forward/cash_close_IV_RV_blend.npz",
+          "sha256": "b7252f30a0c238a25e0f5dd7733ac3a77399a0f4d90f78561da21fb72e8eddfe"
+        }
+      ]
+    },
+    {
+      "model": "V22_architecture_india_monthly_path",
+      "horizon": 21,
+      "decoded_laws": 7,
+      "targets": [
+        "drawdown",
+        "path_high",
+        "path_low",
+        "range",
+        "rv",
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v23/2026-11-26/run-001/forward/laws/V22_architecture_india_monthly_path.npz",
+          "sha256": "3e7672ac8ef8ad290bf0eedd74c11455b65736bd86bc26a2766a1338307a32d9"
+        }
+      ]
+    },
+    {
+      "model": "V22_architecture_mixed_monthly_path",
+      "horizon": 21,
+      "decoded_laws": 7,
+      "targets": [
+        "drawdown",
+        "path_high",
+        "path_low",
+        "range",
+        "rv",
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v23/2026-11-26/run-001/forward/laws/V22_architecture_mixed_monthly_path.npz",
+          "sha256": "33babe398663e9f59675db6b3160264a0a8d6f6cae6ea03bb22184e56387108b"
+        }
+      ]
+    },
+    {
+      "model": "V14_GJR_state_continuation_risk_21",
+      "horizon": 21,
+      "decoded_laws": 2,
+      "targets": [
+        "rv",
+        "terminal"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v23/2026-11-26/run-001/forward/laws/V14_GJR_state_continuation_risk_21.npz",
+          "sha256": "4e2b0df75921e4cdb29bd948ce9662d89b8718d46e7a3d1a8f7d533bfc570164"
+        }
+      ]
+    },
+    {
+      "model": "V17_GIFT_0855_anchored_opening_gap",
+      "horizon": 1,
+      "decoded_laws": 1,
+      "targets": [
+        "opening_gap"
+      ],
+      "source_hashes": [
+        {
+          "file": "artifacts/nifty_forecast_v23/2026-11-26/run-001/forward/laws/V17_GIFT_0855_anchored_opening_gap.npz",
+          "sha256": "fd3e9dc69e699371a31f237179888ebfd2a62453508d487d055296e91eaa8a2c"
+        }
+      ]
+    }
+  ],
+  "meaning": "Formatauditsonly;futureoutcomesnotinsertedandnodecemberforecastssettledprematurely."
+}
